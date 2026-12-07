@@ -1,0 +1,481 @@
+module,lesson,lesson_title,stem
+1,1,Lecture: The Map of AI,Turing (1950) replaced the question 'can machines think?' with what?
+1,1,Lecture: The Map of AI,Which of these is a DOMAIN of AI?
+1,1,Lecture: The Map of AI,A bank uses gradient boosting to flag fraudulent transfers. What is 'banking' here?
+1,1,Lecture: The Map of AI,Which description fits symbolic AI?
+1,1,Lecture: The Map of AI,"A filter learns what junk email looks like from 10,000 labelled emails. Which family is this?"
+1,1,Lecture: The Map of AI,"How does deep learning relate to machine learning, according to the lecture?"
+1,1,Lecture: The Map of AI,Large language models are described in the lecture as...
+1,1,Lecture: The Map of AI,The lecture groups AI's domains into four perspectives. Which list matches?
+1,1,Lecture: The Map of AI,Why does the lecture warn that a map of domains 'hides how much they overlap'?
+1,1,Lecture: The Map of AI,A tax form adds up points from answers and assigns a level by fixed cut-offs. Which family is it?
+1,2,"Lecture: Teacher, Textbook, Student, Model","In the classroom picture, who is the 'teacher'?"
+1,2,"Lecture: Teacher, Textbook, Student, Model",What is the 'student' in the classroom picture?
+1,2,"Lecture: Teacher, Textbook, Student, Model","What runs when you use a trained app, according to the lecture?"
+1,2,"Lecture: Teacher, Textbook, Student, Model","In the spam-filter example, what is the trained model?"
+1,2,"Lecture: Teacher, Textbook, Student, Model",Which statement correctly separates the three things the lecture says are not the same?
+1,2,"Lecture: Teacher, Textbook, Student, Model",Two companies use the same algorithm and architecture but get different models. Why?
+1,2,"Lecture: Teacher, Textbook, Student, Model","If the textbook is biased or thin, what does the lecture say happens?"
+1,2,"Lecture: Teacher, Textbook, Student, Model",The lecture previews a model that scored a perfect 100%. What had happened?
+1,2,"Lecture: Teacher, Textbook, Student, Model","In the task, which question are you asked to answer in writing?"
+1,2,"Lecture: Teacher, Textbook, Student, Model","A person always plays the teacher's part, 'even when it is hidden'. What does that imply?"
+1,3,Reading for Instructors,"According to the reading list, what does Turing (1950) replace 'can machines think?' with?"
+1,3,Reading for Instructors,"Which sections of Turing (1950) does the reading suggest, and why?"
+1,3,Reading for Instructors,What does the OECD (2024) definition say an AI system does?
+1,3,Reading for Instructors,"Why is the OECD definition useful in class, according to the reading?"
+1,3,Reading for Instructors,Which laws does the reading say rest on the OECD definition?
+1,3,Reading for Instructors,How many strands does UNESCO's (2024) AI competency framework for students have?
+1,3,Reading for Instructors,Which of these is NOT one of the UNESCO strands named in the reading?
+1,3,Reading for Instructors,What three levels does the UNESCO framework use?
+1,3,Reading for Instructors,How does this course use the UNESCO framework?
+1,3,Reading for Instructors,The 'AI in the News' activity asks students to place a story on the map. What do they record?
+1,4,Use Case: Sorting Messages in a Nursing Unit,What does the nursing unit want the system to do?
+1,4,Use Case: Sorting Messages in a Nursing Unit,Which is a weakness of the rule list in the use case?
+1,4,Use Case: Sorting Messages in a Nursing Unit,What does the learning approach need first?
+1,4,Use Case: Sorting Messages in a Nursing Unit,What advantage does the learned classifier have over the rules?
+1,4,Use Case: Sorting Messages in a Nursing Unit,"What does the learned classifier learn besides language, according to the use case?"
+1,4,Use Case: Sorting Messages in a Nursing Unit,Which mistake does the first discussion question ask you to weigh?
+1,4,Use Case: Sorting Messages in a Nursing Unit,Which risk is listed in the use case?
+1,4,Use Case: Sorting Messages in a Nursing Unit,Rules written by staff are described as...
+1,4,Use Case: Sorting Messages in a Nursing Unit,Which source does the use case cite as 'the same idea in another setting'?
+1,4,Use Case: Sorting Messages in a Nursing Unit,"Who does the use case ask should label the training messages, and how to check them?"
+1,5,"Case Study: One Game, Six Domains of AI",What is Mindscrapes?
+1,5,"Case Study: One Game, Six Domains of AI",How is the minds' family tree stored?
+1,5,"Case Study: One Game, Six Domains of AI",How does a character in the World find its way around furniture?
+1,5,"Case Study: One Game, Six Domains of AI","In the first judge test, how many of 48 debates did the four judges give the AGAINST side?"
+1,5,"Case Study: One Game, Six Domains of AI","How many fixes for the judges' lean were tried, and with what result?"
+1,5,"Case Study: One Game, Six Domains of AI",What does the game do about the lean now?
+1,5,"Case Study: One Game, Six Domains of AI",Why were women minds once heard in men's voices?
+1,5,"Case Study: One Game, Six Domains of AI",What rule fixed the voice problem?
+1,5,"Case Study: One Game, Six Domains of AI",Which parts of the game does the case say can be read line by line?
+1,5,"Case Study: One Game, Six Domains of AI","Which part writes the speeches, scenes and case stories?"
+1,6,Lab: Rules Against Learning,"How many messages does the SMS collection hold, and what share is junk?"
+1,6,Lab: Rules Against Learning,Why does the lab say accuracy alone tells you little here?
+1,6,Lab: Rules Against Learning,"With the five starting spam words, how many of the 747 junk messages are caught?"
+1,6,Lab: Rules Against Learning,How many real messages do the five starting words flag as junk (whole collection)?
+1,6,Lab: Rules Against Learning,Why is the learned filter tested on the half it did not train on?
+1,6,Lab: Rules Against Learning,"On the 2,787 test messages, how many real messages does the learned filter flag?"
+1,6,Lab: Rules Against Learning,Which words did the learned filter find most suggestive of spam?
+1,6,Lab: Rules Against Learning,Why are 'lt' and 'gt' among the strongest signs of a real message?
+1,6,Lab: Rules Against Learning,What does the lab show about the learned filter's confidence?
+1,6,Lab: Rules Against Learning,"What does every change to the spam-word list trade, according to Part 1?"
+1,7,"Lab (case data): One Game, Many Domains",Which method finds the walk from the Welcome door to the Library door?
+1,7,"Lab (case data): One Game, Many Domains","In this lab, the A* walk takes how many half-tile steps, after looking at how many cells?"
+1,7,"Lab (case data): One Game, Many Domains",Does the A* walker learn from data?
+1,7,"Lab (case data): One Game, Many Domains",Where do the knowledge graph's 'influenced' facts come from?
+1,7,"Lab (case data): One Game, Many Domains",Whom does the graph record as influenced by Mary Wollstonecraft?
+1,7,"Lab (case data): One Game, Many Domains",What share of drafts did the vision judge pass?
+1,7,"Lab (case data): One Game, Many Domains",Which judge gave the AGAINST side the largest share with labels shown?
+1,7,"Lab (case data): One Game, Many Domains",Which judge showed no lean toward AGAINST with labels shown?
+1,7,"Lab (case data): One Game, Many Domains","According to the answer note, which parts can be checked line by line?"
+1,7,"Lab (case data): One Game, Many Domains","What do the learned parts (vision judge, AI judges) need, according to the lab?"
+1,8,Challenge Lab: A Filter You Would Trust,Why does the nursing unit care more about one kind of mistake?
+1,8,Challenge Lab: A Filter You Would Trust,What is the cap on real messages flagged in the test half?
+1,8,Challenge Lab: A Filter You Would Trust,Which three numbers must you report?
+1,8,Challenge Lab: A Filter You Would Trust,How often may you report on the test half?
+1,8,Challenge Lab: A Filter You Would Trust,What does raising the SURE setting in the starting filter do?
+1,8,Challenge Lab: A Filter You Would Trust,Why does the starting cell report on the TRAINING half only?
+1,8,Challenge Lab: A Filter You Would Trust,Is there an answer note in this lab?
+1,8,Challenge Lab: A Filter You Would Trust,Which of these may you use?
+1,8,Challenge Lab: A Filter You Would Trust,What must your paragraph explain?
+1,8,Challenge Lab: A Filter You Would Trust,What else must you hand in besides numbers and a paragraph?
+1,0,Module quiz,A hospital uses a system that flags wounds in photographs using a convolutional neural network. What is 'computer vision' in this description?
+1,0,Module quiz,Which of these is symbolic AI?
+1,0,Module quiz,"In the classroom picture, what is the 'textbook'?"
+1,0,Module quiz,Two teams use the same algorithm and the same architecture. Why can their trained models still differ?
+1,0,Module quiz,"In the Mindscrapes case, what did the game do about its judges' lean toward the AGAINST side?"
+2,1,Lecture: Keep Some Examples Back,What is the test set compared to in the lecture?
+2,1,Lecture: Keep Some Examples Back,"Which score matters, according to the lecture?"
+2,1,Lecture: Keep Some Examples Back,A model scores very high on training data and much lower on test data. What is this called?
+2,1,Lecture: Keep Some Examples Back,What does a decision tree allowed to grow without limit tend to do?
+2,1,Lecture: Keep Some Examples Back,Recall is...
+2,1,Lecture: Keep Some Examples Back,Precision is...
+2,1,Lecture: Keep Some Examples Back,Why does the lecture warn against accuracy alone?
+2,1,Lecture: Keep Some Examples Back,What is leakage?
+2,1,Lecture: Keep Some Examples Back,"A model predicts housing stress from rent and income, when stress was defined as rent divided by income. What follows?"
+2,1,Lecture: Keep Some Examples Back,"What did Kapoor and Narayanan (2023) find, according to the lecture?"
+2,2,Lecture: When Two Judges Agree,"Two markers agree on 90 of 100 essays, and both pass 95% of essays. What does the lecture say?"
+2,2,Lecture: When Two Judges Agree,What does Cohen's kappa correct for?
+2,2,Lecture: When Two Judges Agree,Kappa of 0 means...
+2,2,Lecture: When Two Judges Agree,What can kappa be below?
+2,2,Lecture: When Two Judges Agree,Which rough line does the lecture give for 'substantial' agreement?
+2,2,Lecture: When Two Judges Agree,"Before trusting a model's labels, the lecture says they should be compared with..."
+2,2,Lecture: When Two Judges Agree,"In the real project described, what came back from a 'native-speaker' review?"
+2,2,Lecture: When Two Judges Agree,Which tell was found in that file?
+2,2,Lecture: When Two Judges Agree,What should you ask before computing anything from labels?
+2,2,Lecture: When Two Judges Agree,Which is an example the lecture gives of AI judges or reviewers that need this check?
+2,3,Reading for Instructors,What does Kapoor and Narayanan (2023) survey?
+2,3,Reading for Instructors,How does the reading suggest using that paper's table of types?
+2,3,Reading for Instructors,Where was Kapoor and Narayanan (2023) published?
+2,3,Reading for Instructors,Cohen (1960) is described as...
+2,3,Reading for Instructors,"Which section of Cohen (1960) does the reading point to, and why?"
+2,3,Reading for Instructors,Cohen (1960) appeared in which journal?
+2,3,Reading for Instructors,The 'AI in the News' task looks for claims that AI 'matches' or 'beats' experts. Which question does it ask?
+2,3,Reading for Instructors,What does the reading say the best stories report?
+2,3,Reading for Instructors,Why does experts' agreement with each other matter to a claim that AI 'matches experts'?
+2,3,Reading for Instructors,Which two ideas of this module do the two readings support?
+2,4,Use Case: Flagging Unusual Invoices,"How many of the 20,000 invoices were fraudulent?"
+2,4,Use Case: Flagging Unusual Invoices,Why is '99% accurate' misleading here?
+2,4,Use Case: Flagging Unusual Invoices,Which two numbers should the audit team ask for?
+2,4,Use Case: Flagging Unusual Invoices,Which input in the use case is a leak?
+2,4,Use Case: Flagging Unusual Invoices,What does each invoice become for the model?
+2,4,Use Case: Flagging Unusual Invoices,What happens to the riskiest held-back invoices?
+2,4,Use Case: Flagging Unusual Invoices,Which risk does the use case list?
+2,4,Use Case: Flagging Unusual Invoices,What does staff time spent on false alarms correspond to?
+2,4,Use Case: Flagging Unusual Invoices,Which source does the use case point to for the leakage checklist?
+2,4,Use Case: Flagging Unusual Invoices,What industry is this use case from?
+2,5,Case Study: The Model That Scored 100%,What does BridgeQuest's model predict?
+2,5,Case Study: The Model That Scored 100%,How many rows of Statistics Canada data does it train on?
+2,5,Case Study: The Model That Scored 100%,What did the model's registry record?
+2,5,Case Study: The Model That Scored 100%,How was the label made?
+2,5,Case Study: The Model That Scored 100%,"What does the one-line formula score, with no learning?"
+2,5,Case Study: The Model That Scored 100%,What does a tree three levels deep score on income and rent alone?
+2,5,Case Study: The Model That Scored 100%,"With income and rent removed, the forest scores 82.8%. What does always answering 'high' score?"
+2,5,Case Study: The Model That Scored 100%,What is the 'real learning' in the case?
+2,5,Case Study: The Model That Scored 100%,Why are 77% of rows 'high'?
+2,5,Case Study: The Model That Scored 100%,What does the case say about the three-level tree compared with the 200-tree forest?
+2,6,"Lab: Training, Testing and Agreeing",What accuracy does the forest reach with income and rent as inputs?
+2,6,"Lab: Training, Testing and Agreeing",Why is that score called leakage?
+2,6,"Lab: Training, Testing and Agreeing",Which inputs remain in Part 2?
+2,6,"Lab: Training, Testing and Agreeing","With 300 training rows, what happens as the tree grows deeper?"
+2,6,"Lab: Training, Testing and Agreeing",What does the space between the training and test lines show?
+2,6,"Lab: Training, Testing and Agreeing","What happens to the gap with 20,000 training rows?"
+2,6,"Lab: Training, Testing and Agreeing",What does the commonest label alone score on the test rows?
+2,6,"Lab: Training, Testing and Agreeing",What does the first machine run's kappa against the person come to?
+2,6,"Lab: Training, Testing and Agreeing",The four later runs agree with the person on 73 to 77 passages. What is their kappa range?
+2,6,"Lab: Training, Testing and Agreeing",Why does kappa sit well below raw agreement here?
+2,7,"Lab (guided): Confusion, Precision, Recall and Kappa","At the 0.5 line, how many junk messages does the filter catch and miss?"
+2,7,"Lab (guided): Confusion, Precision, Recall and Kappa","At the 0.5 line, how many false alarms are there?"
+2,7,"Lab (guided): Confusion, Precision, Recall and Kappa",What are recall and precision at the 0.5 line?
+2,7,"Lab (guided): Confusion, Precision, Recall and Kappa",What happens at the 0.99 line?
+2,7,"Lab (guided): Confusion, Precision, Recall and Kappa","At the 0.1 line, how many real messages are flagged?"
+2,7,"Lab (guided): Confusion, Precision, Recall and Kappa","For the nursing unit, what does a line of 0.99 cost compared with the default?"
+2,7,"Lab (guided): Confusion, Precision, Recall and Kappa",Why does the lab say accuracy (0.980) hides something?
+2,7,"Lab (guided): Confusion, Precision, Recall and Kappa","How often do the two filters agree, and what would chance give?"
+2,7,"Lab (guided): Confusion, Precision, Recall and Kappa",What is the two filters' kappa?
+2,7,"Lab (guided): Confusion, Precision, Recall and Kappa",Why is chance agreement so high between the two filters?
+2,8,Challenge Lab: An Honest Predictor,What is the label in this challenge?
+2,8,Challenge Lab: An Honest Predictor,Which inputs are forbidden?
+2,8,Challenge Lab: An Honest Predictor,"Which years do you train on, and which do you test on?"
+2,8,Challenge Lab: An Honest Predictor,What baseline must you report beside your test accuracy?
+2,8,Challenge Lab: An Honest Predictor,What model does the starting point use?
+2,8,Challenge Lab: An Honest Predictor,What must you write for each input?
+2,8,Challenge Lab: An Honest Predictor,The starting tree scores 0.818 on training years. Is that your result?
+2,8,Challenge Lab: An Honest Predictor,Why does this challenge forbid income and rent?
+2,8,Challenge Lab: An Honest Predictor,Is there an answer note?
+2,8,Challenge Lab: An Honest Predictor,What should your final paragraph discuss?
+2,0,Module quiz,Why is a model tested on a set it never saw in training?
+2,0,Module quiz,A tree scores 99% on training data and 70% on test data. What is the most likely problem?
+2,0,Module quiz,The housing model scored 100% because...
+2,0,Module quiz,Two coders agree on 90 of 100 items. Both mark 95% of items 'yes'. What does kappa tell you that 90% does not?
+2,0,Module quiz,A model flags 50 invoices as fraud; 10 really are. There were 40 frauds in all. What is its recall?
+3,1,Lecture: The Best Straight Line,What does linear regression predict?
+3,1,Lecture: The Best Straight Line,What does least squares make as small as possible?
+3,1,Lecture: The Best Straight Line,What did Galton (1886) notice that gave regression its name?
+3,1,Lecture: The Best Straight Line,What is the slope of a regression line?
+3,1,Lecture: The Best Straight Line,What is the intercept?
+3,1,Lecture: The Best Straight Line,"With several inputs, how is each slope read?"
+3,1,Lecture: The Best Straight Line,R squared of 1 means...
+3,1,Lecture: The Best Straight Line,Which does the lecture say is often more useful to a reader than R squared?
+3,1,Lecture: The Best Straight Line,A slope for 'years since arrival' is positive. What does the lecture say it does NOT show?
+3,1,Lecture: The Best Straight Line,"When a regression fills in a missing value, what is the fill-in, according to the lecture?"
+3,2,Reading for Instructors,What is Galton (1886) the origin of?
+3,2,Reading for Instructors,Why does the reading ask instructors to read Galton with care?
+3,2,Reading for Instructors,Where was Galton's paper published?
+3,2,Reading for Instructors,"What does the SlaveVoyages 'Methodology' page explain, according to the reading?"
+3,2,Reading for Instructors,What is the SlaveVoyages methodology the basis of in this module?
+3,2,Reading for Instructors,The 'AI in the News' task looks for reports that fill a gap with a model. Which example is given?
+3,2,Reading for Instructors,What question does the news task ask about such reports?
+3,2,Reading for Instructors,What does the title of Galton's paper say heights regress towards?
+3,2,Reading for Instructors,Which two kinds of column does the SlaveVoyages reading distinguish?
+3,2,Reading for Instructors,What should students discuss alongside Galton's method?
+3,3,Use Case: Planning Delivery Times,What does the courier want to quote?
+3,3,Use Case: Planning Delivery Times,Which inputs does the analyst fit?
+3,3,Use Case: Planning Delivery Times,The model reports 2.1 minutes per kilometre. What is that?
+3,3,Use Case: Planning Delivery Times,What are residuals?
+3,3,Use Case: Planning Delivery Times,Winter and rural routes sit above the line all season. What does that suggest?
+3,3,Use Case: Planning Delivery Times,Why is rush hour a problem for this model?
+3,3,Use Case: Planning Delivery Times,Which risk does the use case list?
+3,3,Use Case: Planning Delivery Times,Which discussion question does the use case ask?
+3,3,Use Case: Planning Delivery Times,How many past deliveries does the courier have?
+3,3,Use Case: Planning Delivery Times,Which source is cited for the method?
+3,4,Case Study: Filling the Gaps in the Slave Voyages Records,How many voyages does the database record in this case?
+3,4,Case Study: Filling the Gaps in the Slave Voyages Records,For how many voyages do the sources give no count of people landed?
+3,4,Case Study: Filling the Gaps in the Slave Voyages Records,How many people landed does counting recorded voyages alone give?
+3,4,Case Study: Filling the Gaps in the Slave Voyages Records,What total does the regression fill-in give?
+3,4,Case Study: Filling the Gaps in the Slave Voyages Records,What range do the other assumptions give?
+3,4,Case Study: Filling the Gaps in the Slave Voyages Records,What is the database's own imputed total for the same voyages?
+3,4,Case Study: Filling the Gaps in the Slave Voyages Records,Why are the published Estimates (10.70 million) higher than all these totals?
+3,4,Case Study: Filling the Gaps in the Slave Voyages Records,How does the case describe the regression's fill-in?
+3,4,Case Study: Filling the Gaps in the Slave Voyages Records,The 25th and 75th percentile scenarios differ by 2.65 million people. What is that difference?
+3,4,Case Study: Filling the Gaps in the Slave Voyages Records,What does the case say is lost when a model's fill-in is written into a column without a mark?
+3,5,Lab: A Line Through Income,What does each row of the income data describe?
+3,5,Lab: A Line Through Income,What slope does the lab find for years since arrival?
+3,5,Lab: A Line Through Income,What R squared does the straight line reach?
+3,5,Lab: A Line Through Income,Why does year 0 sit far below the line?
+3,5,Lab: A Line Through Income,What does a degree-2 curve raise R squared to?
+3,5,Lab: A Line Through Income,What share of the figures does the lab hide on purpose?
+3,5,Lab: A Line Through Income,Which fill-in misses less on the hidden figures?
+3,5,Lab: A Line Through Income,About how much does the group average miss per figure?
+3,5,Lab: A Line Through Income,Why does the regression miss more here?
+3,5,Lab: A Line Through Income,"In the slave voyages case, which mattered more, according to the lab?"
+3,6,Lab (guided): Slopes and Residuals on Open Health Data,How many patients are in the diabetes data?
+3,6,Lab (guided): Slopes and Residuals on Open Health Data,What does 'progression' measure?
+3,6,Lab (guided): Slopes and Residuals on Open Health Data,What slope does BMI alone give?
+3,6,Lab (guided): Slopes and Residuals on Open Health Data,What test R squared does BMI alone reach?
+3,6,Lab (guided): Slopes and Residuals on Open Health Data,What test R squared do all ten inputs reach?
+3,6,Lab (guided): Slopes and Residuals on Open Health Data,What happens to BMI's slope when the other nine inputs are added?
+3,6,Lab (guided): Slopes and Residuals on Open Health Data,Why does BMI's slope change when others are added?
+3,6,Lab (guided): Slopes and Residuals on Open Health Data,Which input has the largest slope in the full model?
+3,6,Lab (guided): Slopes and Residuals on Open Health Data,"Why is a large slope not the same as a large effect, according to the lab?"
+3,6,Lab (guided): Slopes and Residuals on Open Health Data,How much does the full model miss on average?
+3,7,Challenge Lab: Filling Gaps Honestly,What share of income figures is hidden in the challenge?
+3,7,Challenge Lab: Filling Gaps Honestly,What must you estimate?
+3,7,Challenge Lab: Filling Gaps Honestly,How many fill-in methods must you use at least?
+3,7,Challenge Lab: Filling Gaps Honestly,When must you report your totals and range?
+3,7,Challenge Lab: Filling Gaps Honestly,Which case study is this challenge modelled on?
+3,7,Challenge Lab: Filling Gaps Honestly,What does the starting point use as its fill-in?
+3,7,Challenge Lab: Filling Gaps Honestly,What sentence must you be able to give a reader?
+3,7,Challenge Lab: Filling Gaps Honestly,How many times may you reveal the truth?
+3,7,Challenge Lab: Filling Gaps Honestly,What must you say after revealing the truth?
+3,7,Challenge Lab: Filling Gaps Honestly,Is there an answer note?
+3,0,Module quiz,"A regression reports a slope of 1,700 for 'years since arrival' predicting income in dollars. What does it mean?"
+3,0,Module quiz,What does least squares make as small as possible?
+3,0,Module quiz,"In the slave voyages case, what was the regression's fill-in best described as?"
+3,0,Module quiz,Residuals for rural deliveries are all positive. What does that suggest?
+3,0,Module quiz,R squared of 0 means...
+4,1,Lecture: From a Score to a Probability,What kind of answer does logistic regression give in this lecture?
+4,1,Lecture: From a Score to a Probability,What does the logistic function do?
+4,1,Lecture: From a Score to a Probability,"For a text classifier, what is each input?"
+4,1,Lecture: From a Score to a Probability,What does a word's weight say?
+4,1,Lecture: From a Score to a Probability,Who set out the method for binary outcomes in 1958?
+4,1,Lecture: From a Score to a Probability,What does TF-IDF do to a word that appears in almost every document?
+4,1,Lecture: From a Score to a Probability,"In the classroom frame, who picks the categories and labels the examples?"
+4,1,Lecture: From a Score to a Probability,Why does logistic regression miss a phrase like 'not good'?
+4,1,Lecture: From a Score to a Probability,"If every politics story in the training set names one president, what may the model learn?"
+4,1,Lecture: From a Score to a Probability,"When is a probability of 0.9 meaningful, according to the lecture?"
+4,2,Lecture: Learning from a Few Labels,Why are labels scarce?
+4,2,Lecture: Learning from a Few Labels,What does semi-supervised learning use?
+4,2,Lecture: Learning from a Few Labels,What is the simplest version of semi-supervised learning named in the lecture?
+4,2,Lecture: Learning from a Few Labels,Who used the self-training idea for word senses in 1995?
+4,2,Lecture: Learning from a Few Labels,"In self-training, which unlabelled examples does the model label first?"
+4,2,Lecture: Learning from a Few Labels,What is a pseudo-label?
+4,2,Lecture: Learning from a Few Labels,Why can self-training make a bias grow?
+4,2,Lecture: Learning from a Few Labels,"When does self-training help most, according to the lecture?"
+4,2,Lecture: Learning from a Few Labels,What is the honest comparison for self-training?
+4,2,Lecture: Learning from a Few Labels,What does the lecture say the case study's answer was on whether unlabelled data helped?
+4,3,Reading for Instructors,Which reading is the founding paper of logistic regression?
+4,3,Reading for Instructors,Where was Cox's paper published?
+4,3,Reading for Instructors,What does the reading suggest instructors read in Cox (1958)?
+4,3,Reading for Instructors,What is Yarowsky (1995) about?
+4,3,Reading for Instructors,Where was Yarowsky's paper presented?
+4,3,Reading for Instructors,What is MasakhaNEWS?
+4,3,Reading for Instructors,Which community built MasakhaNEWS?
+4,3,Reading for Instructors,Where is MasakhaNEWS used in this module?
+4,3,Reading for Instructors,What does the 'AI in the News' task ask you to find?
+4,3,Reading for Instructors,What question does the news task ask about the classifier?
+4,4,Use Case: Tagging a Newsroom's Archive,Which industry is this use case from?
+4,4,Use Case: Tagging a Newsroom's Archive,How many untagged stories does the newspaper have?
+4,4,Use Case: Tagging a Newsroom's Archive,Which years do the stories cover?
+4,4,Use Case: Tagging a Newsroom's Archive,How many stories do editors tag by hand?
+4,4,Use Case: Tagging a Newsroom's Archive,How are the hand-tagged stories chosen?
+4,4,Use Case: Tagging a Newsroom's Archive,What does the logistic regression learn?
+4,4,Use Case: Tagging a Newsroom's Archive,How many of the model's tags do editors check?
+4,4,Use Case: Tagging a Newsroom's Archive,What is the optional step 4?
+4,4,Use Case: Tagging a Newsroom's Archive,Which risk does the use case list?
+4,4,Use Case: Tagging a Newsroom's Archive,Which discussion question does the use case ask?
+4,5,Case Study: Which Corpus Is This Sentence From?,What did the original classifier try to tell apart?
+4,5,Case Study: Which Corpus Is This Sentence From?,Which method did the original use?
+4,5,Case Study: Which Corpus Is This Sentence From?,What accuracy did the original report?
+4,5,Case Study: Which Corpus Is This Sentence From?,"How many of the 2,617 test sentences also appeared in training?"
+4,5,Case Study: Which Corpus Is This Sentence From?,Why did the same sentence appear in several rows?
+4,5,Case Study: Which Corpus Is This Sentence From?,Why was the sanctuary-declarations corpus removed?
+4,5,Case Study: Which Corpus Is This Sentence From?,What macro-F1 did the re-check find when whole documents were kept on one side of the split?
+4,5,Case Study: Which Corpus Is This Sentence From?,Why does splitting by document give a lower score than splitting sentences at random?
+4,5,Case Study: Which Corpus Is This Sentence From?,How much did self-training change the few-label scores?
+4,5,Case Study: Which Corpus Is This Sentence From?,Why did self-training at 2% of labels add no pseudo-labels?
+4,6,"Lab: Politics or Not, in Nigerian Pidgin",How many Nigerian Pidgin articles does the lab use?
+4,6,"Lab: Politics or Not, in Nigerian Pidgin",What yes or no question does the classifier answer?
+4,6,"Lab: Politics or Not, in Nigerian Pidgin",What F1 does the classifier reach with all 630 training labels?
+4,6,"Lab: Politics or Not, in Nigerian Pidgin",Which of these is among the top politics words that names people or parties of the time?
+4,6,"Lab: Politics or Not, in Nigerian Pidgin","Which words push away from politics, and what does that show?"
+4,6,"Lab: Politics or Not, in Nigerian Pidgin",How does the lab describe what the model learned from 'her' and 'she'?
+4,6,"Lab: Politics or Not, in Nigerian Pidgin",What F1 does the classifier reach with only 40 labels?
+4,6,"Lab: Politics or Not, in Nigerian Pidgin","At a threshold of 0.8, how many pseudo-labels does self-training add?"
+4,6,"Lab: Politics or Not, in Nigerian Pidgin","At a threshold of 0.6, what happens?"
+4,6,"Lab: Politics or Not, in Nigerian Pidgin",100 labels gave a lower F1 (0.883) than 40. What does the lab advise?
+4,7,Lab (public records): The Odds of a Higher Impact Level,What are the 26 rows in this lab?
+4,7,Lab (public records): The Odds of a Higher Impact Level,How many of the 26 systems were printed at impact level 2?
+4,7,Lab (public records): The Odds of a Higher Impact Level,How many answer columns does the model use as inputs?
+4,7,Lab (public records): The Odds of a Higher Impact Level,What is the model's accuracy on the same 26 systems it learned from?
+4,7,Lab (public records): The Odds of a Higher Impact Level,A 'yes' on whether the system is used by a different part of the organisation than built it multiplies the odds of level 2 by...
+4,7,Lab (public records): The Odds of a Higher Impact Level,How does leave-one-out testing work here?
+4,7,Lab (public records): The Odds of a Higher Impact Level,What leave-one-out accuracy does the model reach at C=0.1?
+4,7,Lab (public records): The Odds of a Higher Impact Level,What does always answering 'level 2' score?
+4,7,Lab (public records): The Odds of a Higher Impact Level,What happens as C rises from 0.1 to 5 (the model is held back less)?
+4,7,Lab (public records): The Odds of a Higher Impact Level,What would you need before reporting the odds as a finding about how departments fill in the form?
+4,8,Challenge Lab: Which Fifty to Label?,Which language are the challenge's articles in?
+4,8,Challenge Lab: Which Fifty to Label?,How many labels may you use at most?
+4,8,Challenge Lab: Which Fifty to Label?,How many articles may you choose from?
+4,8,Challenge Lab: Which Fifty to Label?,What is the baseline to beat?
+4,8,Challenge Lab: Which Fifty to Label?,How may you obtain labels?
+4,8,Challenge Lab: Which Fifty to Label?,What may you look at freely?
+4,8,Challenge Lab: Which Fifty to Label?,How many times may you test on the held-out articles?
+4,8,Challenge Lab: Which Fifty to Label?,Which score is reported on the test?
+4,8,Challenge Lab: Which Fifty to Label?,Which strategy does the challenge give as an example?
+4,8,Challenge Lab: Which Fifty to Label?,Is there an answer note?
+4,0,Module quiz,What does the logistic function do in logistic regression?
+4,0,Module quiz,Why does TF-IDF lower the weight of a word like 'the'?
+4,0,Module quiz,"In self-training, what is added to the training set?"
+4,0,Module quiz,The transmig classifier's accuracy fell from 0.95 when re-checked. What was the main cause?
+4,0,Module quiz,"To know whether unlabelled data helped, compare with..."
+5,1,"Lecture: Twenty Questions, a Hundred Times",Which question does a decision tree ask first?
+5,1,"Lecture: Twenty Questions, a Hundred Times",What is each path from the top of a tree to a leaf?
+5,1,"Lecture: Twenty Questions, a Hundred Times",Why can a shallow tree be checked by a person?
+5,1,"Lecture: Twenty Questions, a Hundred Times",What happens when a tree grows very deep?
+5,1,"Lecture: Twenty Questions, a Hundred Times",Who introduced the random forest in 2001?
+5,1,"Lecture: Twenty Questions, a Hundred Times",How does each tree in a random forest differ from the others?
+5,1,"Lecture: Twenty Questions, a Hundred Times",Why does averaging many trees help?
+5,1,"Lecture: Twenty Questions, a Hundred Times","What does a forest's feature importance say, according to the lecture?"
+5,1,"Lecture: Twenty Questions, a Hundred Times","For which inputs is importance inflated, according to the lecture?"
+5,1,"Lecture: Twenty Questions, a Hundred Times",What does it mean for a model to be calibrated?
+5,2,Reading for Instructors,Where was Breiman's 'Random forests' published?
+5,2,Reading for Instructors,Which sections of 'Random forests' does the reading point to?
+5,2,Reading for Instructors,What is 'Statistical modeling: The two cultures' about?
+5,2,Reading for Instructors,Where was 'The two cultures' published?
+5,2,Reading for Instructors,Why does the reading call 'The two cultures' the best short reading for this module?
+5,2,Reading for Instructors,What else does the reading ask instructors to read alongside 'The two cultures'?
+5,2,Reading for Instructors,Who wrote both readings?
+5,2,Reading for Instructors,In which year were both readings published?
+5,2,Reading for Instructors,What does the 'AI in the News' task ask you to look for?
+5,2,Reading for Instructors,What should you ask about the risk score you find?
+5,3,Use Case: Which Families Need a Follow-Up Visit?,Which industry is this use case from?
+5,3,Use Case: Which Families Need a Follow-Up Visit?,How many follow-up visits a year can staff make?
+5,3,Use Case: Which Families Need a Follow-Up Visit?,How many families are enrolled?
+5,3,Use Case: Which Families Need a Follow-Up Visit?,What does the programme want to rank families by?
+5,3,Use Case: Which Families Need a Follow-Up Visit?,Which of these is among the past records used as the textbook?
+5,3,Use Case: Which Families Need a Follow-Up Visit?,What does the depth-3 tree give staff?
+5,3,Use Case: Which Families Need a Follow-Up Visit?,What is the forest's advantage and drawback?
+5,3,Use Case: Which Families Need a Follow-Up Visit?,How is either model's '70% likely' checked?
+5,3,Use Case: Which Families Need a Follow-Up Visit?,Which risk does the use case list?
+5,3,Use Case: Which Families Need a Follow-Up Visit?,Which discussion question does the use case ask?
+5,4,"Case Study: A Forest, a Tree and a Formula","How many trees, and how deep, was BridgeQuest's housing-stress forest?"
+5,4,"Case Study: A Forest, a Tree and a Formula",What had Module 2 shown about the forest's label?
+5,4,"Case Study: A Forest, a Tree and a Formula","What did a tree three questions deep, on income and rent alone, score?"
+5,4,"Case Study: A Forest, a Tree and a Formula",Which of these is one of that tree's rules?
+5,4,"Case Study: A Forest, a Tree and a Formula",What did the tree find from the data?
+5,4,"Case Study: A Forest, a Tree and a Formula","Without the leak, on years since arrival, city and category alone, what did the forest score?"
+5,4,"Case Study: A Forest, a Tree and a Formula",What does always answering 'high' score in that setting?
+5,4,"Case Study: A Forest, a Tree and a Formula","In the lowest calibration group, the forest said 0.38 and 0.29 were high. What is that?"
+5,4,"Case Study: A Forest, a Tree and a Formula",Why does the case say calibration matters more than accuracy here?
+5,4,"Case Study: A Forest, a Tree and a Formula",What does the case call the honest summary of what was learned?
+5,5,Lab: Growing Trees and Forests,"What does the lab predict, and without which inputs?"
+5,5,Lab: Growing Trees and Forests,What does the depth-3 tree score on the test set?
+5,5,Lab: Growing Trees and Forests,What does always answering 'high' score?
+5,5,Lab: Growing Trees and Forests,What is the tree's first question about?
+5,5,Lab: Growing Trees and Forests,Which is one of the tree's rules for 'not high'?
+5,5,Lab: Growing Trees and Forests,What does the forest score on the test set?
+5,5,Lab: Growing Trees and Forests,What is the cost of the forest's extra accuracy?
+5,5,Lab: Growing Trees and Forests,"In the lowest fifth, the forest gives about 0.19 and only 0.07 are high. What is that?"
+5,5,Lab: Growing Trees and Forests,"In the upper fifths, the forest says 0.94 to 0.99 where nearly all are high. What is that?"
+5,5,Lab: Growing Trees and Forests,What does the lab say a forest's probability is?
+5,6,Lab (guided): Trees and Forests on Open Health Data,What yes or no question does the lab ask about each patient?
+5,6,Lab (guided): Trees and Forests on Open Health Data,Which measure does the depth-2 tree ask about first?
+5,6,Lab (guided): Trees and Forests on Open Health Data,"Above the first cut-off, the tree asks about blood pressure. What do its two answers lead to?"
+5,6,Lab (guided): Trees and Forests on Open Health Data,What does the depth-2 tree score on the test set?
+5,6,Lab (guided): Trees and Forests on Open Health Data,What happens to training accuracy as the tree grows without limit?
+5,6,Lab (guided): Trees and Forests on Open Health Data,At which depth does the 5-fold test score peak?
+5,6,Lab (guided): Trees and Forests on Open Health Data,How does the forest of 300 trees compare with the two-question tree here?
+5,6,Lab (guided): Trees and Forests on Open Health Data,What lesson does the lab draw from the forest's score?
+5,6,Lab (guided): Trees and Forests on Open Health Data,Where does the built-in impurity importance rank the column of random numbers?
+5,6,Lab (guided): Trees and Forests on Open Health Data,Which inputs clearly matter under permutation importance?
+5,7,Challenge Lab: Honest Percentages,What must you improve in this challenge?
+5,7,Challenge Lab: Honest Percentages,Which inputs are forbidden?
+5,7,Challenge Lab: Honest Percentages,How is the Brier score computed?
+5,7,Challenge Lab: Honest Percentages,Which Brier score is best?
+5,7,Challenge Lab: Honest Percentages,How many times may you score on the test rows?
+5,7,Challenge Lab: Honest Percentages,"What must accuracy, cut at 0.5, stay at or above?"
+5,7,Challenge Lab: Honest Percentages,What Brier score does the starting forest print?
+5,7,Challenge Lab: Honest Percentages,Which kind of change does the challenge suggest you might try?
+5,7,Challenge Lab: Honest Percentages,What must you tell a player in one sentence?
+5,7,Challenge Lab: Honest Percentages,Is there an answer note?
+5,0,Module quiz,What does each path from the top of a decision tree to a leaf give you?
+5,0,Module quiz,Why does a random forest grow many trees on random samples?
+5,0,Module quiz,A model says '70% likely' for 100 cases and 40 turn out yes. The model is...
+5,0,Module quiz,Feature importance tells you...
+5,0,Module quiz,"In the case study, what did a three-question tree on income and rent score?"
+6,1,Lecture: Words as Witnesses,What does Bayes' rule turn 'how likely is this evidence if the message is junk?' into?
+6,1,Lecture: Words as Witnesses,How does Naive Bayes treat each word?
+6,1,Lecture: Words as Witnesses,What is the prior?
+6,1,Lecture: Words as Witnesses,Why is the method called naive?
+6,1,Lecture: Words as Witnesses,"In the classroom frame, what does the student do?"
+6,1,Lecture: Words as Witnesses,"Who built the first learned junk-mail filter with Naive Bayes, in 1998?"
+6,1,Lecture: Words as Witnesses,Which small words did Mosteller and Wallace count?
+6,1,Lecture: Words as Witnesses,What does Naive Bayes ignore?
+6,1,Lecture: Words as Witnesses,What is smoothing?
+6,1,Lecture: Words as Witnesses,Why are Naive Bayes probabilities often too extreme?
+6,2,Reading for Instructors,Where was Mosteller and Wallace (1963) published?
+6,2,Reading for Instructors,What does the reading call Mosteller and Wallace (1963)?
+6,2,Reading for Instructors,Which sections of Mosteller and Wallace does the reading suggest?
+6,2,Reading for Instructors,What is Sahami et al. (1998) about?
+6,2,Reading for Instructors,Where was Sahami et al. presented?
+6,2,Reading for Instructors,How did Sahami et al. treat the two kinds of mistake?
+6,2,Reading for Instructors,How many authors does Sahami et al. have?
+6,2,Reading for Instructors,What does the 'AI in the News' task ask you to look for?
+6,2,Reading for Instructors,Which group does the news task ask about?
+6,2,Reading for Instructors,What should you ask about the detector?
+6,3,Use Case: Sorting Phishing Reports,Which industry is this use case from?
+6,3,Use Case: Sorting Phishing Reports,How many reports does the security team receive a week?
+6,3,Use Case: Sorting Phishing Reports,What does the team want to do?
+6,3,Use Case: Sorting Phishing Reports,What forms the textbook?
+6,3,Use Case: Sorting Phishing Reports,"Besides words, which features does Naive Bayes count here?"
+6,3,Use Case: Sorting Phishing Reports,Which reports get an automatic reply?
+6,3,Use Case: Sorting Phishing Reports,What happens to the rest?
+6,3,Use Case: Sorting Phishing Reports,Which discussion question does the use case ask?
+6,3,Use Case: Sorting Phishing Reports,Which risk does the use case list?
+6,3,Use Case: Sorting Phishing Reports,Which other risk does it list?
+6,4,Case Study: Who Wrote the Disputed Federalist Papers?,How many Federalist Papers were there?
+6,4,Case Study: Who Wrote the Disputed Federalist Papers?,Under which pen name were they published?
+6,4,Case Study: Who Wrote the Disputed Federalist Papers?,How many papers were disputed between Hamilton and Madison?
+6,4,Case Study: Who Wrote the Disputed Federalist Papers?,Why did Mosteller and Wallace set aside topic words?
+6,4,Case Study: Who Wrote the Disputed Federalist Papers?,Which word did Hamilton write often and Madison almost never?
+6,4,Case Study: Who Wrote the Disputed Federalist Papers?,Which word did Madison use where Hamilton wrote 'while'?
+6,4,Case Study: Who Wrote the Disputed Federalist Papers?,To whom did Mosteller and Wallace attribute the twelve disputed papers?
+6,4,Case Study: Who Wrote the Disputed Federalist Papers?,Which disputed paper was the least clear?
+6,4,Case Study: Who Wrote the Disputed Federalist Papers?,"Why do function words work, according to the case?"
+6,4,Case Study: Who Wrote the Disputed Federalist Papers?,"Why did the result convince historians, according to the case?"
+6,5,Lab: Hamilton or Madison?,How many disputed papers are in the lab's data?
+6,5,Lab: Hamilton or Madison?,About how often does Hamilton use 'upon'?
+6,5,Lab: Hamilton or Madison?,Where do the disputed papers sit on 'upon' and 'whilst'?
+6,5,Lab: Hamilton or Madison?,How is the classifier checked on the known papers?
+6,5,Lab: Hamilton or Madison?,How many known papers does leave-one-out attribute correctly?
+6,5,Lab: Hamilton or Madison?,How many of the twelve disputed papers does Naive Bayes give to Madison?
+6,5,Lab: Hamilton or Madison?,Which paper goes to Hamilton in the lab?
+6,5,Lab: Hamilton or Madison?,Why does the lab call the 1.000 probabilities too extreme?
+6,5,Lab: Hamilton or Madison?,Which words weigh most in the lab's model?
+6,5,Lab: Hamilton or Madison?,What happens on short extracts?
+6,6,Lab (guided): Naive Bayes by Hand on Text Messages,How many junk messages are in the training half?
+6,6,Lab (guided): Naive Bayes by Hand on Text Messages,How many times as likely in junk is 'claim'?
+6,6,Lab (guided): Naive Bayes by Hand on Text Messages,Why is 'claim' so strongly junk?
+6,6,Lab (guided): Naive Bayes by Hand on Text Messages,"What is the prior log-odds of junk, and why is it negative?"
+6,6,Lab (guided): Naive Bayes by Hand on Text Messages,What P(junk) does 'Call me when you get home' get?
+6,6,Lab (guided): Naive Bayes by Hand on Text Messages,How does the hand calculation compare with the library?
+6,6,Lab (guided): Naive Bayes by Hand on Text Messages,"Without smoothing, what happens to 'Free txt now, call to win. Later'?"
+6,6,Lab (guided): Naive Bayes by Hand on Text Messages,Which smoothing value gives the best test accuracy in the lab?
+6,6,Lab (guided): Naive Bayes by Hand on Text Messages,What share of test messages get a probability above 0.999 or below 0.001?
+6,6,Lab (guided): Naive Bayes by Hand on Text Messages,"Of the 2,328 near-certain answers, how many are wrong?"
+6,7,Challenge Lab: The Fewest Words,How many words may you choose at most?
+6,7,Challenge Lab: The Fewest Words,From which list must the words come?
+6,7,Challenge Lab: The Fewest Words,How is your choice scored?
+6,7,Challenge Lab: The Fewest Words,What is the best possible score?
+6,7,Challenge Lab: The Fewest Words,"If two choices tie, which wins?"
+6,7,Challenge Lab: The Fewest Words,What does the starting point with 'the' and 'of' score?
+6,7,Challenge Lab: The Fewest Words,How many times do you run disputed(words)?
+6,7,Challenge Lab: The Fewest Words,Which hint does the challenge give for finding words?
+6,7,Challenge Lab: The Fewest Words,What must you say in one sentence at the end?
+6,7,Challenge Lab: The Fewest Words,Is there an answer note?
+6,0,Module quiz,Why is Naive Bayes called 'naive'?
+6,0,Module quiz,What does the 'prior' stand for in a spam filter?
+6,0,Module quiz,Why did Mosteller and Wallace count words like 'upon' and 'by'?
+6,0,Module quiz,What is smoothing for?
+6,0,Module quiz,Which papers did Mosteller and Wallace attribute to Madison?

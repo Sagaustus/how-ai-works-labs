@@ -1,0 +1,27 @@
+submission_id,department,title,form,answered_yes_no
+3,Immigration,Advanced Analytics Triage of Visitor Record Applications,0.9.1,13
+8,Immigration,Automated Triage and Positive Eligibility Determinations of In-Canada Work Permit Applications,0.10.0,13
+9,Employment and Social Development Canada,Old Age Security Extended Absence Leave Prioritization,0.10.0,13
+12,Immigration,Passport Program Facial Recognition System,0.10.0,13
+21,Immigration,Integrity trends analysis tool,0.10.0,13
+22,Employment and Social Development Canada,Classification of E.I. claim recalculations using Machine Learning,0.9.1,13
+28,Treasury Board of Canada Secretariat,Using artificial intelligence (AI) to automate candidate evaluations in the staffing process's assessment phase,0.10.0,13
+32,Employment and Social Development Canada,Machine Learning Workload,0.10.0,13
+35,Immigration,Advanced Analytics Triage of Overseas Temporary Resident Visa Applications,0.9.1,13
+38,Immigration,Administrative Activities Support Tool (AAST),0.10.0,13
+47,Veterans Affairs Canada,Mental Health Benefit,0.9.1,13
+48,Veterans Affairs Canada,Automation Development to Support Disability Benefit Decision Making,0.9.1,15
+53,Immigration,Automation Tools to help process privately sponsored refugee applications,0.9.1,13
+54,Public Health Agency of Canada,ArriveCAN Proof of Vaccination Recognition,0.9.1,13
+59,Employment and Social Development Canada,Temporary Foreign Worker Program Case Selection Algorithm,0.10.0,13
+64,Immigration,International Experience Canada (IEC) Work Permit Eligibility Model,0.10.0,13
+68,Immigration,Automate the review of non-complex applications for Temporary Resident Visas and Work Permits made under the Canada-Ukraine Authorization for Emergency Travel (CUAET),0.9.1,13
+75,Transport Canada,Pre-load Air Cargo Targeting (PACT) Program,0.10.0,13
+83,Treasury Board of Canada Secretariat,ATIP Digital Services,0.9.1,13
+86,Employment and Social Development Canada,Repayment Assistance Plan – Enhanced Verification Model (RAP-EVM),0.10.0,13
+89,Immigration,Spouse or Common-Law Partner in Canada Advanced Analytics,0.9.1,13
+95,Employment and Social Development Canada,Record of Employments (ROE) Comments Assessment,0.10.0,13
+97,Canada Border Services Agency,Client Reporting and Engagement System (CRES/ReportIn) / Système de Rapports et d’engagement des Clients (SREC)/JeMePrésente,0.10.0,13
+109,Immigration,Passport Program Modernization Initiative,0.9.1,13
+112,Immigration,,0.10.0,13
+120,Public Services and Procurement Canada,Leveraging Artificial Intelligence (AI) for backlog reduction: AI assistant prototype,0.10.0,15

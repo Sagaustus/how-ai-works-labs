@@ -1,0 +1,501 @@
+run,corpus,unit_id,human_primary,human_secondary,machine_primary,machine_secondary,confidence,provider,prompt_version
+round1,canadian,4,metadata_navigation,metadata_navigation,factual_claim,,0.85,Claude,v1
+round1,canadian,105,factual_claim,institutional_critique,ideological_critique,,0.8,Claude,v1
+round1,canadian,188,ideological_critique,definitional_argument,metadata_navigation,,0.95,Claude,v1
+round1,canadian,84,metadata_navigation,ideological_critique,problem_statement,ideological_critique,0.75,Claude,v1
+round1,canadian,24,ideological_critique,consequence_projection,factual_claim,,0.85,Claude,v1
+round1,canadian,167,factual_claim,policy_proposal,metadata_navigation,,0.95,Claude,v1
+round1,canadian,322,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,canadian,140,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,canadian,232,metadata_navigation,problem_statement,problem_statement,,0.8,Claude,v1
+round1,canadian,44,problem_statement,institutional_critique,metadata_navigation,,0.95,Claude,v1
+round1,heritage,26,metadata_navigation,factual_claim,factual_claim,,0.85,Claude,v1
+round1,heritage,50,factual_claim,legal_analysis,factual_claim,institutional_critique,0.8,Claude,v1
+round1,heritage,6,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,heritage,33,ideological_critique,problem_statement,ideological_critique,institutional_critique,0.75,Claude,v1
+round1,heritage,145,ideological_critique,problem_statement,ideological_critique,definitional_argument,0.8,Claude,v1
+round1,heritage,6,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,heritage,25,consequence_projection,ideological_critique,problem_statement,ideological_critique,0.75,Claude,v1
+round1,heritage,54,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,heritage,54,metadata_navigation,ideological_critique,institutional_critique,,0.75,Claude,v1
+round1,heritage,16,ideological_critique,institutional_critique,personal_narrative,,0.8,Claude,v1
+round1,canadian,127,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,canadian,103,factual_claim,problem_statement,factual_claim,,0.85,Claude,v1
+round1,canadian,166,factual_claim,definitional_argument,factual_claim,,0.75,Claude,v1
+round1,canadian,347,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,canadian,121,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,canadian,70,legal_analysis,problem_statement,legal_analysis,institutional_critique,0.82,Claude,v1
+round1,canadian,315,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,canadian,252,definitional_argument,ideological_critique,definitional_argument,ideological_critique,0.78,Claude,v1
+round1,canadian,226,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,canadian,180,policy_proposal,institutional_critique,policy_proposal,,0.88,Claude,v1
+round1,canadian,25,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,canadian,113,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,canadian,137,definitional_argument,factual_claim,factual_claim,,0.72,Claude,v1
+round1,canadian,32,consequence_projection,factual_claim,consequence_projection,problem_statement,0.8,Claude,v1
+round1,canadian,78,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,canadian,7,ideological_critique,definitional_argument,comparative_analysis,,0.65,Claude,v1
+round1,canadian,74,consequence_projection,policy_proposal,consequence_projection,,0.75,Claude,v1
+round1,canadian,23,comparative_analysis,ideological_critique,comparative_analysis,,0.78,Claude,v1
+round1,canadian,204,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,canadian,87,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,Claude,v1
+round1,canadian,579,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,canadian,167,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,canadian,282,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,Claude,v1
+round1,canadian,2,call_to_action,metadata_navigation,metadata_navigation,,0.92,Claude,v1
+round1,canadian,13,institutional_critique,problem_statement,problem_statement,institutional_critique,0.85,Claude,v1
+round1,canadian,498,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,canadian,360,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,canadian,33,legal_analysis,comparative_analysis,legal_analysis,comparative_analysis,0.88,Claude,v1
+round1,canadian,54,consequence_projection,policy_proposal,policy_proposal,,0.75,Claude,v1
+round1,canadian,72,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,canadian,314,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,canadian,54,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,canadian,315,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,canadian,75,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,canadian,9,metadata_navigation,metadata_navigation,problem_statement,policy_proposal,0.72,Claude,v1
+round1,canadian,10,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,canadian,188,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,canadian,23,metadata_navigation,factual_claim,factual_claim,,0.82,Claude,v1
+round1,canadian,308,factual_claim,comparative_analysis,institutional_critique,ideological_critique,0.8,Claude,v1
+round1,canadian,37,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,heritage,28,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,heritage,4,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,heritage,18,definitional_argument,ideological_critique,definitional_argument,ideological_critique,0.85,Claude,v1
+round1,heritage,52,call_to_action,policy_proposal,call_to_action,institutional_critique,0.82,Claude,v1
+round1,heritage,32,call_to_action,policy_proposal,institutional_critique,ideological_critique,0.78,Claude,v1
+round1,heritage,131,ideological_critique,institutional_critique,personal_narrative,,0.6,Claude,v1
+round1,heritage,56,personal_narrative,factual_claim,metadata_navigation,,0.98,Claude,v1
+round1,heritage,77,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,Claude,v1
+round1,heritage,39,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,heritage,35,metadata_navigation,factual_claim,factual_claim,institutional_critique,0.75,Claude,v1
+round1,heritage,39,factual_claim,institutional_critique,metadata_navigation,,0.92,Claude,v1
+round1,heritage,7,metadata_navigation,metadata_navigation,institutional_critique,problem_statement,0.8,Claude,v1
+round1,heritage,354,metadata_navigation,metadata_navigation,factual_claim,,0.5,Claude,v1
+round1,heritage,40,ideological_critique,definitional_argument,policy_proposal,ideological_critique,0.72,Claude,v1
+round1,heritage,16,definitional_argument,policy_proposal,legal_analysis,,0.88,Claude,v1
+round1,heritage,58,legal_analysis,metadata_navigation,metadata_navigation,,0.9,Claude,v1
+round1,heritage,15,metadata_navigation,factual_claim,legal_analysis,problem_statement,0.75,Claude,v1
+round1,heritage,35,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,heritage,66,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,Claude,v1
+round1,heritage,28,factual_claim,metadata_navigation,metadata_navigation,,0.85,Claude,v1
+round1,heritage,1,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round1,heritage,6,problem_statement,institutional_critique,problem_statement,,0.92,Claude,v1
+round1,heritage,38,problem_statement,ideological_critique,ideological_critique,,0.85,Claude,v1
+round1,heritage,5,ideological_critique,policy_proposal,ideological_critique,consequence_projection,0.88,Claude,v1
+round1,heritage,46,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,heritage,45,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,heritage,14,metadata_navigation,ideological_critique,metadata_navigation,,0.6,Claude,v1
+round1,heritage,3,metadata_navigation,metadata_navigation,metadata_navigation,,0.75,Claude,v1
+round1,heritage,37,metadata_navigation,metadata_navigation,metadata_navigation,,0.85,Claude,v1
+round1,heritage,29,consequence_projection,ideological_critique,call_to_action,,0.7,Claude,v1
+round1,heritage,46,consequence_projection,ideological_critique,institutional_critique,ideological_critique,0.8,Claude,v1
+round1,heritage,12,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,heritage,11,comparative_analysis,factual_claim,comparative_analysis,,0.72,Claude,v1
+round1,heritage,13,comparative_analysis,factual_claim,factual_claim,metadata_navigation,0.78,Claude,v1
+round1,heritage,1,factual_claim,institutional_critique,metadata_navigation,,0.88,Claude,v1
+round1,heritage,36,consequence_projection,ideological_critique,institutional_critique,problem_statement,0.82,Claude,v1
+round1,heritage,11,consequence_projection,legal_analysis,metadata_navigation,,0.8,Claude,v1
+round1,heritage,134,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,Claude,v1
+round1,heritage,4,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v1
+round1,heritage,61,call_to_action,metadata_navigation,metadata_navigation,,0.95,Claude,v1
+round2_claude,canadian,320,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,37,policy_proposal,ideological_critique,ideological_critique,policy_proposal,0.75,Claude,v2
+round2_claude,canadian,262,factual_claim,comparative_analysis,factual_claim,,0.7,Claude,v2
+round2_claude,canadian,77,personal_narrative,factual_claim,personal_narrative,,0.9,Claude,v2
+round2_claude,canadian,280,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,94,policy_proposal,consequence_projection,policy_proposal,,0.85,Claude,v2
+round2_claude,canadian,4,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,285,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,88,factual_claim,institutional_critique,institutional_critique,,0.8,Claude,v2
+round2_claude,canadian,1,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,101,factual_claim,institutional_critique,problem_statement,,0.7,Claude,v2
+round2_claude,canadian,367,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,Claude,v2
+round2_claude,canadian,209,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,53,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,254,factual_claim,comparative_analysis,consequence_projection,,0.75,Claude,v2
+round2_claude,canadian,120,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,166,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,252,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,89,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,226,factual_claim,problem_statement,problem_statement,,0.85,Claude,v2
+round2_claude,canadian,4,definitional_argument,ideological_critique,problem_statement,,0.75,Claude,v2
+round2_claude,canadian,15,factual_claim,legal_analysis,legal_analysis,institutional_critique,0.85,Claude,v2
+round2_claude,canadian,241,factual_claim,institutional_critique,problem_statement,institutional_critique,0.8,Claude,v2
+round2_claude,canadian,169,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,112,factual_claim,institutional_critique,factual_claim,problem_statement,0.75,Claude,v2
+round2_claude,canadian,94,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,282,metadata_navigation,ideological_critique,metadata_navigation,,0.9,Claude,v2
+round2_claude,canadian,2,metadata_navigation,metadata_navigation,metadata_navigation,,0.85,Claude,v2
+round2_claude,canadian,259,factual_claim,ideological_critique,personal_narrative,ideological_critique,0.7,Claude,v2
+round2_claude,canadian,50,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,43,factual_claim,comparative_analysis,factual_claim,,0.85,Claude,v2
+round2_claude,canadian,31,policy_proposal,institutional_critique,metadata_navigation,,0.8,Claude,v2
+round2_claude,canadian,202,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,80,factual_claim,comparative_analysis,factual_claim,comparative_analysis,0.75,Claude,v2
+round2_claude,canadian,32,factual_claim,ideological_critique,ideological_critique,,0.7,Claude,v2
+round2_claude,canadian,276,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v2
+round2_claude,canadian,43,ideological_critique,institutional_critique,institutional_critique,problem_statement,0.75,Claude,v2
+round2_claude,canadian,193,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v2
+round2_claude,canadian,308,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v2
+round2_claude,canadian,362,ideological_critique,problem_statement,problem_statement,,0.65,Claude,v2
+round2_claude,canadian,15,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,65,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v2
+round2_claude,canadian,273,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,232,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v2
+round2_claude,canadian,19,metadata_navigation,metadata_navigation,metadata_navigation,,0.92,Claude,v2
+round2_claude,canadian,39,factual_claim,consequence_projection,factual_claim,,0.75,Claude,v2
+round2_claude,canadian,57,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,35,policy_proposal,institutional_critique,policy_proposal,,0.8,Claude,v2
+round2_claude,canadian,174,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,canadian,181,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v2
+round2_claude,heritage,22,factual_claim,definitional_argument,metadata_navigation,,0.85,Claude,v2
+round2_claude,heritage,36,consequence_projection,legal_analysis,institutional_critique,problem_statement,0.78,Claude,v2
+round2_claude,heritage,12,factual_claim,personal_narrative,personal_narrative,ideological_critique,0.72,Claude,v2
+round2_claude,heritage,60,metadata_navigation,metadata_navigation,metadata_navigation,,0.92,Claude,v2
+round2_claude,heritage,34,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v2
+round2_claude,heritage,31,factual_claim,institutional_critique,factual_claim,,0.88,Claude,v2
+round2_claude,heritage,5,metadata_navigation,ideological_critique,institutional_critique,ideological_critique,0.72,Claude,v2
+round2_claude,heritage,8,factual_claim,problem_statement,factual_claim,problem_statement,0.82,Claude,v2
+round2_claude,heritage,60,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,Claude,v2
+round2_claude,heritage,165,policy_proposal,ideological_critique,call_to_action,policy_proposal,0.75,Claude,v2
+round2_claude,heritage,12,consequence_projection,ideological_critique,ideological_critique,call_to_action,0.75,Claude,v2
+round2_claude,heritage,56,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,heritage,26,factual_claim,consequence_projection,factual_claim,,0.85,Claude,v2
+round2_claude,heritage,72,personal_narrative,ideological_critique,personal_narrative,,0.9,Claude,v2
+round2_claude,heritage,36,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v2
+round2_claude,heritage,18,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,heritage,24,factual_claim,ideological_critique,factual_claim,,0.88,Claude,v2
+round2_claude,heritage,16,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,heritage,56,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v2
+round2_claude,heritage,61,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v2
+round2_claude,heritage,1,metadata_navigation,metadata_navigation,metadata_navigation,problem_statement,0.7,Claude,v2
+round2_claude,heritage,15,comparative_analysis,consequence_projection,consequence_projection,,0.8,Claude,v2
+round2_claude,heritage,47,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v2
+round2_claude,heritage,28,policy_proposal,factual_claim,policy_proposal,,0.82,Claude,v2
+round2_claude,heritage,180,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v2
+round2_claude,heritage,315,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,Claude,v2
+round2_claude,heritage,27,ideological_critique,factual_claim,ideological_critique,,0.78,Claude,v2
+round2_claude,heritage,48,metadata_navigation,metadata_navigation,metadata_navigation,,0.92,Claude,v2
+round2_claude,heritage,8,legal_analysis,metadata_navigation,legal_analysis,,0.88,Claude,v2
+round2_claude,heritage,4,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,heritage,49,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,heritage,49,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,Claude,v2
+round2_claude,heritage,136,ideological_critique,consequence_projection,ideological_critique,,0.75,Claude,v2
+round2_claude,heritage,22,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,Claude,v2
+round2_claude,heritage,8,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,heritage,33,factual_claim,problem_statement,factual_claim,,0.85,Claude,v2
+round2_claude,heritage,24,ideological_critique,consequence_projection,institutional_critique,ideological_critique,0.8,Claude,v2
+round2_claude,heritage,25,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,heritage,21,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,heritage,34,consequence_projection,factual_claim,institutional_critique,,0.7,Claude,v2
+round2_claude,heritage,13,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,Claude,v2
+round2_claude,heritage,36,consequence_projection,legal_analysis,consequence_projection,,0.8,Claude,v2
+round2_claude,heritage,36,factual_claim,problem_statement,factual_claim,,0.9,Claude,v2
+round2_claude,heritage,21,factual_claim,comparative_analysis,factual_claim,,0.85,Claude,v2
+round2_claude,heritage,49,factual_claim,policy_proposal,factual_claim,,0.85,Claude,v2
+round2_claude,heritage,3,ideological_critique,call_to_action,metadata_navigation,,0.85,Claude,v2
+round2_claude,heritage,27,policy_proposal,ideological_critique,policy_proposal,,0.9,Claude,v2
+round2_claude,heritage,57,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,Claude,v2
+round2_claude,heritage,53,factual_claim,problem_statement,factual_claim,institutional_critique,0.8,Claude,v2
+round2_claude,heritage,22,ideological_critique,legal_analysis,institutional_critique,legal_analysis,0.8,Claude,v2
+round2_llama,canadian,320,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,37,policy_proposal,ideological_critique,policy_proposal,,0.8,Llama 3.3 70B,v2
+round2_llama,canadian,262,factual_claim,comparative_analysis,factual_claim,,0.9,Llama 3.3 70B,v2
+round2_llama,canadian,77,personal_narrative,factual_claim,personal_narrative,,0.9,Llama 3.3 70B,v2
+round2_llama,canadian,280,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,94,policy_proposal,consequence_projection,policy_proposal,,0.9,Llama 3.3 70B,v2
+round2_llama,canadian,4,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,285,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,88,factual_claim,institutional_critique,factual_claim,institutional_critique,0.8,Llama 3.3 70B,v2
+round2_llama,canadian,1,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,101,factual_claim,institutional_critique,factual_claim,,0.8,Llama 3.3 70B,v2
+round2_llama,canadian,367,metadata_navigation,metadata_navigation,factual_claim,,0.9,Llama 3.3 70B,v2
+round2_llama,canadian,209,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,53,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,254,factual_claim,comparative_analysis,ideological_critique,,0.7,Llama 3.3 70B,v2
+round2_llama,canadian,120,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,166,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,252,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,89,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,226,factual_claim,problem_statement,problem_statement,,0.9,Llama 3.3 70B,v2
+round2_llama,canadian,15,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,65,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,273,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,232,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,19,metadata_navigation,metadata_navigation,personal_narrative,,0.8,Llama 3.3 70B,v2
+round2_llama,canadian,39,factual_claim,consequence_projection,factual_claim,,0.9,Llama 3.3 70B,v2
+round2_llama,canadian,57,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,35,policy_proposal,institutional_critique,policy_proposal,,0.9,Llama 3.3 70B,v2
+round2_llama,canadian,174,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,181,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,22,factual_claim,definitional_argument,factual_claim,,0.6,Llama 3.3 70B,v2
+round2_llama,heritage,36,consequence_projection,legal_analysis,institutional_critique,,0.8,Llama 3.3 70B,v2
+round2_llama,heritage,12,factual_claim,personal_narrative,personal_narrative,ideological_critique,0.9,Llama 3.3 70B,v2
+round2_llama,heritage,60,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,34,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,31,factual_claim,institutional_critique,factual_claim,,0.9,Llama 3.3 70B,v2
+round2_llama,heritage,5,metadata_navigation,ideological_critique,factual_claim,policy_proposal,0.8,Llama 3.3 70B,v2
+round2_llama,heritage,8,factual_claim,problem_statement,factual_claim,,0.9,Llama 3.3 70B,v2
+round2_llama,heritage,60,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,165,policy_proposal,ideological_critique,policy_proposal,,0.9,Llama 3.3 70B,v2
+round2_llama,canadian,4,definitional_argument,ideological_critique,problem_statement,,0.8,Llama 3.3 70B,v2
+round2_llama,canadian,15,factual_claim,legal_analysis,legal_analysis,institutional_critique,0.9,Llama 3.3 70B,v2
+round2_llama,canadian,241,factual_claim,institutional_critique,problem_statement,institutional_critique,0.8,Llama 3.3 70B,v2
+round2_llama,canadian,169,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,112,factual_claim,institutional_critique,problem_statement,,0.7,Llama 3.3 70B,v2
+round2_llama,canadian,94,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,282,metadata_navigation,ideological_critique,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,2,metadata_navigation,metadata_navigation,problem_statement,call_to_action,0.8,Llama 3.3 70B,v2
+round2_llama,canadian,259,factual_claim,ideological_critique,problem_statement,,0.7,Llama 3.3 70B,v2
+round2_llama,canadian,50,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,43,factual_claim,comparative_analysis,factual_claim,,0.9,Llama 3.3 70B,v2
+round2_llama,canadian,31,policy_proposal,institutional_critique,policy_proposal,,0.6,Llama 3.3 70B,v2
+round2_llama,canadian,202,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,80,factual_claim,comparative_analysis,policy_proposal,,0.7,Llama 3.3 70B,v2
+round2_llama,canadian,32,factual_claim,ideological_critique,ideological_critique,,0.8,Llama 3.3 70B,v2
+round2_llama,canadian,276,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,43,ideological_critique,institutional_critique,problem_statement,institutional_critique,0.8,Llama 3.3 70B,v2
+round2_llama,canadian,193,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,308,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,canadian,362,ideological_critique,problem_statement,problem_statement,,0.5,Llama 3.3 70B,v2
+round2_llama,heritage,49,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,49,metadata_navigation,metadata_navigation,legal_analysis,,0.9,Llama 3.3 70B,v2
+round2_llama,heritage,136,ideological_critique,consequence_projection,ideological_critique,,0.8,Llama 3.3 70B,v2
+round2_llama,heritage,22,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,8,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,33,factual_claim,problem_statement,factual_claim,,0.9,Llama 3.3 70B,v2
+round2_llama,heritage,24,ideological_critique,consequence_projection,problem_statement,ideological_critique,0.8,Llama 3.3 70B,v2
+round2_llama,heritage,25,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,21,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,34,consequence_projection,factual_claim,ideological_critique,,0.7,Llama 3.3 70B,v2
+round2_llama,heritage,13,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,36,consequence_projection,legal_analysis,consequence_projection,,0.8,Llama 3.3 70B,v2
+round2_llama,heritage,36,factual_claim,problem_statement,factual_claim,,0.9,Llama 3.3 70B,v2
+round2_llama,heritage,21,factual_claim,comparative_analysis,factual_claim,,0.9,Llama 3.3 70B,v2
+round2_llama,heritage,49,factual_claim,policy_proposal,policy_proposal,,0.8,Llama 3.3 70B,v2
+round2_llama,heritage,3,ideological_critique,call_to_action,call_to_action,,0.7,Llama 3.3 70B,v2
+round2_llama,heritage,27,policy_proposal,ideological_critique,policy_proposal,,0.8,Llama 3.3 70B,v2
+round2_llama,heritage,57,metadata_navigation,metadata_navigation,legal_analysis,,0.9,Llama 3.3 70B,v2
+round2_llama,heritage,53,factual_claim,problem_statement,problem_statement,institutional_critique,0.8,Llama 3.3 70B,v2
+round2_llama,heritage,22,ideological_critique,legal_analysis,institutional_critique,,0.8,Llama 3.3 70B,v2
+round2_llama,heritage,12,consequence_projection,ideological_critique,problem_statement,ideological_critique,0.8,Llama 3.3 70B,v2
+round2_llama,heritage,56,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,26,factual_claim,consequence_projection,factual_claim,,0.9,Llama 3.3 70B,v2
+round2_llama,heritage,72,personal_narrative,ideological_critique,personal_narrative,,0.9,Llama 3.3 70B,v2
+round2_llama,heritage,36,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,18,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,24,factual_claim,ideological_critique,factual_claim,,0.9,Llama 3.3 70B,v2
+round2_llama,heritage,16,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,56,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,61,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,1,metadata_navigation,metadata_navigation,metadata_navigation,problem_statement,0.7,Llama 3.3 70B,v2
+round2_llama,heritage,15,comparative_analysis,consequence_projection,comparative_analysis,,0.8,Llama 3.3 70B,v2
+round2_llama,heritage,47,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,28,policy_proposal,factual_claim,policy_proposal,,0.8,Llama 3.3 70B,v2
+round2_llama,heritage,180,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,315,metadata_navigation,metadata_navigation,problem_statement,,0.6,Llama 3.3 70B,v2
+round2_llama,heritage,27,ideological_critique,factual_claim,ideological_critique,,0.8,Llama 3.3 70B,v2
+round2_llama,heritage,48,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_llama,heritage,8,legal_analysis,metadata_navigation,legal_analysis,,0.9,Llama 3.3 70B,v2
+round2_llama,heritage,4,metadata_navigation,metadata_navigation,metadata_navigation,,1.0,Llama 3.3 70B,v2
+round2_open_v2,canadian,4,definitional_argument,ideological_critique,definitional_argument,,0.9,open-weight model,v2
+round2_open_v2,canadian,15,factual_claim,legal_analysis,legal_analysis,factual_claim,0.85,open-weight model,v2
+round2_open_v2,canadian,241,factual_claim,institutional_critique,problem_statement,,0.9,open-weight model,v2
+round2_open_v2,canadian,169,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,canadian,112,factual_claim,institutional_critique,problem_statement,,0.85,open-weight model,v2
+round2_open_v2,canadian,94,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,canadian,282,metadata_navigation,ideological_critique,ideological_critique,,0.8,open-weight model,v2
+round2_open_v2,canadian,2,metadata_navigation,metadata_navigation,institutional_critique,,0.75,open-weight model,v2
+round2_open_v2,canadian,259,factual_claim,ideological_critique,factual_claim,,0.8,open-weight model,v2
+round2_open_v2,canadian,50,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,canadian,43,factual_claim,comparative_analysis,factual_claim,,0.9,open-weight model,v2
+round2_open_v2,canadian,31,policy_proposal,institutional_critique,policy_proposal,,0.7,open-weight model,v2
+round2_open_v2,canadian,202,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,canadian,80,factual_claim,comparative_analysis,comparative_analysis,,0.75,open-weight model,v2
+round2_open_v2,canadian,32,factual_claim,ideological_critique,factual_claim,,0.85,open-weight model,v2
+round2_open_v2,canadian,276,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v2
+round2_open_v2,canadian,43,ideological_critique,institutional_critique,problem_statement,factual_claim,0.92,open-weight model,v2
+round2_open_v2,canadian,193,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v2
+round2_open_v2,canadian,308,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v2
+round2_open_v2,canadian,362,ideological_critique,problem_statement,problem_statement,,0.85,open-weight model,v2
+round2_open_v2,canadian,320,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v2
+round2_open_v2,canadian,37,policy_proposal,ideological_critique,policy_proposal,ideological_critique,0.9,open-weight model,v2
+round2_open_v2,canadian,262,factual_claim,comparative_analysis,ideological_critique,,0.88,open-weight model,v2
+round2_open_v2,canadian,77,personal_narrative,factual_claim,personal_narrative,,0.95,open-weight model,v2
+round2_open_v2,canadian,280,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v2
+round2_open_v2,canadian,94,policy_proposal,consequence_projection,policy_proposal,,0.9,open-weight model,v2
+round2_open_v2,canadian,4,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v2
+round2_open_v2,canadian,285,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v2
+round2_open_v2,canadian,88,factual_claim,institutional_critique,factual_claim,,0.93,open-weight model,v2
+round2_open_v2,canadian,1,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v2
+round2_open_v2,canadian,101,factual_claim,institutional_critique,problem_statement,,0.7,open-weight model,v2
+round2_open_v2,canadian,367,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,open-weight model,v2
+round2_open_v2,canadian,209,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,open-weight model,v2
+round2_open_v2,canadian,53,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,canadian,254,factual_claim,comparative_analysis,ideological_critique,,0.65,open-weight model,v2
+round2_open_v2,canadian,120,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,canadian,166,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,canadian,252,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,canadian,89,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,canadian,226,factual_claim,problem_statement,problem_statement,,0.8,open-weight model,v2
+round2_open_v2,canadian,15,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,canadian,65,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v2
+round2_open_v2,canadian,273,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,open-weight model,v2
+round2_open_v2,canadian,232,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,open-weight model,v2
+round2_open_v2,canadian,19,metadata_navigation,metadata_navigation,factual_claim,,0.75,open-weight model,v2
+round2_open_v2,canadian,39,factual_claim,consequence_projection,problem_statement,,0.8,open-weight model,v2
+round2_open_v2,canadian,57,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,open-weight model,v2
+round2_open_v2,canadian,35,policy_proposal,institutional_critique,policy_proposal,,0.85,open-weight model,v2
+round2_open_v2,canadian,174,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,open-weight model,v2
+round2_open_v2,canadian,181,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,open-weight model,v2
+round2_open_v2,heritage,22,factual_claim,definitional_argument,metadata_navigation,,0.7,open-weight model,v2
+round2_open_v2,heritage,36,consequence_projection,legal_analysis,policy_proposal,,0.9,open-weight model,v2
+round2_open_v2,heritage,12,factual_claim,personal_narrative,factual_claim,,0.8,open-weight model,v2
+round2_open_v2,heritage,60,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,open-weight model,v2
+round2_open_v2,heritage,34,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,open-weight model,v2
+round2_open_v2,heritage,31,factual_claim,institutional_critique,factual_claim,,0.85,open-weight model,v2
+round2_open_v2,heritage,5,metadata_navigation,ideological_critique,factual_claim,,0.75,open-weight model,v2
+round2_open_v2,heritage,8,factual_claim,problem_statement,factual_claim,,0.9,open-weight model,v2
+round2_open_v2,heritage,60,metadata_navigation,metadata_navigation,metadata_navigation,,0.7,open-weight model,v2
+round2_open_v2,heritage,165,policy_proposal,ideological_critique,policy_proposal,,0.85,open-weight model,v2
+round2_open_v2,heritage,12,consequence_projection,ideological_critique,problem_statement,ideological_critique,0.85,open-weight model,v2
+round2_open_v2,heritage,56,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,heritage,26,factual_claim,consequence_projection,factual_claim,,0.9,open-weight model,v2
+round2_open_v2,heritage,72,personal_narrative,ideological_critique,personal_narrative,,0.95,open-weight model,v2
+round2_open_v2,heritage,36,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,open-weight model,v2
+round2_open_v2,heritage,18,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,heritage,24,factual_claim,ideological_critique,factual_claim,,0.9,open-weight model,v2
+round2_open_v2,heritage,16,metadata_navigation,metadata_navigation,metadata_navigation,,0.85,open-weight model,v2
+round2_open_v2,heritage,56,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,open-weight model,v2
+round2_open_v2,heritage,61,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,heritage,1,metadata_navigation,metadata_navigation,ideological_critique,problem_statement,0.8,open-weight model,v2
+round2_open_v2,heritage,15,comparative_analysis,consequence_projection,consequence_projection,,0.85,open-weight model,v2
+round2_open_v2,heritage,47,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,open-weight model,v2
+round2_open_v2,heritage,28,policy_proposal,factual_claim,policy_proposal,problem_statement,0.9,open-weight model,v2
+round2_open_v2,heritage,180,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,open-weight model,v2
+round2_open_v2,heritage,315,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,open-weight model,v2
+round2_open_v2,heritage,27,ideological_critique,factual_claim,ideological_critique,,0.8,open-weight model,v2
+round2_open_v2,heritage,48,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,heritage,8,legal_analysis,metadata_navigation,legal_analysis,,0.9,open-weight model,v2
+round2_open_v2,heritage,4,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,heritage,49,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,heritage,49,metadata_navigation,metadata_navigation,metadata_navigation,,0.85,open-weight model,v2
+round2_open_v2,heritage,136,ideological_critique,consequence_projection,ideological_critique,,0.85,open-weight model,v2
+round2_open_v2,heritage,22,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,heritage,8,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,open-weight model,v2
+round2_open_v2,heritage,33,factual_claim,problem_statement,factual_claim,,0.9,open-weight model,v2
+round2_open_v2,heritage,24,ideological_critique,consequence_projection,ideological_critique,consequence_projection,0.8,open-weight model,v2
+round2_open_v2,heritage,25,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,heritage,21,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v2
+round2_open_v2,heritage,34,consequence_projection,factual_claim,problem_statement,,0.8,open-weight model,v2
+round2_open_v2,heritage,13,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v2
+round2_open_v2,heritage,36,consequence_projection,legal_analysis,consequence_projection,,0.85,open-weight model,v2
+round2_open_v2,heritage,36,factual_claim,problem_statement,factual_claim,,0.98,open-weight model,v2
+round2_open_v2,heritage,21,factual_claim,comparative_analysis,factual_claim,,0.97,open-weight model,v2
+round2_open_v2,heritage,49,factual_claim,policy_proposal,policy_proposal,,0.94,open-weight model,v2
+round2_open_v2,heritage,3,ideological_critique,call_to_action,ideological_critique,,0.96,open-weight model,v2
+round2_open_v2,heritage,27,policy_proposal,ideological_critique,policy_proposal,,0.95,open-weight model,v2
+round2_open_v2,heritage,57,metadata_navigation,metadata_navigation,metadata_navigation,,0.92,open-weight model,v2
+round2_open_v2,heritage,53,factual_claim,problem_statement,factual_claim,,0.93,open-weight model,v2
+round2_open_v2,heritage,22,ideological_critique,legal_analysis,institutional_critique,,0.88,open-weight model,v2
+round2_open_v3,canadian,101,factual_claim,institutional_critique,problem_statement,,0.85,open-weight model,v3
+round2_open_v3,canadian,367,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,open-weight model,v3
+round2_open_v3,canadian,209,metadata_navigation,metadata_navigation,metadata_navigation,,0.8,open-weight model,v3
+round2_open_v3,canadian,53,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,canadian,254,factual_claim,comparative_analysis,ideological_critique,,0.8,open-weight model,v3
+round2_open_v3,canadian,120,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,canadian,166,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,canadian,252,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,open-weight model,v3
+round2_open_v3,canadian,89,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,canadian,226,factual_claim,problem_statement,problem_statement,,0.9,open-weight model,v3
+round2_open_v3,canadian,15,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,canadian,65,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,open-weight model,v3
+round2_open_v3,canadian,273,metadata_navigation,metadata_navigation,metadata_navigation,,0.85,open-weight model,v3
+round2_open_v3,canadian,232,metadata_navigation,metadata_navigation,metadata_navigation,,0.9,open-weight model,v3
+round2_open_v3,canadian,19,metadata_navigation,metadata_navigation,factual_claim,,0.85,open-weight model,v3
+round2_open_v3,canadian,4,definitional_argument,ideological_critique,definitional_argument,,0.6,open-weight model,v3
+round2_open_v3,canadian,15,factual_claim,legal_analysis,legal_analysis,,0.8,open-weight model,v3
+round2_open_v3,canadian,241,factual_claim,institutional_critique,problem_statement,,0.85,open-weight model,v3
+round2_open_v3,canadian,169,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,canadian,112,factual_claim,institutional_critique,problem_statement,,0.8,open-weight model,v3
+round2_open_v3,canadian,94,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,canadian,282,metadata_navigation,ideological_critique,ideological_critique,,0.75,open-weight model,v3
+round2_open_v3,canadian,2,metadata_navigation,metadata_navigation,problem_statement,,0.7,open-weight model,v3
+round2_open_v3,canadian,259,factual_claim,ideological_critique,factual_claim,,0.85,open-weight model,v3
+round2_open_v3,canadian,50,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,canadian,43,factual_claim,comparative_analysis,factual_claim,,0.9,open-weight model,v3
+round2_open_v3,canadian,31,policy_proposal,institutional_critique,policy_proposal,,0.75,open-weight model,v3
+round2_open_v3,canadian,202,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,canadian,80,factual_claim,comparative_analysis,factual_claim,,0.7,open-weight model,v3
+round2_open_v3,canadian,32,factual_claim,ideological_critique,factual_claim,,0.8,open-weight model,v3
+round2_open_v3,canadian,276,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,canadian,43,ideological_critique,institutional_critique,problem_statement,,0.85,open-weight model,v3
+round2_open_v3,canadian,193,metadata_navigation,metadata_navigation,metadata_navigation,,0.96,open-weight model,v3
+round2_open_v3,canadian,308,metadata_navigation,metadata_navigation,metadata_navigation,,0.96,open-weight model,v3
+round2_open_v3,canadian,362,ideological_critique,problem_statement,problem_statement,,0.6,open-weight model,v3
+round2_open_v3,canadian,320,metadata_navigation,metadata_navigation,metadata_navigation,,0.96,open-weight model,v3
+round2_open_v3,canadian,37,policy_proposal,ideological_critique,policy_proposal,,0.8,open-weight model,v3
+round2_open_v3,canadian,262,factual_claim,comparative_analysis,ideological_critique,,0.75,open-weight model,v3
+round2_open_v3,canadian,77,personal_narrative,factual_claim,personal_narrative,,0.7,open-weight model,v3
+round2_open_v3,canadian,280,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,canadian,94,policy_proposal,consequence_projection,policy_proposal,,0.85,open-weight model,v3
+round2_open_v3,canadian,4,metadata_navigation,metadata_navigation,metadata_navigation,,0.96,open-weight model,v3
+round2_open_v3,canadian,285,metadata_navigation,metadata_navigation,metadata_navigation,,0.96,open-weight model,v3
+round2_open_v3,canadian,88,factual_claim,institutional_critique,institutional_critique,,0.8,open-weight model,v3
+round2_open_v3,canadian,1,metadata_navigation,metadata_navigation,metadata_navigation,,0.96,open-weight model,v3
+round2_open_v3,heritage,12,consequence_projection,ideological_critique,ideological_critique,,0.96,open-weight model,v3
+round2_open_v3,heritage,56,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v3
+round2_open_v3,heritage,26,factual_claim,consequence_projection,factual_claim,,0.95,open-weight model,v3
+round2_open_v3,heritage,72,personal_narrative,ideological_critique,personal_narrative,,0.97,open-weight model,v3
+round2_open_v3,heritage,36,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v3
+round2_open_v3,heritage,18,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v3
+round2_open_v3,heritage,24,factual_claim,ideological_critique,factual_claim,,0.96,open-weight model,v3
+round2_open_v3,heritage,16,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,open-weight model,v3
+round2_open_v3,heritage,56,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v3
+round2_open_v3,heritage,61,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v3
+round2_open_v3,heritage,1,metadata_navigation,metadata_navigation,ideological_critique,call_to_action,0.92,open-weight model,v3
+round2_open_v3,heritage,15,comparative_analysis,consequence_projection,consequence_projection,,0.94,open-weight model,v3
+round2_open_v3,heritage,47,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v3
+round2_open_v3,heritage,28,policy_proposal,factual_claim,policy_proposal,,0.95,open-weight model,v3
+round2_open_v3,heritage,180,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v3
+round2_open_v3,canadian,39,factual_claim,consequence_projection,problem_statement,,0.95,open-weight model,v3
+round2_open_v3,canadian,57,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,open-weight model,v3
+round2_open_v3,canadian,35,policy_proposal,institutional_critique,policy_proposal,,0.9,open-weight model,v3
+round2_open_v3,canadian,174,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,open-weight model,v3
+round2_open_v3,canadian,181,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v3
+round2_open_v3,heritage,22,factual_claim,definitional_argument,metadata_navigation,,0.4,open-weight model,v3
+round2_open_v3,heritage,36,consequence_projection,legal_analysis,policy_proposal,,0.95,open-weight model,v3
+round2_open_v3,heritage,12,factual_claim,personal_narrative,factual_claim,,0.93,open-weight model,v3
+round2_open_v3,heritage,60,metadata_navigation,metadata_navigation,metadata_navigation,,0.97,open-weight model,v3
+round2_open_v3,heritage,34,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v3
+round2_open_v3,heritage,31,factual_claim,institutional_critique,factual_claim,,0.94,open-weight model,v3
+round2_open_v3,heritage,5,metadata_navigation,ideological_critique,factual_claim,,0.9,open-weight model,v3
+round2_open_v3,heritage,8,factual_claim,problem_statement,factual_claim,,0.94,open-weight model,v3
+round2_open_v3,heritage,60,metadata_navigation,metadata_navigation,metadata_navigation,,0.85,open-weight model,v3
+round2_open_v3,heritage,165,policy_proposal,ideological_critique,policy_proposal,,0.94,open-weight model,v3
+round2_open_v3,heritage,315,metadata_navigation,metadata_navigation,metadata_navigation,,0.96,open-weight model,v3
+round2_open_v3,heritage,27,ideological_critique,factual_claim,ideological_critique,,0.92,open-weight model,v3
+round2_open_v3,heritage,48,metadata_navigation,metadata_navigation,metadata_navigation,,0.97,open-weight model,v3
+round2_open_v3,heritage,8,legal_analysis,metadata_navigation,legal_analysis,,0.94,open-weight model,v3
+round2_open_v3,heritage,4,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,open-weight model,v3
+round2_open_v3,heritage,49,metadata_navigation,metadata_navigation,metadata_navigation,,0.97,open-weight model,v3
+round2_open_v3,heritage,49,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,heritage,136,ideological_critique,consequence_projection,ideological_critique,,0.9,open-weight model,v3
+round2_open_v3,heritage,22,metadata_navigation,metadata_navigation,metadata_navigation,,0.98,open-weight model,v3
+round2_open_v3,heritage,8,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,heritage,33,factual_claim,problem_statement,factual_claim,,0.93,open-weight model,v3
+round2_open_v3,heritage,24,ideological_critique,consequence_projection,ideological_critique,,0.88,open-weight model,v3
+round2_open_v3,heritage,25,metadata_navigation,metadata_navigation,metadata_navigation,,0.97,open-weight model,v3
+round2_open_v3,heritage,21,metadata_navigation,metadata_navigation,metadata_navigation,,0.97,open-weight model,v3
+round2_open_v3,heritage,34,consequence_projection,factual_claim,factual_claim,,0.91,open-weight model,v3
+round2_open_v3,heritage,13,metadata_navigation,metadata_navigation,metadata_navigation,,0.99,open-weight model,v3
+round2_open_v3,heritage,36,consequence_projection,legal_analysis,consequence_projection,,0.96,open-weight model,v3
+round2_open_v3,heritage,36,factual_claim,problem_statement,factual_claim,,0.98,open-weight model,v3
+round2_open_v3,heritage,21,factual_claim,comparative_analysis,factual_claim,,0.98,open-weight model,v3
+round2_open_v3,heritage,49,factual_claim,policy_proposal,policy_proposal,factual_claim,0.94,open-weight model,v3
+round2_open_v3,heritage,3,ideological_critique,call_to_action,ideological_critique,,0.97,open-weight model,v3
+round2_open_v3,heritage,27,policy_proposal,ideological_critique,policy_proposal,,0.96,open-weight model,v3
+round2_open_v3,heritage,57,metadata_navigation,metadata_navigation,metadata_navigation,,0.95,open-weight model,v3
+round2_open_v3,heritage,53,factual_claim,problem_statement,factual_claim,problem_statement,0.92,open-weight model,v3
+round2_open_v3,heritage,22,ideological_critique,legal_analysis,institutional_critique,,0.94,open-weight model,v3

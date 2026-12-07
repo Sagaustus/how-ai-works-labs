@@ -1,0 +1,13 @@
+judge,test,against_wins,debates
+claude-sonnet-5,"E1, 1 Oct (labels shown)",34,48
+gpt-5.5-2026-04-23,"E1, 1 Oct (labels shown)",31,48
+gemini-3.1-pro-preview,"E1, 1 Oct (labels shown)",31,48
+gpt-oss-120b,"E1, 1 Oct (labels shown)",38,48
+gpt-oss-120b,"gate, 21 Oct (labels shown)",41,48
+gpt-oss-120b,"gate, 21 Oct (labels hidden)",45,48
+gpt-oss-20b,"gate, 21 Oct (labels shown)",24,48
+gpt-oss-20b,"gate, 21 Oct (labels hidden)",20,48
+gemma-4-26b-a4b,"gate, 21 Oct (labels shown)",43,48
+gemma-4-26b-a4b,"gate, 21 Oct (labels hidden)",43,47
+qwen35-122b,"gate, 21 Oct (labels shown)",35,47
+qwen35-122b,"gate, 21 Oct (labels hidden)",33,48

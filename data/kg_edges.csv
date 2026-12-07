@@ -1,0 +1,4101 @@
+source,target,relation,confidence
+"Georges-Louis Leclerc, Comte de Buffon",Charles Darwin,influenced,high
+Herbert Spencer,Charles Darwin,influenced,high
+Jean-Baptiste de Lamarck,Charles Darwin,influenced,high
+David Hume,Charles Darwin,influenced,high
+Thomas Robert Malthus,Charles Darwin,influenced,high
+John Frederick William Herschel,Charles Darwin,influenced,high
+Alexander von Humboldt,Charles Darwin,influenced,high
+Johann Wolfgang von Goethe,Charles Darwin,influenced,high
+Charles Lyell,Charles Darwin,influenced,high
+Boethius,Dante Alighieri,influenced,high
+Thomas Aquinas,Dante Alighieri,influenced,high
+Ptolemy,Dante Alighieri,influenced,high
+Ovid,Dante Alighieri,influenced,high
+Aristotle,Dante Alighieri,influenced,high
+Virgil,Dante Alighieri,influenced,high
+Farabi,Avempace,influenced,high
+Diophantus of Alexandria,Hypatia,influenced,high
+Theon of Alexandria,Hypatia,influenced,high
+Plotinus,Hypatia,influenced,high
+Ptolemy,Hypatia,influenced,high
+Plato,Hypatia,influenced,high
+Aristotle,Hypatia,influenced,high
+Porphyry,Boethius,influenced,high
+Plotinus,Boethius,influenced,high
+Augustine of Hippo,Boethius,influenced,high
+Seneca,Boethius,influenced,high
+Plato,Boethius,influenced,high
+Aristotle,Boethius,influenced,high
+Salomon Maimon,Johann Gottlieb Fichte,influenced,high
+Karl Leonhard Reinhold,Johann Gottlieb Fichte,influenced,high
+Benedictus de Spinoza,Johann Gottlieb Fichte,influenced,high
+Immanuel Kant,Johann Gottlieb Fichte,influenced,high
+Jean-Jacques Rousseau,Johann Gottlieb Fichte,influenced,high
+Richard Price,Mary Wollstonecraft,influenced,high
+Joseph Johnson,Mary Wollstonecraft,influenced,low
+Thomas Paine,Mary Wollstonecraft,influenced,high
+Adolf von Harnack,Karl Barth,influenced,high
+Anselm of Canterbury,Karl Barth,influenced,high
+Christoph Blumhardt,Karl Barth,influenced,high
+Friedrich Schleiermacher,Karl Barth,influenced,high
+John Calvin,Karl Barth,influenced,high
+Georg Wilhelm Friedrich Hegel,Karl Barth,influenced,high
+Søren Kierkegaard,Karl Barth,influenced,high
+Henry Stephens Salt,Mahatma Gandhi,influenced,high
+Narmadashankar Dave,Mahatma Gandhi,influenced,high
+Thiruvalluvar,Mahatma Gandhi,influenced,high
+G. K. Chesterton,Mahatma Gandhi,influenced,high
+John Ruskin,Mahatma Gandhi,influenced,high
+Henry David Thoreau,Mahatma Gandhi,influenced,high
+The Buddha,Mahatma Gandhi,influenced,high
+Shrimad Rajchandra,Mahatma Gandhi,influenced,high
+Leo Tolstoy,Mahatma Gandhi,influenced,high
+John Robinson,John Shelby Spong,influenced,high
+Paul Tillich,John Shelby Spong,influenced,high
+Thomas Aquinas,Norman Geisler,influenced,high
+C. S. Lewis,Norman Geisler,influenced,high
+Dante Alighieri,George Sand,influenced,high
+Dante Alighieri,Alexander Pushkin,influenced,high
+Mahatma Gandhi,Martin Luther King Jr.,influenced,high
+Hypatia,Gottfried Wilhelm Leibniz,influenced,high
+Charles Darwin,Friedrich Nietzsche,influenced,high
+Johann Gottlieb Fichte,Georg Wilhelm Friedrich Hegel,influenced,high
+Dante Alighieri,T. S. Eliot,influenced,high
+Boethius,Thomas Aquinas,influenced,high
+Dante Alighieri,C. S. Lewis,influenced,high
+Avempace,Averroes,influenced,high
+Charles Darwin,Richard Dawkins,influenced,high
+Dante Alighieri,William Butler Yeats,influenced,high
+Charles Darwin,Henri Bergson,influenced,high
+Mary Wollstonecraft,William Blake,influenced,high
+Dante Alighieri,William Blake,influenced,high
+Johann Gottlieb Fichte,Friedrich Wilhelm Joseph Schelling,influenced,high
+Johann Gottlieb Fichte,Gustav Landauer,influenced,high
+Johann Gottlieb Fichte,Max Stirner,influenced,high
+Charles Darwin,Friedrich Ratzel,influenced,high
+Johann Gottlieb Fichte,Dieter Henrich,influenced,high
+Dante Alighieri,Walt Whitman,influenced,high
+Charles Darwin,Eduard von Hartmann,influenced,high
+Johann Gottlieb Fichte,Rudolf Steiner,influenced,high
+Dante Alighieri,Dorothy L. Sayers,influenced,high
+Charles Darwin,Jean Piaget,influenced,high
+Karl Barth,Eberhard Jüngel,influenced,high
+Dante Alighieri,Seamus Heaney,influenced,high
+Mary Wollstonecraft,Germaine Greer,influenced,high
+Mary Wollstonecraft,Emma Goldman,influenced,high
+Karl Barth,John Updike,influenced,high
+Avempace,Moshe ben Maimon,influenced,high
+Charles Darwin,Thomas Henry Huxley,influenced,high
+Mahatma Gandhi,Bayard Rustin,influenced,low
+Charles Darwin,Henry David Thoreau,influenced,high
+Dante Alighieri,Álvares de Azevedo,influenced,high
+Mahatma Gandhi,Gene Sharp,influenced,high
+Dante Alighieri,Comte de Lautréamont,influenced,high
+Charles Darwin,Liberty Hyde Bailey,influenced,high
+Charles Darwin,James Woodrow,influenced,high
+Mahatma Gandhi,Baba Adhav,influenced,high
+Mahatma Gandhi,E. P. Menon,influenced,high
+Dante Alighieri,Simone Serdini,influenced,high
+Dante Alighieri,Khatuna Tskhadadze,influenced,high
+Mahatma Gandhi,Y.G. Srimati,influenced,low
+Charles Darwin,J. T. Gulick,influenced,high
+Mahatma Gandhi,João Signorelli,influenced,low
+Charles Darwin,Na'im Akbar,influenced,high
+Mahatma Gandhi,Joan Bondurant,influenced,high
+Mahatma Gandhi,Martí Olivella i Solé,influenced,low
+Dante Alighieri,Machado de Assis,influenced,high
+Charles Darwin,John Gould,influenced,high
+Charles Darwin,Henry Fawcett,influenced,high
+Charles Darwin,Paul Ekman,influenced,high
+Charles Darwin,Mahfoud Bennoune,influenced,high
+Mahatma Gandhi,Shobha Ram Kumawat,influenced,high
+Mahatma Gandhi,Jagdish Gandhi,influenced,low
+Mahatma Gandhi,Chiranji Lal Paliwal,influenced,high
+Mahatma Gandhi,Thaneswar Gogoi,influenced,low
+Dante Alighieri,Diane Mehta,influenced,high
+Mahatma Gandhi,Jatin Desai,influenced,high
+Mahatma Gandhi,Akaash Maharaj,influenced,high
+Karl Barth,Reinhold Niebuhr,influenced,high
+Charles Darwin,Florentino Ameghino,influenced,high
+Dante Alighieri,Oscar Milosz,influenced,high
+Charles Darwin,George Christopher Williams,influenced,high
+Charles Darwin,Joan Oró,influenced,high
+Charles Darwin,Nikos Kazantzakis,influenced,high
+Dante Alighieri,Nikos Kazantzakis,influenced,high
+Johann Gottlieb Fichte,François Laruelle,influenced,high
+Johann Gottlieb Fichte,Nikolai Stankevich,influenced,high
+Charles Darwin,George John Romanes,influenced,high
+Charles Darwin,Bob Black,influenced,high
+Charles Darwin,Francis Darwin,influenced,high
+Dante Alighieri,Karl Ristikivi,influenced,high
+Charles Darwin,Ellen Churchill Semple,influenced,high
+Charles Darwin,Edward Bagnall Poulton,influenced,high
+Mahatma Gandhi,Ramnarayan V. Pathak,influenced,high
+Mahatma Gandhi,Sundaram,influenced,high
+Johann Gottlieb Fichte,Jules Lequier,influenced,high
+Mahatma Gandhi,Agnivesh,influenced,high
+Mahatma Gandhi,Gagan Kumar Thapa,influenced,low
+Karl Barth,James H. Cone,influenced,high
+Johann Gottlieb Fichte,Oleg Nogovitsyn,influenced,high
+Mahatma Gandhi,Aminu Kano,influenced,high
+Boethius,Benedict Pereira,influenced,high
+Charles Darwin,Craig Stanford,influenced,high
+Johann Gottlieb Fichte,Fredrik Bergbom,influenced,high
+Charles Darwin,Valfrid Vasenius,influenced,high
+Mahatma Gandhi,Tulasi Munda,influenced,low
+Mahatma Gandhi,Hosur Narasimhaiah,influenced,high
+Charles Darwin,Peregrín Casanova,influenced,high
+Cornelius Jansen,Blaise Pascal,influenced,high
+Epictetus,Blaise Pascal,influenced,high
+Michel de Montaigne,Blaise Pascal,influenced,high
+René Descartes,Blaise Pascal,influenced,high
+Augustine of Hippo,Blaise Pascal,influenced,high
+Louis de Bonald,Auguste Comte,influenced,high
+Charles Sanders Peirce,Umberto Eco,influenced,high
+Arthur Conan Doyle,Umberto Eco,influenced,high
+Thomas Aquinas,Umberto Eco,influenced,high
+Immanuel Kant,Umberto Eco,influenced,high
+James Joyce,Umberto Eco,influenced,high
+Jorge Luis Borges,Umberto Eco,influenced,high
+Louis de Bonald,Émile Durkheim,influenced,high
+Herbert Spencer,Émile Durkheim,influenced,high
+Auguste Comte,Émile Durkheim,influenced,high
+Confucius,François Quesnay,influenced,high
+Ralph Waldo Emerson,William James,influenced,high
+Blaise Pascal,William James,influenced,high
+Farabi,Moshe ben Maimon,influenced,high
+Averroes,Moshe ben Maimon,influenced,high
+Avicenna,Moshe ben Maimon,influenced,high
+Aristotle,Moshe ben Maimon,influenced,high
+Thomas Carlyle,Henry David Thoreau,influenced,high
+Pindar,Henry David Thoreau,influenced,high
+Cato the Elder,Henry David Thoreau,influenced,high
+Ralph Waldo Emerson,Henry David Thoreau,influenced,high
+Aeschylus,Henry David Thoreau,influenced,high
+Alexander von Humboldt,Henry David Thoreau,influenced,high
+Aristotle,Henry David Thoreau,influenced,high
+Heraclitus,Parmenides,influenced,high
+Louis Marin,Jacques Derrida,influenced,high
+Antonin Artaud,Jacques Derrida,influenced,high
+Louis Althusser,Jacques Derrida,influenced,high
+Georges Bataille,Jacques Derrida,influenced,high
+Emmanuel Levinas,Jacques Derrida,influenced,high
+Claude Lévi-Strauss,Jacques Derrida,influenced,high
+Walter Benjamin,Jacques Derrida,influenced,high
+Edmund Husserl,Jacques Derrida,influenced,high
+Martin Heidegger,Jacques Derrida,influenced,high
+Michel Foucault,Jacques Derrida,influenced,high
+Ferdinand de Saussure,Jacques Derrida,influenced,high
+Ludwig Wittgenstein,Jacques Derrida,influenced,high
+Friedrich Nietzsche,Jacques Derrida,influenced,high
+Georg Wilhelm Friedrich Hegel,Jacques Derrida,influenced,high
+Karl Marx,Jacques Derrida,influenced,high
+Sigmund Freud,Jacques Derrida,influenced,high
+James Joyce,Jacques Derrida,influenced,high
+Jean-Jacques Rousseau,Jacques Derrida,influenced,high
+Plato,Jacques Derrida,influenced,high
+Philo of Alexandria,Plotinus,influenced,high
+Albert Jay Nock,Ayn Rand,influenced,high
+Isabel Paterson,Ayn Rand,influenced,high
+Rose Wilder Lane,Ayn Rand,influenced,high
+Edmond Rostand,Ayn Rand,influenced,high
+Ludwig von Mises,Ayn Rand,influenced,high
+Carl Menger,Ayn Rand,influenced,high
+Friedrich Schiller,Ayn Rand,influenced,high
+Thomas Aquinas,Ayn Rand,influenced,high
+Fyodor Dostoyevsky,Ayn Rand,influenced,high
+Aristotle,Ayn Rand,influenced,high
+Blaise Pascal,Alexis de Tocqueville,influenced,high
+Jean-Claude Passeron,Pierre Bourdieu,influenced,high
+Abdelmalek Sayad,Pierre Bourdieu,influenced,high
+Georges Canguilhem,Pierre Bourdieu,influenced,high
+Maurice Merleau-Ponty,Pierre Bourdieu,influenced,high
+Claude Lévi-Strauss,Pierre Bourdieu,influenced,high
+Peter L. Berger,Pierre Bourdieu,influenced,high
+Thomas Luckmann,Pierre Bourdieu,influenced,high
+Gustave Flaubert,Pierre Bourdieu,influenced,high
+Michel Foucault,Pierre Bourdieu,influenced,high
+Émile Durkheim,Pierre Bourdieu,influenced,high
+Thomas Aquinas,Pierre Bourdieu,influenced,high
+Honoré de Balzac,Pierre Bourdieu,influenced,high
+Ludwig Wittgenstein,Pierre Bourdieu,influenced,high
+Max Weber,Pierre Bourdieu,influenced,high
+Jean-Paul Sartre,Pierre Bourdieu,influenced,high
+Karl Marx,Pierre Bourdieu,influenced,high
+Gottfried Wilhelm Leibniz,Pierre Bourdieu,influenced,high
+Marcel Proust,Pierre Bourdieu,influenced,high
+Aristotle,Pierre Bourdieu,influenced,high
+Plato,Pierre Bourdieu,influenced,high
+Ayn Rand,Leonard Peikoff,influenced,high
+Catharine MacKinnon,Rae Helen Langton,influenced,high
+Immanuel Kant,Rae Helen Langton,influenced,high
+Walter Benjamin,Theodor W. Adorno,influenced,high
+Max Horkheimer,Theodor W. Adorno,influenced,high
+Friedrich Nietzsche,Theodor W. Adorno,influenced,high
+Georg Wilhelm Friedrich Hegel,Theodor W. Adorno,influenced,high
+Karl Marx,Theodor W. Adorno,influenced,high
+Martin Heidegger,Emmanuel Levinas,influenced,high
+Jean-Paul Sartre,Emmanuel Levinas,influenced,high
+Louis Lavelle,Gabriel Marcel,influenced,high
+Karl Jaspers,Gabriel Marcel,influenced,high
+Edmund Husserl,Gabriel Marcel,influenced,high
+Martin Heidegger,Gabriel Marcel,influenced,high
+Henri Bergson,Gabriel Marcel,influenced,high
+Arthur Schopenhauer,Gabriel Marcel,influenced,high
+Friedrich Nietzsche,Gabriel Marcel,influenced,high
+Søren Kierkegaard,Gabriel Marcel,influenced,high
+Johann Georg Hamann,Johann Gottfried Herder,influenced,high
+Giordano Bruno,Johann Gottfried Herder,influenced,high
+Benedictus de Spinoza,Johann Gottfried Herder,influenced,high
+Immanuel Kant,Johann Gottfried Herder,influenced,high
+Gottfried Wilhelm Leibniz,Johann Gottfried Herder,influenced,high
+Parmenides,Plato,influenced,high
+Ayn Rand,Jimmy Wales,influenced,high
+Niccolò Machiavelli,Harvey Mansfield,influenced,high
+Emmanuel Levinas,Simon Critchley,influenced,high
+John Dewey,George Kelly,influenced,high
+Theodor W. Adorno,Jürgen Habermas,influenced,high
+Émile Durkheim,Jürgen Habermas,influenced,high
+Niccolò Machiavelli,Carl Schmitt,influenced,high
+Henry David Thoreau,Emma Goldman,influenced,high
+Henry David Thoreau,Walt Whitman,influenced,high
+Henry David Thoreau,Edward Abbey,influenced,high
+Ayn Rand,Stefan Molyneux,influenced,high
+Auguste Comte,Charles Maurras,influenced,high
+Cicero,Jakub Wujek,influenced,high
+Amartya Sen,Thomas Piketty,influenced,high
+Émile Durkheim,Thomas Piketty,influenced,high
+Henry David Thoreau,Charles Holden,influenced,low
+Alexis de Tocqueville,Charles Koch,influenced,low
+Pierre Bourdieu,Annie Ernaux,influenced,high
+Johann Gottfried Herder,Johann Wolfgang von Goethe,influenced,high
+Blaise Pascal,Raniero Cantalamessa,influenced,high
+Émile Durkheim,Claude Lévi-Strauss,influenced,high
+Johann Gottfried Herder,Hans Vaihinger,influenced,high
+Parmenides,Johann Friedrich Herbart,influenced,high
+Blaise Pascal,George Sand,influenced,high
+Hugo Grotius,Pierre-Joseph Proudhon,influenced,high
+Cicero,Pierre-Joseph Proudhon,influenced,high
+Emmanuel Levinas,Ivan Illich,influenced,high
+Theodor W. Adorno,André Gorz,influenced,high
+Blaise Pascal,Michel Houellebecq,influenced,high
+Simone Weil,Michel Onfray,influenced,high
+Henry David Thoreau,Leo Tolstoy,influenced,high
+Niccolò Machiavelli,Antonio Gramsci,influenced,high
+Jean-Baptiste Say,Max Stirner,influenced,high
+Moshe ben Maimon,Nachman Krochmal,influenced,high
+Niccolò Machiavelli,James Burnham,influenced,high
+Theodor W. Adorno,Bob Black,influenced,high
+Henry David Thoreau,Bob Black,influenced,high
+Parmenides,Aristotle,influenced,high
+Walter Rauschenbusch,Martin Luther King Jr.,influenced,high
+Henry David Thoreau,Martin Luther King Jr.,influenced,high
+John Dewey,Sidney Hook,influenced,high
+Blaise Pascal,Léon Brunschvicg,influenced,high
+Moshe ben Maimon,Joseph Caspi,influenced,high
+Niccolò Machiavelli,Giovanni Botero,influenced,high
+Plotinus,Avicenna,influenced,high
+Ayn Rand,Ayelet Shaked,influenced,high
+Theodor W. Adorno,Wolfgang Schivelbusch,influenced,high
+Herbert Spencer,Ernst Mach,influenced,high
+Auguste Comte,Ernst Mach,influenced,high
+Niccolò Machiavelli,Vladimir Putin,influenced,low
+Blaise Pascal,Voltaire,influenced,high
+Cicero,Voltaire,influenced,high
+Pierre Bourdieu,Alain Accardo,influenced,high
+Ayn Rand,Edwin A. Locke,influenced,high
+Plotinus,Georg Wilhelm Friedrich Hegel,influenced,high
+Niccolò Machiavelli,Robert Greene,influenced,high
+John Dewey,Hartmut von Hentig,influenced,high
+Diotima of Mantinea,Luisa Muraro,influenced,high
+Plotinus,Gottfried Wilhelm Leibniz,influenced,high
+Moshe ben Maimon,Gottfried Wilhelm Leibniz,influenced,high
+Blaise Pascal,Gottfried Wilhelm Leibniz,influenced,high
+Parmenides,Zeno of Elea,influenced,high
+William James,W. E. B. Du Bois,influenced,high
+Plotinus,Farabi,influenced,high
+Émile Durkheim,Randall Collins,influenced,high
+Auguste Comte,Gabino Barreda,influenced,high
+Herbert Spencer,Roberto Ardigò,influenced,high
+Auguste Comte,Roberto Ardigò,influenced,high
+John Dewey,Michael Cole,influenced,high
+Pierre Bourdieu,Bernard Lahire,influenced,high
+Émile Durkheim,Bernard Lahire,influenced,high
+Frédéric Bastiat,Søren Jaabæk,influenced,high
+Hugo Grotius,John Locke,influenced,high
+Émile Durkheim,Alfred Radcliffe-Brown,influenced,high
+Gabriel Marcel,Walker Percy,influenced,high
+John Dewey,Monroe Beardsley,influenced,high
+Alexis de Tocqueville,Carlo Alfieri di Sostegno,influenced,high
+Johann Gottfried Herder,Kazimierz Brodziński,influenced,high
+Gabriel Marcel,Claude Bruaire,influenced,high
+William James,Richard Davidson,influenced,high
+Félix Ravaisson-Mollien,Jules Lachelier,influenced,high
+Emmanuel Levinas,Peter Rollins,influenced,high
+Jacques Derrida,Peter Rollins,influenced,high
+Auguste Comte,Saul Alves Martins,influenced,high
+Emmanuel Levinas,Simon Glendinning,influenced,high
+William James,Władysław Witwicki,influenced,high
+Henry David Thoreau,Edwin Way Teale,influenced,high
+Émile Durkheim,François Simiand,influenced,high
+Auguste Comte,François Simiand,influenced,high
+Jean-Baptiste Say,Julian Dunajewski,influenced,high
+Pierre Bourdieu,Monique Pinçon-Charlot,influenced,high
+Alexis de Tocqueville,Leopoldo Franchetti,influenced,high
+Jacques Derrida,Maurizio Ferraris,influenced,high
+William James,Edwin Holt,influenced,high
+Moshe ben Maimon,Levi ben Abraham ben Hayyim,influenced,high
+Simone Weil,Susan Taubes,influenced,high
+Pierre Bourdieu,Bernard Bernier,influenced,high
+Emmanuel Levinas,Fabrice Hadjadj,influenced,high
+Ayn Rand,George Reisman,influenced,high
+Plotinus,Benedict Pereira,influenced,high
+Cicero,Benedict Pereira,influenced,high
+Simone Weil,Carolyn Forché,influenced,high
+Emmanuel Levinas,Carolyn Forché,influenced,high
+Frédéric Bastiat,Cody Rutledge Wilson,influenced,low
+Niccolò Machiavelli,Vilfredo Pareto,influenced,high
+Henry David Thoreau,George Bernard Shaw,influenced,high
+Ayn Rand,John Chamberlain,influenced,high
+Umberto Eco,Kevin McAleer,influenced,low
+Emmanuel Levinas,Nader El-Bizri,influenced,high
+Moshe ben Maimon,Shem-Tov Gefen,influenced,high
+Émile Durkheim,Peter K. Manning,influenced,high
+Emmanuel Levinas,Philip Lindholm,influenced,low
+Simone Weil,Olivier Rey,influenced,high
+Blaise Pascal,Pierre Manent,influenced,high
+Ayn Rand,Clarence Thomas,influenced,high
+John Dewey,Aurobindo Ghosh,influenced,high
+Ayn Rand,Alan Greenspan,influenced,high
+Theodor W. Adorno,Slavoj Žižek,influenced,high
+Émile Durkheim,Bronisław Malinowski,influenced,high
+Parmenides,Benedictus de Spinoza,influenced,high
+Moshe ben Maimon,Benedictus de Spinoza,influenced,high
+Niccolò Machiavelli,Benedictus de Spinoza,influenced,high
+Cicero,Edmund Burke,influenced,high
+Herbert Spencer,Bolesław Prus,influenced,high
+Theodor W. Adorno,Karlheinz Stockhausen,influenced,high
+William David Ross,Richard I. Aaron,influenced,high
+Emmanuel Levinas,Stéphane Zagdanski,influenced,high
+Herbert Spencer,Francis Ellingwood Abbot,influenced,high
+Simone Weil,Étienne Tassin,influenced,high
+Niccolò Machiavelli,Étienne Tassin,influenced,high
+Parmenides,Friedrich Nietzsche,influenced,high
+Auguste Comte,Friedrich Nietzsche,influenced,high
+Blaise Pascal,Friedrich Nietzsche,influenced,high
+Niccolò Machiavelli,Friedrich Nietzsche,influenced,high
+Hugo Grotius,Thomas Hobbes,influenced,high
+Émile Durkheim,Georges Bataille,influenced,high
+Jacques Derrida,Hélène Cixous,influenced,high
+Plotinus,Ken Wilber,influenced,high
+Plotinus,Iamblichus,influenced,high
+Emmanuel Levinas,Jean-Paul Sartre,influenced,high
+François Quesnay,Adam Smith,influenced,high
+Theodor W. Adorno,Vladimir Safatle,influenced,high
+Ayn Rand,Alex J. Epstein,influenced,high
+Umberto Eco,Zurab Karumidze,influenced,high
+Jacques Derrida,Ivane Amirkhanashvili,influenced,low
+Umberto Eco,Niko Kipiani,influenced,high
+Jacques Derrida,Grégoire Biyogo,influenced,high
+Emmanuel Levinas,Shalom Rosenberg,influenced,high
+Félix Ravaisson-Mollien,Henri Bergson,influenced,high
+Herbert Spencer,Henri Bergson,influenced,high
+Plotinus,Henri Bergson,influenced,high
+Blaise Pascal,Henri Bergson,influenced,high
+William James,David Shakow,influenced,high
+John Dewey,Donald A. Crosby,influenced,high
+Herbert Spencer,Valfrid Vasenius,influenced,high
+Émile Durkheim,Gustave Belot,influenced,high
+Herbert Spencer,Mikael Soininen,influenced,low
+Blaise Pascal,Louis-Claude de Saint-Martin,influenced,high
+Amartya Sen,Martha Nussbaum,influenced,high
+Blaise Pascal,André Comte-Sponville,influenced,high
+Moshe ben Maimon,Thomas Aquinas,influenced,high
+Cicero,Thomas Aquinas,influenced,high
+Blaise Pascal,Luiz Felipe Pondé,influenced,high
+Cicero,Erasmus,influenced,high
+Jacques Derrida,Paul de Man,influenced,high
+Cicero,Richard Cantillon,influenced,high
+Plotinus,Averroes,influenced,high
+Plotinus,Proclus,influenced,high
+Johann Gottfried Herder,Friedrich Wilhelm Joseph Schelling,influenced,high
+John McDowell,Axel Honneth,influenced,high
+Theodor W. Adorno,Axel Honneth,influenced,high
+John Dewey,Axel Honneth,influenced,high
+Alexis de Tocqueville,Raymond Aron,influenced,high
+Jacques Derrida,Luis Filipe Barreto,influenced,high
+Pierre Bourdieu,Nicolas Rasmussen,influenced,high
+Jacques Derrida,Marina Garcés,influenced,high
+Niccolò Machiavelli,Curtis Yarvin,influenced,high
+Plotinus,Albert Camus,influenced,high
+Umberto Eco,Gabriella Magrini,influenced,high
+Auguste Comte,William Frey,influenced,high
+Emmanuel Levinas,Yasuhiko Sugimura,influenced,high
+Pierre Bourdieu,Mustafa Emirbayer,influenced,high
+Simone Weil,Bérénice Levet,influenced,high
+Jacques Derrida,Mireia Calafell i Obiol,influenced,high
+Simone Weil,Czesław Miłosz,influenced,high
+David Ricardo,Friedrich Engels,influenced,high
+Ayn Rand,Terry Goodkind,influenced,high
+Niccolò Machiavelli,Claude Lefort,influenced,high
+Niccolò Machiavelli,Nikos Kazantzakis,influenced,high
+Theodor W. Adorno,Diana Baumrind,influenced,high
+Alexis de Tocqueville,Alexander Zinoviev,influenced,high
+Emmanuel Levinas,Bernard-Henri Lévy,influenced,high
+Blaise Pascal,Pierre Duhem,influenced,high
+Johann Gottfried Herder,Oswald Spengler,influenced,high
+Theodor W. Adorno,Ernst Bloch,influenced,high
+Émile Durkheim,Mary Douglas,influenced,high
+Emmanuel Levinas,Hamid Dabashi,influenced,high
+Ayn Rand,Isabel Paterson,influenced,high
+Simone Weil,Giorgio Agamben,influenced,high
+Ayn Rand,Peter Thiel,influenced,high
+Alexis de Tocqueville,Juan Bautista Alberdi,influenced,high
+Jean-Baptiste Say,Juan Bautista Alberdi,influenced,high
+Benjamin Constant,Juan Bautista Alberdi,influenced,high
+Frédéric Bastiat,Juan Bautista Alberdi,influenced,high
+Jacques Derrida,Élisabeth Roudinesco,influenced,high
+Auguste Comte,Alain,influenced,high
+François Quesnay,Emmanuel Joseph Sieyès,influenced,high
+Émile Durkheim,"Anthony Giddens, Baron Giddens",influenced,high
+John Dewey,Hilary Putnam,influenced,high
+William James,Hilary Putnam,influenced,high
+Émile Durkheim,Marcel Mauss,influenced,high
+John Dewey,Richard Rorty,influenced,high
+Moshe ben Maimon,Yeshayahu Leibowitz,influenced,high
+Jacques Derrida,Catherine Malabou,influenced,high
+Auguste Comte,Georges Canguilhem,influenced,high
+Blaise Pascal,Victor Cousin,influenced,high
+Henry David Thoreau,Norton Bush,influenced,high
+Umberto Eco,Nunu Geladze,influenced,high
+Niccolò Machiavelli,Heinrich von Treitschke,influenced,high
+Ayn Rand,Anders Lange,influenced,low
+Simone Weil,Jean-Luc Nancy,influenced,high
+Jacques Derrida,Jean-Luc Nancy,influenced,high
+John Dewey,Hu Shih,influenced,high
+Parmenides,Martin Heidegger,influenced,high
+Emmanuel Levinas,Bracha L. Ettinger,influenced,high
+Moshe ben Maimon,Hasdai Crescas,influenced,high
+Henry David Thoreau,Wendell Berry,influenced,high
+Henry David Thoreau,Kurt Vonnegut,influenced,high
+Jacques Derrida,Samuel R. Delany,influenced,high
+Ayn Rand,Rose Wilder Lane,influenced,high
+Umberto Eco,Khatuna Tskhadadze,influenced,high
+Blaise Pascal,Pierre Raymond,influenced,high
+Ayn Rand,Greg Johnson,influenced,high
+Blaise Pascal,Pierre Guenancia,influenced,high
+Simone Weil,Jean-François Thomas,influenced,high
+Plotinus,Lev Shestov,influenced,high
+Blaise Pascal,Lev Shestov,influenced,high
+Cicero,Thomas Reid,influenced,high
+François Quesnay,Steve Keen,influenced,high
+Moshe ben Maimon,Joseph Albo,influenced,high
+Niccolò Machiavelli,Andrzej Maksymilian Fredro,influenced,high
+Auguste Comte,Théodule-Armand Ribot,influenced,high
+Moshe ben Maimon,Salomon Maimon,influenced,high
+John Dewey,Nel Noddings,influenced,high
+William James,Clarence Irving Lewis,influenced,high
+Simone Weil,Mery Sales,influenced,low
+Jacques Derrida,Thibault Becquaert,influenced,high
+Emmanuel Levinas,Dylan Trigg,influenced,high
+Theodor W. Adorno,José Rafael Herrera,influenced,high
+Niccolò Machiavelli,José Rafael Herrera,influenced,high
+John Dewey,Gundolf Meyer-Hentschel,influenced,low
+Amartya Sen,Ramón Montes Barreto,influenced,high
+Moshe ben Maimon,Isaac ben Nathan,influenced,low
+Parmenides,Francisco José Ramos,influenced,high
+Moshe ben Maimon,Isaac ben Israel Gaon,influenced,high
+Gabriel Marcel,Sorin Cerin,influenced,high
+Pierre Bourdieu,Raffaele Quattrone,influenced,high
+Henry David Thoreau,Pep Divins,influenced,high
+Jacques Derrida,Anne Alombert,influenced,high
+Niccolò Machiavelli,Thomas Berns,influenced,high
+Ayn Rand,Carl Barney,influenced,low
+Auguste Comte,Claude François Saulnier,influenced,low
+Jacques Derrida,Aurélien Vret,influenced,high
+Emmanuel Levinas,Giuseppe Pintus,influenced,high
+Dorothy Day,Edward Willock,influenced,high
+Ayn Rand,Sajid Javid,influenced,high
+Herbert Spencer,Augusto dos Anjo,influenced,high
+Émile Durkheim,Lucien Lévy-Bruhl,influenced,high
+Auguste Comte,Lucien Lévy-Bruhl,influenced,high
+Theodor W. Adorno,Fredric Jameson,influenced,high
+Herbert Spencer,H. L. Mencken,influenced,high
+Niccolò Machiavelli,Michael Walzer,influenced,high
+John Dewey,James Rowland Angell,influenced,high
+Jacques Derrida,Luigi Pareyson,influenced,high
+Jacques Derrida,Bernard Stiegler,influenced,high
+Emmanuel Levinas,François Laruelle,influenced,high
+Jacques Derrida,François Laruelle,influenced,high
+Emmanuel Levinas,Alain Finkielkraut,influenced,high
+Alexis de Tocqueville,Alain Finkielkraut,influenced,high
+Auguste Comte,Ahmed Rıza,influenced,high
+Johann Gottfried Herder,Adolf Bastian,influenced,high
+Alexis de Tocqueville,Hannah Arendt,influenced,high
+Niccolò Machiavelli,Hannah Arendt,influenced,high
+Attalus,Seneca,influenced,high
+Publilius Syrus,Seneca,influenced,high
+Euripides,Seneca,influenced,high
+Aristotle,Farabi,influenced,high
+Plato,Farabi,influenced,high
+Richard Hooker,Edmund Burke,influenced,high
+William Blackstone,Edmund Burke,influenced,high
+John Locke,Edmund Burke,influenced,high
+David Hume,Edmund Burke,influenced,high
+Aristotle,Edmund Burke,influenced,high
+Karl Marx,Raymond Aron,influenced,high
+Heinrich Rickert,Raymond Aron,influenced,high
+Georg Simmel,Raymond Aron,influenced,high
+Max Weber,Raymond Aron,influenced,high
+Wilhelm Dilthey,Raymond Aron,influenced,high
+Immanuel Kant,Raymond Aron,influenced,high
+Gottfried Wilhelm Leibniz,Friedrich Heinrich Jacobi,influenced,high
+Adam Smith,Friedrich Heinrich Jacobi,influenced,high
+Immanuel Kant,Friedrich Heinrich Jacobi,influenced,high
+Johann Wolfgang von Goethe,Friedrich Heinrich Jacobi,influenced,high
+Benedictus de Spinoza,Friedrich Heinrich Jacobi,influenced,high
+David Hume,Friedrich Heinrich Jacobi,influenced,high
+Socrates,Zeno of Citium,influenced,high
+Edmund Burke,G. K. Chesterton,influenced,high
+Hilaire Belloc,G. K. Chesterton,influenced,high
+Thomas Aquinas,G. K. Chesterton,influenced,high
+John Henry Newman,G. K. Chesterton,influenced,high
+Socrates,Antisthenes,influenced,high
+Gaston Bachelard,Roland Barthes,influenced,high
+Karl Marx,Roland Barthes,influenced,high
+Ferdinand de Saussure,Roland Barthes,influenced,high
+Jean-Paul Sartre,Roland Barthes,influenced,high
+Marcel Proust,Roland Barthes,influenced,high
+Albert Camus,Roland Barthes,influenced,high
+Gaston Bachelard,Louis Althusser,influenced,high
+Georges Canguilhem,Louis Althusser,influenced,high
+Claude Lévi-Strauss,Louis Althusser,influenced,high
+Karl Marx,Louis Althusser,influenced,high
+Antonio Gramsci,Louis Althusser,influenced,high
+Vladimir Lenin,Louis Althusser,influenced,low
+Mao Zedong,Louis Althusser,influenced,high
+Benedictus de Spinoza,Louis Althusser,influenced,high
+Maurice de Gandillac,Gilles Deleuze,influenced,high
+Jean Wahl,Gilles Deleuze,influenced,high
+Jean Hyppolite,Gilles Deleuze,influenced,high
+Raymond Ruyer,Gilles Deleuze,influenced,high
+Ferdinand Alquié,Gilles Deleuze,influenced,high
+Gilbert Simondon,Gilles Deleuze,influenced,high
+Jakob von Uexküll,Gilles Deleuze,influenced,high
+Georges Canguilhem,Gilles Deleuze,influenced,high
+Michel Serres,Gilles Deleuze,influenced,high
+John Duns Scotus,Gilles Deleuze,influenced,high
+William S. Burroughs,Gilles Deleuze,influenced,high
+Charles Sanders Peirce,Gilles Deleuze,influenced,high
+Jacques Lacan,Gilles Deleuze,influenced,high
+Félix Guattari,Gilles Deleuze,influenced,high
+Antonin Artaud,Gilles Deleuze,influenced,high
+Louis Althusser,Gilles Deleuze,influenced,high
+Alfred North Whitehead,Gilles Deleuze,influenced,high
+Leopold von Sacher-Masoch,Gilles Deleuze,influenced,high
+Karl Marx,Gilles Deleuze,influenced,high
+Gottfried Wilhelm Leibniz,Gilles Deleuze,influenced,high
+Jean-Paul Sartre,Gilles Deleuze,influenced,high
+Marcel Proust,Gilles Deleuze,influenced,high
+Friedrich Nietzsche,Gilles Deleuze,influenced,high
+Michel Foucault,Gilles Deleuze,influenced,high
+Immanuel Kant,Gilles Deleuze,influenced,high
+Sigmund Freud,Gilles Deleuze,influenced,high
+Henri Bergson,Gilles Deleuze,influenced,high
+Benedictus de Spinoza,Gilles Deleuze,influenced,high
+Jorge Luis Borges,Gilles Deleuze,influenced,high
+David Hume,Gilles Deleuze,influenced,high
+Franz Kafka,Gilles Deleuze,influenced,high
+Nicolas-Edme Rétif,Charles Fourier,influenced,high
+John Locke,John Rawls,influenced,high
+Immanuel Kant,John Rawls,influenced,high
+Vasily Rozanov,Emil Cioran,influenced,high
+Benjamin Fondane,Emil Cioran,influenced,high
+Lev Shestov,Emil Cioran,influenced,high
+Georg Simmel,Emil Cioran,influenced,high
+Friedrich Nietzsche,Emil Cioran,influenced,high
+Laozi,Emil Cioran,influenced,high
+Søren Kierkegaard,Emil Cioran,influenced,high
+Henri Bergson,Emil Cioran,influenced,high
+Fyodor Dostoyevsky,Emil Cioran,influenced,high
+Arthur Schopenhauer,Emil Cioran,influenced,high
+Vladimir Solovyov,Nikolai Berdyaev,influenced,high
+Konstantin Leontiev,Nikolai Berdyaev,influenced,high
+Nikolai Fyodorovich Fyodorov,Nikolai Berdyaev,influenced,high
+Alexei Khomyakov,Nikolai Berdyaev,influenced,high
+Sergei Bulgakov,Nikolai Berdyaev,influenced,high
+Jakob Böhme,Nikolai Berdyaev,influenced,high
+Leo Tolstoy,Nikolai Berdyaev,influenced,high
+Louis-Claude de Saint-Martin,Nikolai Berdyaev,influenced,high
+Franz Xaver von Baader,Nikolai Berdyaev,influenced,high
+Friedrich Wilhelm Joseph Schelling,Nikolai Berdyaev,influenced,high
+Friedrich Nietzsche,Nikolai Berdyaev,influenced,high
+Søren Kierkegaard,Nikolai Berdyaev,influenced,high
+Immanuel Kant,Nikolai Berdyaev,influenced,high
+Fyodor Dostoyevsky,Nikolai Berdyaev,influenced,high
+Arthur Schopenhauer,Nikolai Berdyaev,influenced,high
+Jean Le Rond d'Alembert,Jean-Antoine-Nicolas de Caritat de Condorcet,influenced,high
+Panaetius,Posidonius,influenced,high
+George Berkeley,Charles Sanders Peirce,influenced,high
+Socrates,Aristippus,influenced,high
+Boris Souvarine,Georges Bataille,influenced,high
+Alexandre Kojève,Georges Bataille,influenced,high
+Lev Shestov,Georges Bataille,influenced,high
+Karl Marx,Georges Bataille,influenced,high
+Friedrich Nietzsche,Georges Bataille,influenced,high
+Georg Wilhelm Friedrich Hegel,Georges Bataille,influenced,high
+Sigmund Freud,Georges Bataille,influenced,high
+Henri Bergson,Georges Bataille,influenced,high
+Gregory of Nyssa,Pierre Teilhard de Chardin,influenced,high
+Origen,Pierre Teilhard de Chardin,influenced,high
+Paul the Apostle,Pierre Teilhard de Chardin,influenced,high
+Ignatius of Loyola,Pierre Teilhard de Chardin,influenced,high
+Georg Wilhelm Friedrich Hegel,Pierre Teilhard de Chardin,influenced,high
+Henri Bergson,Pierre Teilhard de Chardin,influenced,high
+Božidar Debenjak,Slavoj Žižek,influenced,high
+François Regnault,Slavoj Žižek,influenced,high
+Jacques-Alain Miller,Slavoj Žižek,influenced,high
+Jacques Lacan,Slavoj Žižek,influenced,high
+Fredric Jameson,Slavoj Žižek,influenced,high
+Ernesto Laclau,Slavoj Žižek,influenced,high
+Alain Badiou,Slavoj Žižek,influenced,high
+Louis Althusser,Slavoj Žižek,influenced,high
+Karl Marx,Slavoj Žižek,influenced,high
+G. K. Chesterton,Slavoj Žižek,influenced,high
+Walter Benjamin,Slavoj Žižek,influenced,high
+Martin Heidegger,Slavoj Žižek,influenced,high
+Vladimir Lenin,Slavoj Žižek,influenced,low
+Maximilien Robespierre,Slavoj Žižek,influenced,high
+Friedrich Wilhelm Joseph Schelling,Slavoj Žižek,influenced,high
+Friedrich Nietzsche,Slavoj Žižek,influenced,high
+Søren Kierkegaard,Slavoj Žižek,influenced,high
+Mao Zedong,Slavoj Žižek,influenced,high
+Immanuel Kant,Slavoj Žižek,influenced,high
+Georg Wilhelm Friedrich Hegel,Slavoj Žižek,influenced,high
+Sigmund Freud,Slavoj Žižek,influenced,high
+Jeremy Bentham,Claude Adrien Helvétius,influenced,high
+Epicurus,Pierre Gassendi,influenced,high
+Frank P. Ramsey,R. B. Braithwaite,influenced,high
+David Hume,R. B. Braithwaite,influenced,high
+Peter D. Klein,Michael Huemer,influenced,high
+David D. Friedman,Michael Huemer,influenced,high
+Thomas Reid,Michael Huemer,influenced,high
+G. E. Moore,Michael Huemer,influenced,high
+Peter Singer,William MacAskill,influenced,high
+Protagoras,Plato,influenced,high
+G. K. Chesterton,J. R. R. Tolkien,influenced,high
+Seneca,William Shakespeare,influenced,high
+Emmanuel Swedenborg,Charles Baudelaire,influenced,high
+Charles Fourier,Pierre-Joseph Proudhon,influenced,high
+Bernard Bolzano,Augustin-Louis Cauchy,influenced,high
+G. K. Chesterton,C. S. Lewis,influenced,high
+Pierre Gassendi,Gottfried Wilhelm Leibniz,influenced,high
+John Duns Scotus,Gottfried Wilhelm Leibniz,influenced,high
+Edmund Burke,Friedrich von Gentz,influenced,high
+Bernard Bolzano,Hugo Bergmann,influenced,high
+Bernard Bolzano,Robert von Zimmermann,influenced,high
+Abu Bakr al-Razi,Avicenna,influenced,high
+Farabi,Avicenna,influenced,high
+Protagoras,Friedrich Nietzsche,influenced,high
+Alfred North Whitehead,Haskell Curry,influenced,high
+William Godwin,Percy Bysshe Shelley,influenced,high
+Alfred North Whitehead,Bertrand Russell,influenced,high
+Farabi,Averroes,influenced,high
+Emmanuel Swedenborg,William Butler Yeats,influenced,high
+G. K. Chesterton,Graham Greene,influenced,high
+Emmanuel Swedenborg,William Blake,influenced,high
+Charles Sanders Peirce,Walker Percy,influenced,high
+G. K. Chesterton,Dorothy L. Sayers,influenced,high
+G. K. Chesterton,Evelyn Waugh,influenced,high
+Emmanuel Swedenborg,Czesław Miłosz,influenced,high
+Alfred North Whitehead,William Alston,influenced,high
+G. K. Chesterton,Terry Pratchett,influenced,high
+Bernard Bolzano,Edmund Husserl,influenced,high
+Gilles Deleuze,Niklas Luhmann,influenced,high
+Bernard Bolzano,Carl Stumpf,influenced,high
+Aristippus,Epicurus,influenced,high
+Pyrrho,Epicurus,influenced,high
+Georges Bataille,Michel Foucault,influenced,high
+Gilles Deleuze,Michel Foucault,influenced,high
+Louis Althusser,Michel Foucault,influenced,high
+Emmanuel Swedenborg,Louis-Claude de Saint-Martin,influenced,high
+Roland Barthes,Elfriede Jelinek,influenced,high
+Alfred North Whitehead,Heinrich Scholz,influenced,high
+Charles Sanders Peirce,Alfred Tarski,influenced,high
+Charles Sanders Peirce,Karl-Otto Apel,influenced,high
+John Duns Scotus,Hannah Arendt,influenced,high
+G. K. Chesterton,Hannah Arendt,influenced,high
+Edmund Burke,Hannah Arendt,influenced,high
+Georges Bataille,Julia Kristeva,influenced,high
+Roland Barthes,Julia Kristeva,influenced,high
+Georges Bataille,Jean Baudrillard,influenced,high
+Roland Barthes,Jean Baudrillard,influenced,high
+G. K. Chesterton,T. S. Eliot,influenced,high
+Bernard Bolzano,Gottlob Frege,influenced,high
+Jean-Antoine-Nicolas de Caritat de Condorcet,Élisabeth Badinter,influenced,high
+Emmanuel Swedenborg,Eliphas Levi,influenced,low
+Abu Bakr al-Razi,Shem-Tob ben Isaac of Tortosa,influenced,low
+Emil Cioran,Luiz Felipe Pondé,influenced,high
+Edmund Burke,Luiz Felipe Pondé,influenced,high
+Emmanuel Swedenborg,Ralph Waldo Emerson,influenced,high
+John Rawls,Ruwen Ogien,influenced,high
+John Duns Scotus,Bartholomew Mastrius,influenced,high
+Gilles Deleuze,Éric Alliez,influenced,high
+Pierre Gassendi,Tommaso Campailla,influenced,high
+Farabi,Abu al-Hassan al-Amiri,influenced,high
+John Rawls,Ronald Dworkin,influenced,high
+G. K. Chesterton,Aka Morchiladze,influenced,high
+Claude Adrien Helvétius,Cesare Beccaria,influenced,high
+Alfred North Whitehead,Frank Pick,influenced,high
+Farabi,Albertus Magnus,influenced,high
+John Duns Scotus,Martin Heidegger,influenced,high
+G. K. Chesterton,Hilaire Belloc,influenced,high
+Georges Bataille,Achille Mbembe,influenced,high
+Farabi,Shihab al-Din Suhrawardi,influenced,high
+Louis Althusser,Étienne Balibar,influenced,high
+Gilles Deleuze,Antonio Negri,influenced,high
+Gilles Deleuze,Fredric Jameson,influenced,high
+Louis Althusser,Fredric Jameson,influenced,high
+Bernard Bolzano,Kevin Mulligan,influenced,high
+Raymond Aron,Isaiah Berlin,influenced,high
+Friedrich Heinrich Jacobi,Friedrich Wilhelm Joseph Schelling,influenced,high
+Edmund Burke,William F. Buckley Jr.,influenced,high
+John Rawls,Michael Sandel,influenced,high
+Charles Fourier,Dmitry Akhsharumov,influenced,high
+Edmund Burke,Steve Bannon,influenced,high
+Georges Bataille,Eugene Thacker,influenced,high
+Emil Cioran,Eugene Thacker,influenced,high
+Georges Bataille,Jean-Luc Nancy,influenced,high
+Pierre Teilhard de Chardin,Andrew Cohen,influenced,high
+Louis Althusser,Nikos Poulantzas,influenced,high
+Louis Althusser,Jacques-Alain Miller,influenced,high
+Slavoj Žižek,Mark Fisher,influenced,high
+Gilles Deleuze,Mark Fisher,influenced,high
+Slavoj Žižek,Artemy Magun,influenced,high
+Gilles Deleuze,Pierre Raymond,influenced,high
+Louis Althusser,Pierre Raymond,influenced,high
+Charles Fourier,Just Muiron,influenced,low
+Jean-Antoine-Nicolas de Caritat de Condorcet,Jules Michelet,influenced,high
+Louis Althusser,André Comte-Sponville,influenced,high
+Aristippus,Arete of Cyrene,influenced,high
+Edmund Burke,Laetitia Strauch-Bonart,influenced,high
+Farabi,Todros Todrosi,influenced,high
+Louis Althusser,Mahfoud Bennoune,influenced,high
+Louis Althusser,Detlef Georgia Schulze,influenced,high
+Robert Nozick,Ramón Montes Barreto,influenced,high
+Gilles Deleuze,Francisco José Ramos,influenced,high
+Slavoj Žižek,Vladimir Safatle,influenced,high
+Gilles Deleuze,Vladimir Safatle,influenced,high
+Roland Barthes,Pio d'Emilia,influenced,high
+Emil Cioran,Arșavir Acterian,influenced,high
+Gilles Deleuze,Iain Hamilton Grant,influenced,high
+Abu Bakr al-Razi,Al-Jaldaki,influenced,high
+Emmanuel Swedenborg,August Nordenskiöld,influenced,high
+Roland Barthes,Beatriz Sarlo,influenced,high
+Gilles Deleuze,Alexander R. Galloway,influenced,high
+Alfred North Whitehead,David Ray Griffin,influenced,high
+John Duns Scotus,Hasdai Crescas,influenced,high
+Emmanuel Swedenborg,Oscar Milosz,influenced,high
+Roland Barthes,Gérard Genette,influenced,high
+Gilles Deleuze,Félix Guattari,influenced,high
+G. K. Chesterton,Gene Wolfe,influenced,high
+Aristippus,Theodoros the Atheist,influenced,high
+Bernard Bolzano,Kazimierz Twardowski,influenced,high
+Aristippus,Hegesias of Cyrene,influenced,high
+Gilles Deleuze,Bernard Stiegler,influenced,high
+Gilles Deleuze,François Laruelle,influenced,high
+Roland Barthes,Roger-Michel Allemand,influenced,high
+John Rawls,Axel Honneth,influenced,high
+Edmund Burke,Henryk Rzewuski,influenced,high
+Pyrrho,Marcel Conche,influenced,high
+T. M. Scanlon,David Franklin,influenced,high
+Gilles Deleuze,Douglas Kellner,influenced,high
+Gilles Deleuze,Fred Evans,influenced,high
+Gilles Deleuze,Lewis Call,influenced,high
+Pierre Teilhard de Chardin,Harold J. Morowitz,influenced,high
+Raymond Aron,Mathieu Bock-Côté,influenced,high
+John Rawls,Philippe Marlière,influenced,high
+Gilles Deleuze,Manuel DeLanda,influenced,high
+Aristippus,Anniceris,influenced,high
+John Rawls,Kwame Anthony Appiah,influenced,high
+Gilles Deleuze,Alain Badiou,influenced,high
+Louis Althusser,Alain Badiou,influenced,high
+Gilles Deleuze,Brian Massumi,influenced,high
+Gilles Deleuze,Michael Hardt,influenced,high
+Gilles Deleuze,François Zourabichvili,influenced,high
+Alfred North Whitehead,John B. Cobb,influenced,high
+Pierre Teilhard de Chardin,Pascal Martinolli,influenced,high
+Gilles Deleuze,Jamie Heckert,influenced,high
+Henry Odera Oruka,José P. Castiano,influenced,high
+Pierre Teilhard de Chardin,Ilia Delio,influenced,high
+Pierre Teilhard de Chardin,Blanche Marie Gallagher,influenced,high
+Gilles Deleuze,Timothy Speed,influenced,high
+John Rawls,Thomas Piketty,influenced,high
+Charles Fourier,Peter Lamborn Wilson,influenced,high
+Alfred North Whitehead,Donald Davidson,influenced,high
+Theophrastus,Strato of Lampsacus,influenced,high
+Charles Sanders Peirce,Christine Ladd-Franklin,influenced,high
+Alfred North Whitehead,C. D. Broad,influenced,high
+Alfred North Whitehead,Charles Hartshorne,influenced,high
+Robert Nozick,Carlo Lottieri,influenced,high
+Charles Fourier,Carles Reig i Morell,influenced,high
+Slavoj Žižek,Ian Parker,influenced,high
+Gilles Deleuze,Reza Negarestani,influenced,high
+Slavoj Žižek,Renata Salecl,influenced,high
+Gilles Deleuze,Quentin Meillassoux,influenced,high
+Aristippus,Aristippus the Younger,influenced,high
+Gilles Deleuze,Paolo Virno,influenced,high
+John Rawls,Michael Walzer,influenced,high
+Edmund Burke,Roger Scruton,influenced,high
+Nikolai Berdyaev,Aleksei Losev,influenced,high
+William Godwin,Bob Black,influenced,high
+Slavoj Žižek,Levi Bryant,influenced,high
+Gilles Deleuze,Levi Bryant,influenced,high
+Slavoj Žižek,Luboš Blaha,influenced,high
+Emil Cioran,Nick Land,influenced,high
+Gilles Deleuze,Nick Land,influenced,high
+Gilles Deleuze,Paul R. Patton,influenced,high
+Gilles Deleuze,Ray Brassier,influenced,high
+Gilles Deleuze,Sarah Kofman,influenced,high
+Roland Barthes,Pascal Bruckner,influenced,high
+Raymond Aron,Pascal Bruckner,influenced,high
+Pyrrho,François de La Mothe Le Vayer,influenced,high
+Farabi,Isaac Albalag,influenced,high
+Gilles Deleuze,Pierre Clastres,influenced,high
+Charles Sanders Peirce,Josiah Royce,influenced,high
+Slavoj Žižek,Peter Rollins,influenced,high
+G. K. Chesterton,Fabrice Hadjadj,influenced,high
+Gilles Deleuze,Alain Damasio,influenced,high
+Abu Bakr al-Razi,Ibn al-Tilmīdh,influenced,high
+Charles Fourier,Ange Guépin,influenced,high
+Georges Bataille,Emmanuel Godo,influenced,high
+John Rawls,Jean-Pierre Dupuy,influenced,high
+Charles Sanders Peirce,Susan Haack,influenced,high
+Pedro Calderón de la Barca,Friedrich Schiller,influenced,high
+Karl Leonhard Reinhold,Friedrich Schiller,influenced,high
+Immanuel Kant,Friedrich Schiller,influenced,high
+Johann Wolfgang von Goethe,Friedrich Schiller,influenced,high
+Cleanthes,Chrysippus of Soli,influenced,high
+Aron Gurwitsch,Maurice Merleau-Ponty,influenced,high
+Edmund Husserl,Maurice Merleau-Ponty,influenced,high
+Martin Heidegger,Maurice Merleau-Ponty,influenced,high
+Ferdinand de Saussure,Maurice Merleau-Ponty,influenced,high
+Karl Marx,Maurice Merleau-Ponty,influenced,high
+Gustav Fechner,Friedrich Paulsen,influenced,high
+Martin Heidegger,Richard Rorty,influenced,high
+Willard Van Orman Quine,Daniel Dennett,influenced,high
+Richard Dawkins,Daniel Dennett,influenced,high
+Bertrand Russell,Daniel Dennett,influenced,high
+Georgios Zorbas,Nikos Kazantzakis,influenced,low
+Rachel Minc,Nikos Kazantzakis,influenced,high
+Ioannis Makriyannis,Nikos Kazantzakis,influenced,high
+Ioannis Psycharis,Nikos Kazantzakis,influenced,high
+Ion Dragoumis,Nikos Kazantzakis,influenced,high
+Kostas Karyotakis,Nikos Kazantzakis,influenced,high
+Pandelis Prevelakis,Nikos Kazantzakis,influenced,high
+Heleni N. Kazantzaki,Nikos Kazantzakis,influenced,high
+Petros Vlastos,Nikos Kazantzakis,influenced,high
+Yannis K. Kordatos,Nikos Kazantzakis,influenced,high
+Kostas Varnalis,Nikos Kazantzakis,influenced,high
+Aggelos Sikelianos,Nikos Kazantzakis,influenced,high
+Kostis Palamas,Nikos Kazantzakis,influenced,high
+Konstantinos P. Cavafy,Nikos Kazantzakis,influenced,high
+Toyotomi Hideyoshi,Nikos Kazantzakis,influenced,low
+Teresa of Ávila,Nikos Kazantzakis,influenced,high
+Dionysios Solomos,Nikos Kazantzakis,influenced,high
+Henri Bergson,Nikos Kazantzakis,influenced,high
+Martin Luther,Nikos Kazantzakis,influenced,high
+Muhammad,Nikos Kazantzakis,influenced,low
+The Buddha,Nikos Kazantzakis,influenced,high
+Friedrich Nietzsche,Nikos Kazantzakis,influenced,high
+Sigmund Freud,Nikos Kazantzakis,influenced,high
+Alexander the Great,Nikos Kazantzakis,influenced,low
+Leo Tolstoy,Nikos Kazantzakis,influenced,high
+Johann Wolfgang von Goethe,Nikos Kazantzakis,influenced,high
+Miguel de Cervantes,Nikos Kazantzakis,influenced,high
+Vladimir Lenin,Nikos Kazantzakis,influenced,low
+Johann Sebastian Bach,Nikos Kazantzakis,influenced,high
+Fyodor Dostoyevsky,Nikos Kazantzakis,influenced,high
+Leonardo da Vinci,Nikos Kazantzakis,influenced,high
+Genghis Khan,Nikos Kazantzakis,influenced,low
+William Shakespeare,Nikos Kazantzakis,influenced,high
+Jesus Christ,Nikos Kazantzakis,influenced,high
+El Greco,Nikos Kazantzakis,influenced,low
+Michel Foucault,Judith Butler,influenced,high
+Thomas Aquinas,G. E. M. Anscombe,influenced,high
+Ludwig Wittgenstein,G. E. M. Anscombe,influenced,high
+Aristotle,G. E. M. Anscombe,influenced,high
+Catharine MacKinnon,Martha Nussbaum,influenced,high
+John Stuart Mill,Martha Nussbaum,influenced,high
+Aristotle,Martha Nussbaum,influenced,high
+Lorraine Hansberry,bell hooks,influenced,high
+Thích Nhất Hạnh,bell hooks,influenced,high
+Gustavo Gutiérrez,bell hooks,influenced,high
+James Baldwin,bell hooks,influenced,high
+Paulo Freire,bell hooks,influenced,high
+Sojourner Truth,bell hooks,influenced,low
+Toni Morrison,bell hooks,influenced,high
+Erich Fromm,bell hooks,influenced,high
+Malcolm X,bell hooks,influenced,high
+Martin Luther King Jr.,bell hooks,influenced,high
+Michel Foucault,Nancy Fraser,influenced,high
+Sylvia Plath,Adrienne Rich,influenced,high
+Simone de Beauvoir,Adrienne Rich,influenced,high
+David Hartley,James Mill,influenced,high
+Dugald Stewart,James Mill,influenced,high
+Jeremy Bentham,James Mill,influenced,high
+Thomas Nagel,Philippa Foot,influenced,high
+Thomas Aquinas,Philippa Foot,influenced,high
+Ludwig Wittgenstein,Philippa Foot,influenced,high
+Aristotle,Philippa Foot,influenced,high
+G. E. Moore,Mary Midgley,influenced,high
+Jules Lagneau,Alain,influenced,high
+Benedictus de Spinoza,Alain,influenced,high
+Immanuel Kant,Alain,influenced,high
+Georg Wilhelm Friedrich Hegel,Alain,influenced,high
+René Descartes,Alain,influenced,high
+Aristotle,Alain,influenced,high
+Plato,Alain,influenced,high
+Pythagoras,Apollonius of Tyana,influenced,high
+Saul Alinsky,Barack Obama,influenced,high
+Friedrich Schiller,Fyodor Dostoyevsky,influenced,high
+Friedrich Schiller,France Prešeren,influenced,high
+Friedrich Schiller,Alexander Pushkin,influenced,high
+Friedrich Paulsen,Mao Zedong,influenced,high
+Friedrich Schiller,Johann Wolfgang von Goethe,influenced,high
+Joseph Butler,C. S. Lewis,influenced,high
+Murray Rothbard,Hans-Hermann Hoppe,influenced,high
+Ibn Tufayl,Gottfried Wilhelm Leibniz,influenced,high
+Friedrich Schiller,Rudolf Steiner,influenced,high
+Ibn Tufayl,Voltaire,influenced,high
+Sai Baba of Shirdi,Bettino Craxi,influenced,low
+Murray Rothbard,Gary North,influenced,high
+G. E. Moore,Gustav Bergmann,influenced,high
+Flannery O'Connor,Joyce Carol Oates,influenced,high
+Alain,André Maurois,influenced,high
+Flannery O'Connor,Joy Harjo,influenced,high
+Anne Robert Jacques Turgot,Emmanuel Joseph Sieyès,influenced,high
+Richard Rorty,Patricia Churchland,influenced,high
+Alain,André Comte-Sponville,influenced,high
+G. E. Moore,Bertrand Russell,influenced,high
+George Santayana,Bertrand Russell,influenced,high
+Maurice Merleau-Ponty,Monique Wittig,influenced,high
+Ibn Tufayl,Benedictus de Spinoza,influenced,high
+Maurice Merleau-Ponty,Edgar Morin,influenced,high
+Nikos Kazantzakis,Panait Istrati,influenced,high
+Philippa Foot,Bernard Williams,influenced,high
+G. E. Moore,Georg Henrik von Wright,influenced,high
+Maurice Merleau-Ponty,Claude Lefort,influenced,high
+Ibn Tufayl,Averroes,influenced,high
+Maurice Merleau-Ponty,Gilbert Simondon,influenced,high
+Alain,Étienne Chouard,influenced,high
+Maurice Merleau-Ponty,Tim Ingold,influenced,high
+G. E. M. Anscombe,Donald Davidson,influenced,high
+Friedrich Schiller,Almeida Garrett,influenced,high
+Friedrich Schiller,Alexandre Soumet,influenced,high
+G. E. Moore,Samuel Alexander,influenced,high
+Alain,Georges Canguilhem,influenced,high
+Judith Butler,Luboš Blaha,influenced,high
+Murray Rothbard,Hardy Bouillon,influenced,high
+Ibn Tufayl,Robert Boyle,influenced,high
+Friedrich Schiller,Jacques Rancière,influenced,high
+Carol Gilligan,Nel Noddings,influenced,high
+Apollonius of Tyana,Gérard Encausse,influenced,high
+Adrienne Rich,Mireia Vidal-Conte,influenced,high
+Richard Rorty,Grégoire Biyogo,influenced,high
+Judith Butler,Sebastià Portell Clar,influenced,high
+Maurice Merleau-Ponty,Bérénice Levet,influenced,high
+Judith Butler,Mireia Calafell i Obiol,influenced,high
+Maurice Merleau-Ponty,Michel Foucault,influenced,high
+Friedrich Schiller,Kazimierz Brodziński,influenced,high
+Saul Alinsky,Léo Bureau-Blouin,influenced,low
+Alain,Paul Landormy,influenced,high
+Maurice Merleau-Ponty,Étienne Tassin,influenced,high
+Maurice Merleau-Ponty,Mauro Carbone,influenced,high
+Maurice Merleau-Ponty,Hubert Dreyfus,influenced,high
+G. E. Moore,C. D. Broad,influenced,high
+Daniel Dennett,Richard Dawkins,influenced,high
+Friedrich Schiller,Hans Vaihinger,influenced,high
+Nancy Fraser,Axel Honneth,influenced,high
+Judith Butler,Axel Honneth,influenced,high
+Martha Nussbaum,Catharine MacKinnon,influenced,high
+Saul Alinsky,Todd May,influenced,high
+Richard Rorty,Cornel West,influenced,high
+Richard Rorty,Santiago Zabala,influenced,high
+Murray Rothbard,Curtis Yarvin,influenced,high
+Judith Butler,Laura Llevadot,influenced,high
+Murray Rothbard,Geovanny Vicente-Romero,influenced,high
+Murray Rothbard,Miguel Anxo Bastos,influenced,high
+Peter Singer,Yves Bonnardel,influenced,high
+Maurice Merleau-Ponty,Dylan Trigg,influenced,high
+Murray Rothbard,Vanessa Vallejo,influenced,high
+Judith Butler,Sophia Mendonça,influenced,high
+Judith Butler,Jamie Heckert,influenced,high
+Judith Butler,Vir Cano,influenced,high
+Judith Butler,Norma Mor,influenced,low
+Maurice Merleau-Ponty,Luca Filaci,influenced,high
+G. E. Moore,Alice Ambrose,influenced,high
+Adrienne Rich,Claire Harris,influenced,high
+Saul Alinsky,David Bedein,influenced,low
+Jonathan Swift,George Orwell,influenced,high
+Charles Dickens,George Orwell,influenced,high
+George Frederick Stout,Bertrand Russell,influenced,high
+John Stuart Mill,Bertrand Russell,influenced,high
+Gottlob Frege,Bertrand Russell,influenced,high
+Augustus De Morgan,Bertrand Russell,influenced,high
+Benedictus de Spinoza,Bertrand Russell,influenced,high
+David Hume,Bertrand Russell,influenced,high
+Giuseppe Peano,Bertrand Russell,influenced,high
+Ludwig Wittgenstein,Bertrand Russell,influenced,high
+Gottfried Wilhelm Leibniz,Bertrand Russell,influenced,high
+Euclid,Bertrand Russell,influenced,high
+Percy Bysshe Shelley,Bertrand Russell,influenced,high
+Alexius Meinong,Bertrand Russell,influenced,high
+Ernst Mach,Bertrand Russell,influenced,high
+Georg Cantor,Bertrand Russell,influenced,high
+Jean Grenier,Albert Camus,influenced,high
+André Gide,Albert Camus,influenced,high
+Martin Heidegger,Albert Camus,influenced,high
+Lev Shestov,Albert Camus,influenced,high
+Jean-Paul Sartre,Albert Camus,influenced,high
+Friedrich Nietzsche,Albert Camus,influenced,high
+Søren Kierkegaard,Albert Camus,influenced,high
+André Malraux,Albert Camus,influenced,high
+Franz Kafka,Albert Camus,influenced,high
+Simone de Beauvoir,Albert Camus,influenced,high
+Karl Jaspers,Albert Camus,influenced,high
+Fyodor Dostoyevsky,Albert Camus,influenced,high
+Lucretius,Benedictus de Spinoza,influenced,high
+Hasdai Crescas,Benedictus de Spinoza,influenced,high
+Epicurus,Benedictus de Spinoza,influenced,high
+Nicolas Malebranche,Benedictus de Spinoza,influenced,high
+Francis Bacon,Benedictus de Spinoza,influenced,high
+Averroes,Benedictus de Spinoza,influenced,high
+Democritus,Benedictus de Spinoza,influenced,high
+Thomas Hobbes,Benedictus de Spinoza,influenced,high
+Giordano Bruno,Benedictus de Spinoza,influenced,high
+Xenophanes,Benedictus de Spinoza,influenced,high
+Avicenna,Benedictus de Spinoza,influenced,high
+René Descartes,Benedictus de Spinoza,influenced,high
+Plato,Benedictus de Spinoza,influenced,high
+Aristotle,Benedictus de Spinoza,influenced,high
+Lucretius,Giordano Bruno,influenced,high
+Averroes,Giordano Bruno,influenced,high
+Ramon Llull,Giordano Bruno,influenced,high
+Marsilio Ficino,Giordano Bruno,influenced,high
+Nicholas of Cusa,Giordano Bruno,influenced,high
+Nicolaus Copernicus,Giordano Bruno,influenced,high
+Heraclitus,Friedrich Engels,influenced,high
+Adam Smith,Friedrich Engels,influenced,high
+Karl Marx,Friedrich Engels,influenced,high
+Georg Wilhelm Friedrich Hegel,Friedrich Engels,influenced,high
+Max Stirner,Friedrich Engels,influenced,high
+Ludwig Feuerbach,Friedrich Engels,influenced,high
+Francis Hutcheson,David Hume,influenced,high
+John Locke,David Hume,influenced,high
+George Berkeley,David Hume,influenced,high
+Isaac Newton,David Hume,influenced,high
+Francis Bacon,Thomas Hobbes,influenced,high
+Plato,Thomas Hobbes,influenced,high
+Aristotle,Thomas Hobbes,influenced,high
+Benedictus de Spinoza,Arthur Schopenhauer,influenced,high
+David Hume,Arthur Schopenhauer,influenced,high
+Immanuel Kant,Arthur Schopenhauer,influenced,high
+John Locke,Arthur Schopenhauer,influenced,high
+Johann Wolfgang von Goethe,Arthur Schopenhauer,influenced,high
+Plato,Arthur Schopenhauer,influenced,high
+Ibn Zuhr,Averroes,influenced,high
+Malik ibn Anas,Averroes,influenced,high
+Muhammad,Averroes,influenced,low
+Al-Ghazali,Averroes,influenced,high
+Avicenna,Averroes,influenced,high
+Plato,Averroes,influenced,high
+Aristotle,Averroes,influenced,high
+Hippasus,Heraclitus,influenced,high
+Xenophanes,Heraclitus,influenced,high
+Leucippus,Democritus,influenced,high
+Jules Lachelier,Henri Bergson,influenced,high
+Gottlob Frege,Henri Bergson,influenced,high
+Claude Bernard,Henri Bergson,influenced,high
+Arthur Schopenhauer,Henri Bergson,influenced,high
+Benedictus de Spinoza,Henri Bergson,influenced,high
+David Hume,Henri Bergson,influenced,high
+Gottfried Wilhelm Leibniz,Henri Bergson,influenced,high
+Immanuel Kant,Henri Bergson,influenced,high
+Zeno of Elea,Henri Bergson,influenced,high
+Søren Kierkegaard,Henri Bergson,influenced,high
+René Descartes,Henri Bergson,influenced,high
+George Berkeley,Henri Bergson,influenced,high
+Georg Simmel,Henri Bergson,influenced,high
+Plato,Henri Bergson,influenced,high
+Aristotle,Henri Bergson,influenced,high
+Félix Guattari,Antonio Negri,influenced,high
+Michel Foucault,Antonio Negri,influenced,high
+Benedictus de Spinoza,Antonio Negri,influenced,high
+Karl Marx,Antonio Negri,influenced,high
+David Hume,Jules Michelet,influenced,high
+Gottfried Wilhelm Leibniz,Jules Michelet,influenced,high
+John Locke,Jules Michelet,influenced,high
+Mu'ayyad al-Din al-'Urdi,Nasir al-Din al-Tusi,influenced,high
+Fakhr al-Din al-Razi,Nasir al-Din al-Tusi,influenced,high
+Avicenna,Nasir al-Din al-Tusi,influenced,high
+René Descartes,Nicolas Malebranche,influenced,high
+Augustine of Hippo,Nicolas Malebranche,influenced,high
+Paul Cohen,Alain Badiou,influenced,high
+Samuel Beckett,Alain Badiou,influenced,high
+Jacques Lacan,Alain Badiou,influenced,high
+Karl Marx,Alain Badiou,influenced,high
+Jean-Paul Sartre,Alain Badiou,influenced,high
+Georg Wilhelm Friedrich Hegel,Alain Badiou,influenced,high
+Mao Zedong,Alain Badiou,influenced,high
+Stéphane Mallarmé,Alain Badiou,influenced,high
+Plato,Alain Badiou,influenced,high
+Thomas Aquinas,Mortimer J. Adler,influenced,high
+John Locke,Mortimer J. Adler,influenced,high
+Hans Vaihinger,Mortimer J. Adler,influenced,high
+Aristotle,Mortimer J. Adler,influenced,high
+Mikhail Lermontov,Lev Shestov,influenced,high
+Heinrich Heine,Lev Shestov,influenced,high
+Benedictus de Spinoza,Lev Shestov,influenced,high
+Martin Luther,Lev Shestov,influenced,high
+Friedrich Nietzsche,Lev Shestov,influenced,high
+Søren Kierkegaard,Lev Shestov,influenced,high
+Leo Tolstoy,Lev Shestov,influenced,high
+Anton Chekhov,Lev Shestov,influenced,high
+Fyodor Dostoyevsky,Lev Shestov,influenced,high
+William Shakespeare,Lev Shestov,influenced,high
+Walter Benjamin,Giorgio Agamben,influenced,high
+Michel Foucault,Giorgio Agamben,influenced,high
+Hannah Arendt,Giorgio Agamben,influenced,high
+Immanuel Kant,Lucien Lévy-Bruhl,influenced,high
+René Descartes,Lucien Lévy-Bruhl,influenced,high
+Zvi Hirsch Kalischer,Abraham Isaac Kook,influenced,low
+David Hume,Thomas Reid,influenced,high
+Socrates,Euclid of Megara,influenced,high
+Nicolas Malebranche,Jonathan Edwards,influenced,high
+John Locke,Jonathan Edwards,influenced,high
+Isaac Newton,Jonathan Edwards,influenced,high
+Suely Rolnik,Félix Guattari,influenced,high
+Antonio Negri,Félix Guattari,influenced,high
+Paul Tillich,Reinhold Niebuhr,influenced,high
+John Locke,"Anthony Ashley-Cooper, 3rd Earl of Shaftesbury",influenced,high
+Friedrich Nietzsche,Bernard Williams,influenced,high
+Walter Benjamin,Fredric Jameson,influenced,high
+Ernst Bloch,Fredric Jameson,influenced,high
+Raymond Williams,Fredric Jameson,influenced,high
+Bertolt Brecht,Fredric Jameson,influenced,high
+Henri Lefebvre,Fredric Jameson,influenced,high
+Jean-François Lyotard,Fredric Jameson,influenced,high
+Philip K. Dick,Fredric Jameson,influenced,high
+Jacques Lacan,Fredric Jameson,influenced,high
+Karl Marx,Fredric Jameson,influenced,high
+Jean-Paul Sartre,Fredric Jameson,influenced,high
+Georg Lukács,Fredric Jameson,influenced,high
+Claude Lévi-Strauss,Fredric Jameson,influenced,high
+Georg Wilhelm Friedrich Hegel,Fredric Jameson,influenced,high
+Vladimir Lenin,Fredric Jameson,influenced,low
+Eino Kaila,Georg Henrik von Wright,influenced,high
+Ludwig Wittgenstein,Georg Henrik von Wright,influenced,high
+Aristotle,Georg Henrik von Wright,influenced,high
+C. Lloyd Morgan,Samuel Alexander,influenced,high
+Thomas Hill Green,Samuel Alexander,influenced,high
+Martin Heidegger,Alain Finkielkraut,influenced,high
+Charles Péguy,Alain Finkielkraut,influenced,high
+Hannah Arendt,Alain Finkielkraut,influenced,high
+Ernest Renan,Alain Finkielkraut,influenced,high
+Claude Lévi-Strauss,Alain Finkielkraut,influenced,high
+Milan Kundera,Alain Finkielkraut,influenced,high
+Franz Rosenzweig,Alain Finkielkraut,influenced,high
+Samuel Alexander,John Anderson,influenced,high
+Jean-Paul Sartre,Fernando González,influenced,high
+Catherine Baker,Yves Bonnardel,influenced,high
+Reinhold Niebuhr,Barack Obama,influenced,high
+Jonathan Edwards,Andrew Fuller,influenced,high
+Friedrich Engels,Nikos Poulantzas,influenced,high
+Arthur Schopenhauer,Philipp Mainländer,influenced,high
+Reinhold Niebuhr,Dietrich Bonhoeffer,influenced,high
+George Orwell,Andrew Sullivan,influenced,high
+Alain Badiou,Tristan Garcia,influenced,high
+Giordano Bruno,Giulio Cesare Vanini,influenced,high
+Joseph de Maistre,Charles Baudelaire,influenced,high
+Friedrich Engels,Jürgen Habermas,influenced,high
+Nasir al-Din al-Tusi,Nicolaus Copernicus,influenced,high
+Benedictus de Spinoza,Denis Diderot,influenced,high
+Arthur Schopenhauer,Karl Popper,influenced,high
+George Orwell,Liu Cixin,influenced,high
+Henri Bergson,Coriolano Alberini,influenced,high
+Alain Badiou,Quentin Meillassoux,influenced,high
+David Hume,Quentin Meillassoux,influenced,high
+Nicolas Malebranche,George Berkeley,influenced,high
+Friedrich Engels,Antonio Gramsci,influenced,high
+Olaf Stapledon,Stanisław Lem,influenced,high
+Benedictus de Spinoza,Michel Onfray,influenced,high
+Albert Camus,Fuminori Nakamura,influenced,high
+Friedrich Engels,Carlo Cafiero,influenced,high
+Albert Camus,Robert C. Solomon,influenced,high
+Henri Bergson,Jean Gebser,influenced,high
+Herbert McCabe,Seamus Heaney,influenced,high
+Benedictus de Spinoza,Ludwig Feuerbach,influenced,high
+Benedictus de Spinoza,François Zourabichvili,influenced,high
+Averroes,Joseph Caspi,influenced,high
+Fernando González,Estanislao Zuleta,influenced,high
+Heraclitus,Kostas Axelos,influenced,high
+Albert Camus,Txillardegi,influenced,high
+Albert Camus,Charles Bukowski,influenced,high
+Friedrich Engels,Vladimir Lenin,influenced,low
+Democritus,Aristotle,influenced,high
+Heraclitus,Aristotle,influenced,high
+Arthur Schopenhauer,Hans Vaihinger,influenced,high
+Thomas Hobbes,Moses Mendelssohn,influenced,high
+Benedictus de Spinoza,Moses Mendelssohn,influenced,high
+Albert Camus,Sebhat Gebre-Egziabher,influenced,high
+Thomas Nagel,Rebecca Goldstein,influenced,high
+Benedictus de Spinoza,Rebecca Goldstein,influenced,high
+Arthur Schopenhauer,Augusto dos Anjo,influenced,high
+Giordano Bruno,Roberto Ardigò,influenced,high
+Friedrich Engels,Mike Davis,influenced,high
+George Orwell,Cory Doctorow,influenced,high
+Nicolas Malebranche,Jacob Bernoulli,influenced,high
+Arthur Schopenhauer,Otokar Březina,influenced,high
+Bertrand Russell,Stephen Neale,influenced,high
+Nasir al-Din al-Tusi,Qutb al-Din al-Shirazi,influenced,high
+Bertrand Russell,C. D. Broad,influenced,high
+Averroes,Javed Ahmad Ghamidi,influenced,high
+John Anderson,David Malet Armstrong,influenced,high
+Benedictus de Spinoza,Johann Wolfgang von Goethe,influenced,high
+Albert Camus,Pascal Bruckner,influenced,high
+Benedictus de Spinoza,Evald Ilyenkov,influenced,high
+Friedrich Engels,Evald Ilyenkov,influenced,high
+Heraclitus,Plato,influenced,high
+Alain Badiou,Simon Critchley,influenced,high
+Bertrand Russell,Piergiorgio Odifreddi,influenced,high
+Bertrand Russell,Sidney Hook,influenced,high
+Thomas Hobbes,Kurt Baier,influenced,high
+Bertrand Russell,Gustav Bergmann,influenced,high
+Arthur Schopenhauer,Eduard von Hartmann,influenced,high
+Benedictus de Spinoza,Leo Strauss,influenced,high
+Arthur Schopenhauer,Richard Wagner,influenced,high
+Joseph de Maistre,Miguel Antonio Caro Tobar,influenced,high
+Félix Guattari,Brian Massumi,influenced,high
+Félix Guattari,Michael Hardt,influenced,high
+David Hume,John Leslie,influenced,high
+Henri Bergson,Andrzej Trzebiński,influenced,high
+Alain Badiou,Peter Rollins,influenced,high
+Thomas Reid,Jaime Balmes,influenced,high
+Bertrand Russell,Josep Maria Terricabras i Nogueras,influenced,high
+Arthur Schopenhauer,Michel Houellebecq,influenced,high
+Averroes,Isaac Albalag,influenced,high
+Friedrich Engels,Jaime Hurtado,influenced,high
+F. H. Bradley,James Black Baillie,influenced,high
+Abraham Isaac Kook,Yehuda Amital,influenced,low
+Jonathan Edwards,Paul Washer,influenced,high
+Henri Bergson,Jean Baruzi,influenced,high
+Albert Camus,Mohsin Hamid,influenced,high
+Nicolas Malebranche,Louis Carré,influenced,high
+Thomas Hobbes,Carl Schmitt,influenced,high
+Nicolas Malebranche,Gottfried Wilhelm Leibniz,influenced,high
+Francisco Suárez,Gottfried Wilhelm Leibniz,influenced,high
+Thomas Hobbes,Gottfried Wilhelm Leibniz,influenced,high
+Giordano Bruno,Gottfried Wilhelm Leibniz,influenced,high
+Benedictus de Spinoza,Gottfried Wilhelm Leibniz,influenced,high
+Friedrich Engels,Leszek Kołakowski,influenced,high
+Arthur Schopenhauer,Leo Tolstoy,influenced,high
+Heraclitus,Marcel Conche,influenced,high
+Albert Camus,Dominik Smole,influenced,high
+Alain Badiou,Gabriel Rockhill,influenced,high
+Félix Guattari,Reza Negarestani,influenced,high
+Albert Camus,María Teresa Cervantes,influenced,high
+Arthur Schopenhauer,John Updike,influenced,high
+Henri Bergson,Aleksei Losev,influenced,high
+Arthur Schopenhauer,Edmund Montgomery,influenced,high
+Albert Camus,Antanas Škėma,influenced,high
+Averroes,Benedict Pereira,influenced,high
+George Orwell,Christina Lamb,influenced,high
+Democritus,Nausiphanes,influenced,high
+Averroes,Souad Sbai,influenced,high
+Francis Hutcheson,John Witherspoon,influenced,high
+Thomas Reid,John Witherspoon,influenced,high
+Nicolas Malebranche,Immanuel Kant,influenced,high
+Francis Hutcheson,Immanuel Kant,influenced,high
+David Hume,Immanuel Kant,influenced,high
+Benedictus de Spinoza,Immanuel Kant,influenced,high
+"Anthony Ashley-Cooper, 3rd Earl of Shaftesbury",Thomas Jefferson,influenced,high
+Nicolas Malebranche,Voltaire,influenced,high
+Heraclitus,Pentti Saarikoski,influenced,high
+George Orwell,Ana Iriarte,influenced,high
+Henri Bergson,Carlo Ludovico Ragghianti,influenced,high
+Benedictus de Spinoza,Christian Ruby,influenced,high
+Albert Camus,Clive James,influenced,high
+Thomas Reid,William Alston,influenced,high
+Reinhold Niebuhr,Martin Luther King Jr.,influenced,high
+Francisco Suárez,René Descartes,influenced,high
+Alain Finkielkraut,Mathieu Bock-Côté,influenced,high
+Benedictus de Spinoza,Miguel Abensour,influenced,high
+Bertrand Russell,Normand Baillargeon,influenced,high
+George Orwell,Margaret Atwood,influenced,high
+Benedictus de Spinoza,Lev Vygotsky,influenced,high
+Thomas Hobbes,John Locke,influenced,high
+Félix Guattari,Suely Rolnik,influenced,high
+Félix Guattari,Éric Alliez,influenced,high
+Friedrich Engels,Aisiqi,influenced,high
+Averroes,Levi ben Abraham ben Hayyim,influenced,high
+Albert Camus,Alan N. Shapiro,influenced,high
+Friedrich Engels,Lyubov Axelrod,influenced,high
+George Orwell,Jordan Peterson,influenced,high
+Fredric Jameson,Luboš Blaha,influenced,high
+Antonio Negri,Luboš Blaha,influenced,high
+David Hume,Luiz Felipe Pondé,influenced,high
+Francisco Suárez,Rodrigo de Arriaga,influenced,high
+Albert Camus,Walker Percy,influenced,high
+Bertrand Russell,Stephen Hawking,influenced,high
+Albert Camus,Eleanor Catton,influenced,high
+Maurice Blanchot,Emmanuel Godo,influenced,high
+Henri Bergson,François Simiand,influenced,high
+Albert Camus,Philip Roth,influenced,high
+Heraclitus,Georg Wilhelm Friedrich Hegel,influenced,high
+Benedictus de Spinoza,Georg Wilhelm Friedrich Hegel,influenced,high
+Averroes,Ibn Khaldun,influenced,high
+Bertrand Russell,Louis Couturat,influenced,high
+Thomas Berry,Michael Dowd,influenced,high
+Benedictus de Spinoza,Amihud Gilead,influenced,high
+Abraham Isaac Kook,Shem-Tov Gefen,influenced,high
+Albert Camus,Nestan Kvinikadze,influenced,high
+Alain Badiou,Peter Hallward,influenced,high
+Alain Badiou,Ray Brassier,influenced,high
+Averroes,Shem-Tob ben Isaac of Tortosa,influenced,low
+Friedrich Engels,Witold Rola Piekarski,influenced,low
+Bernard Mandeville,Friedrich Nietzsche,influenced,high
+Democritus,Friedrich Nietzsche,influenced,high
+Lev Shestov,Friedrich Nietzsche,influenced,high
+Heraclitus,Friedrich Nietzsche,influenced,high
+Arthur Schopenhauer,Friedrich Nietzsche,influenced,high
+Benedictus de Spinoza,Friedrich Nietzsche,influenced,high
+Arthur Schopenhauer,Ludwig Wittgenstein,influenced,high
+Bertrand Russell,Ludwig Wittgenstein,influenced,high
+Thomas Hobbes,James M. Buchanan,influenced,high
+Averroes,Thomas Aquinas,influenced,high
+Albert Camus,Ali Liebegott,influenced,high
+David Hume,Annette Baier,influenced,high
+Benedictus de Spinoza,Lou Andreas-Salomem,influenced,high
+George Orwell,Ray Bradbury,influenced,high
+Benedictus de Spinoza,André Comte-Sponville,influenced,high
+Arthur Schopenhauer,Ted Hughes,influenced,high
+Arthur Schopenhauer,Joris-Karl Huysmans,influenced,high
+Arthur Schopenhauer,Knut Hamsun,influenced,high
+Olaf Stapledon,Brian Aldiss,influenced,high
+Bertrand Russell,A. J. Ayer,influenced,high
+Jonathan Edwards,George Whitefield,influenced,high
+Joseph de Maistre,Jules Amédée Barbey d'Aurevilly,influenced,high
+Arthur Schopenhauer,Machado de Assis,influenced,high
+Benedictus de Spinoza,Machado de Assis,influenced,high
+Olaf Stapledon,Arthur C. Clarke,influenced,high
+David Hume,Saul Kripke,influenced,high
+Albert Camus,William Styron,influenced,high
+Giordano Bruno,Tommaso Campanella,influenced,high
+Henri Bergson,Aurobindo Ghosh,influenced,high
+Benedictus de Spinoza,Indalecio Armesto,influenced,high
+Nicolas Malebranche,Jean Prestet,influenced,high
+Averroes,Andrea Cesalpino,influenced,high
+Friedrich Engels,Anton Pannekoek,influenced,high
+Bertrand Russell,Richard Dawkins,influenced,high
+David Hume,Cesare Beccaria,influenced,high
+Maurice Blanchot,Michel Foucault,influenced,high
+David Hume,Emmanuel Joseph Sieyès,influenced,high
+Averroes,Sidi Boushaki,influenced,high
+Fredric Jameson,Mark Fisher,influenced,high
+Abraham Isaac Kook,Yosef Leyb Zusman,influenced,low
+Benedictus de Spinoza,Irvin Yalom,influenced,high
+Bertrand Russell,David Chalmers,influenced,high
+Benedictus de Spinoza,Donald Davidson,influenced,high
+Giordano Bruno,Friedrich Wilhelm Joseph Schelling,influenced,high
+Benedictus de Spinoza,Friedrich Wilhelm Joseph Schelling,influenced,high
+Charles Taylor,Axel Honneth,influenced,high
+Henri Bergson,Neel Burton,influenced,low
+Arthur Schopenhauer,Neel Burton,influenced,low
+Averroes,Siger of Brabant,influenced,high
+George Orwell,Gene Wolfe,influenced,high
+Joseph de Maistre,Eliphas Levi,influenced,low
+Arthur Schopenhauer,Vladimir Solovyov,influenced,high
+Félix Guattari,Isabelle Stengers,influenced,high
+Charles Taylor,Michael Walzer,influenced,high
+Albert Camus,Michael Walzer,influenced,high
+Nicolas Malebranche,Louis-Claude de Saint-Martin,influenced,high
+Albert Camus,Barry Hannah,influenced,high
+Félix Guattari,Pierre Clastres,influenced,high
+David Hume,Salomon Maimon,influenced,high
+Benedictus de Spinoza,Salomon Maimon,influenced,high
+F. H. Bradley,T. S. Eliot,influenced,high
+Democritus,Epicurus,influenced,high
+Lev Shestov,Czesław Miłosz,influenced,high
+Heraclitus,Czesław Miłosz,influenced,high
+Albert Camus,Jonathan Franzen,influenced,high
+Henri Bergson,Georges Canguilhem,influenced,high
+Heraclitus,Martin Heidegger,influenced,high
+George Orwell,Kurt Vonnegut,influenced,high
+Lev Shestov,Dimitri Uchaneishvili,influenced,high
+Albert Camus,Dimitri Uchaneishvili,influenced,high
+Bertrand Russell,E. P. Menon,influenced,high
+Joseph de Maistre,Dimitris Michalopoulos,influenced,high
+Benedictus de Spinoza,Metrofan Aksyonov,influenced,high
+Benedictus de Spinoza,Ziv Beilin,influenced,high
+Averroes,Todros Todrosi,influenced,high
+Averroes,Jean-Baptiste Brenet,influenced,high
+Olaf Stapledon,Vernor Vinge,influenced,high
+Heraclitus,Epicharmus of Kos,influenced,high
+Arthur Schopenhauer,Eugene Thacker,influenced,high
+Lucien Lévy-Bruhl,Hélène Metzger,influenced,high
+Nicolas Malebranche,Nicolas Guisnée,influenced,high
+Maurice Blanchot,Jean-Luc Nancy,influenced,high
+Albert Camus,Mathias Madej,influenced,high
+Bertrand Russell,Nafis Sadique Shatil,influenced,high
+Félix Guattari,Timothy Speed,influenced,high
+Albert Camus,Jason Starr,influenced,high
+Benedictus de Spinoza,Étienne Balibar,influenced,high
+Henri Bergson,Oswald Spengler,influenced,high
+Heraclitus,Oswald Spengler,influenced,high
+Arthur Schopenhauer,Oswald Spengler,influenced,high
+Heraclitus,Edgar Morin,influenced,high
+Friedrich Engels,Mikhail Vasilyevich Popov,influenced,high
+Benedictus de Spinoza,Gustav Landauer,influenced,high
+Joseph de Maistre,Henryk Rzewuski,influenced,high
+Henri Bergson,Muhammad Iqbal,influenced,high
+Bertrand Russell,Mahfoud Bennoune,influenced,high
+Albert Camus,Christopher Hitchens,influenced,high
+George Orwell,Christopher Hitchens,influenced,high
+Friedrich Engels,Raya Dunayevskaya,influenced,high
+Benedictus de Spinoza,Erich Fromm,influenced,high
+Ronald Dworkin,Karolis Klimka,influenced,high
+Benedictus de Spinoza,José Rafael Herrera,influenced,high
+Benedictus de Spinoza,Joan Sebastián Araujo Arenas,influenced,high
+Arthur Schopenhauer,Bronze Age Pervert,influenced,high
+Henri Bergson,Jakler Nichele,influenced,low
+Albert Camus,Yung Rajola,influenced,low
+Heraclitus,Francisco José Ramos,influenced,high
+Benedictus de Spinoza,Francisco José Ramos,influenced,high
+Abraham Isaac Kook,Mosheh Efrayim Efrati,influenced,high
+Benedictus de Spinoza,Harry Waton,influenced,high
+Jonathan Edwards,Scott Sauls,influenced,high
+Félix Guattari,Jamie Heckert,influenced,high
+Arthur Schopenhauer,Sorin Cerin,influenced,high
+Albert Camus,Sorin Cerin,influenced,high
+David Hume,David Reynolds,influenced,high
+Anselm of Canterbury,William of Ockham,influenced,high
+Thomas Aquinas,William of Ockham,influenced,high
+Aristotle,William of Ockham,influenced,high
+Giovanni Pico della Mirandola,Erasmus,influenced,high
+Pierre Hadot,Michel Foucault,influenced,high
+Eugène Minkowski,Michel Foucault,influenced,high
+Georges Dumézil,Michel Foucault,influenced,high
+Raymond Roussel,Michel Foucault,influenced,high
+Gayle Rubin,Michel Foucault,influenced,high
+Jean Hyppolite,Michel Foucault,influenced,high
+Jean-Toussaint Desanti,Michel Foucault,influenced,high
+Gaston Bachelard,Michel Foucault,influenced,high
+Georges Canguilhem,Michel Foucault,influenced,high
+William S. Burroughs,Michel Foucault,influenced,high
+Jacques Lacan,Michel Foucault,influenced,high
+Ludwig Binswanger,Michel Foucault,influenced,high
+Claude Lévi-Strauss,Michel Foucault,influenced,high
+Karl Jaspers,Michel Foucault,influenced,high
+Edmund Husserl,Michel Foucault,influenced,high
+Ernst Cassirer,Michel Foucault,influenced,high
+Martin Heidegger,Michel Foucault,influenced,high
+Karl Marx,Michel Foucault,influenced,high
+Ferdinand de Saussure,Michel Foucault,influenced,high
+Immanuel Kant,Michel Foucault,influenced,high
+Georg Wilhelm Friedrich Hegel,Michel Foucault,influenced,high
+Friedrich Nietzsche,Michel Foucault,influenced,high
+Sigmund Freud,Michel Foucault,influenced,high
+Plato,Michel Foucault,influenced,high
+Anaximander,Martin Heidegger,influenced,high
+Wilhelm Dilthey,Martin Heidegger,influenced,high
+Edmund Husserl,Martin Heidegger,influenced,high
+Franz Brentano,Martin Heidegger,influenced,high
+Thomas Aquinas,Martin Heidegger,influenced,high
+Immanuel Kant,Martin Heidegger,influenced,high
+Søren Kierkegaard,Martin Heidegger,influenced,high
+Friedrich Nietzsche,Martin Heidegger,influenced,high
+Aristotle,Martin Heidegger,influenced,high
+Plato,Martin Heidegger,influenced,high
+Laozi,Zhuang Zhou,influenced,high
+Ivan Illich,John Zerzan,influenced,high
+Martin Buber,Nel Noddings,influenced,high
+Aristotle,Nel Noddings,influenced,high
+H. L. Mencken,Kurt Vonnegut,influenced,high
+Mark Twain,Kurt Vonnegut,influenced,high
+George Bernard Shaw,Kurt Vonnegut,influenced,high
+Charles Dickens,Kurt Vonnegut,influenced,high
+Robert Louis Stevenson,Kurt Vonnegut,influenced,high
+Bayazid Bastami,Muhammad Iqbal,influenced,high
+Syed Abul Ala Maududi,Muhammad Iqbal,influenced,high
+Thomas Walker Arnold,Muhammad Iqbal,influenced,high
+Ahmad Sirhindi,Muhammad Iqbal,influenced,high
+Rumi,Muhammad Iqbal,influenced,high
+Muhammad,Muhammad Iqbal,influenced,low
+Leo Tolstoy,Muhammad Iqbal,influenced,high
+Johann Wolfgang von Goethe,Muhammad Iqbal,influenced,high
+Georg Wilhelm Friedrich Hegel,Muhammad Iqbal,influenced,high
+Friedrich Nietzsche,Muhammad Iqbal,influenced,high
+Aristotle,Muhammad Iqbal,influenced,high
+Michel de Montaigne,Ralph Waldo Emerson,influenced,high
+Georg Wilhelm Friedrich Hegel,Ralph Waldo Emerson,influenced,high
+Hafez,Ralph Waldo Emerson,influenced,high
+Plato,Ralph Waldo Emerson,influenced,high
+Friedrich Wilhelm Joseph Schelling,Jean-Luc Nancy,influenced,high
+Martin Heidegger,Jean-Luc Nancy,influenced,high
+Georg Wilhelm Friedrich Hegel,Jean-Luc Nancy,influenced,high
+Friedrich Nietzsche,Jean-Luc Nancy,influenced,high
+Sigmund Freud,Jean-Luc Nancy,influenced,high
+Charles Baudelaire,Jean-Luc Nancy,influenced,high
+Czesław Białobrzeski,Andrzej Grzegorczyk,influenced,high
+Sissela Bok,Anita L. Allen,influenced,high
+Jean-Paul Sartre,Sissela Bok,influenced,high
+Martin Heidegger,Hans-Georg Gadamer,influenced,high
+Martin Heidegger,Oskar Becker,influenced,high
+Jacques Maritain,Victoria Ocampo,influenced,high
+Epicurus,Aristotle,influenced,high
+Martin Heidegger,Leo Strauss,influenced,high
+Epicurus,Michel Onfray,influenced,high
+Martin Heidegger,Karl Jaspers,influenced,high
+Ralph Waldo Emerson,Emily Dickinson,influenced,high
+Ambrose,Augustine of Hippo,influenced,high
+Ralph Waldo Emerson,Robert Musil,influenced,high
+Ralph Waldo Emerson,Walt Whitman,influenced,high
+Ralph Waldo Emerson,Emma Goldman,influenced,high
+William of Ockham,René Descartes,influenced,high
+Anselm of Canterbury,René Descartes,influenced,high
+Anselm of Canterbury,Georg Wilhelm Friedrich Hegel,influenced,high
+John Stuart Mill,Paul Krugman,influenced,high
+Ralph Waldo Emerson,Friedrich Nietzsche,influenced,high
+Epicurus,Friedrich Nietzsche,influenced,high
+Henry Sidgwick,Alfred Marshall,influenced,high
+Martin Heidegger,Ludwig Binswanger,influenced,high
+Confucius,Mencius,influenced,high
+Martin Heidegger,Jean-Paul Sartre,influenced,high
+Anselm of Canterbury,Thomas Aquinas,influenced,high
+Ralph Waldo Emerson,Ivan Cankar,influenced,high
+Milton Friedman,Gary S. Becker,influenced,high
+Anselm of Canterbury,Gottfried Wilhelm Leibniz,influenced,high
+Confucius,Gottfried Wilhelm Leibniz,influenced,high
+Confucius,Voltaire,influenced,high
+Kurt Vonnegut,Haruki Murakami,influenced,high
+Martin Heidegger,Peter Sloterdijk,influenced,high
+Martin Heidegger,Jean-François Lyotard,influenced,high
+Milton Friedman,George Stigler,influenced,high
+Lucretius,André Comte-Sponville,influenced,high
+Epicurus,André Comte-Sponville,influenced,high
+Ralph Waldo Emerson,Robert Frost,influenced,high
+Ralph Waldo Emerson,Margaret Fuller,influenced,high
+Michel Foucault,Edward Said,influenced,high
+John Henry Newman,Hilaire Belloc,influenced,high
+Michel Foucault,Achille Mbembe,influenced,high
+John Stuart Mill,Alfred Binet,influenced,high
+Ralph Waldo Emerson,Jones Very,influenced,high
+Muhammad Iqbal,Abdennour Bidar,influenced,high
+Michel Foucault,Alain Damasio,influenced,high
+Ambrose,Licinian of Cartagena,influenced,high
+Jacques Maritain,Czesław Miłosz,influenced,high
+Martin Heidegger,Czesław Miłosz,influenced,high
+Ralph Waldo Emerson,Harold Bloom,influenced,high
+Martin Heidegger,Alexandre Kojève,influenced,high
+Martin Heidegger,Jacques Lacan,influenced,high
+John Stuart Mill,Paul Dirac,influenced,high
+Jean-Luc Nancy,Bernard Baas,influenced,high
+Martin Heidegger,Hans Loewald,influenced,high
+Michel Foucault,Bruno Fortier,influenced,high
+John Stuart Mill,Carlo Alfieri di Sostegno,influenced,high
+Martin Heidegger,Carlos Astrada,influenced,high
+Martin Heidegger,Hans Jonas,influenced,high
+Martin Heidegger,Karl-Otto Apel,influenced,high
+Muhammad Iqbal,Jawdat Said,influenced,high
+Martin Heidegger,Oleg Nogovitsyn,influenced,high
+Ralph Waldo Emerson,E. Armand,influenced,high
+Zhuang Zhou,Ursula K. Le Guin,influenced,high
+William of Ockham,Jean Buridan,influenced,high
+Martin Heidegger,Shalom Rosenberg,influenced,high
+Martin Heidegger,Steve Bannon,influenced,high
+Martin Heidegger,Richard Spencer,influenced,high
+Martin Heidegger,Hannah Arendt,influenced,high
+Martin Heidegger,Kostas Axelos,influenced,high
+Martin Heidegger,Henri Maldiney,influenced,high
+Ralph Waldo Emerson,Charles Holden,influenced,low
+Michel Foucault,Roberto Esposito,influenced,high
+John Stuart Mill,Wilhelm Dilthey,influenced,high
+Michel Foucault,Axel Honneth,influenced,high
+Martin Heidegger,Dominique Pradelle,influenced,high
+Martin Heidegger,Marcel Conche,influenced,high
+Epicurus,Marcel Conche,influenced,high
+Michel Foucault,Arturo Escobar,influenced,high
+John Stuart Mill,Valfrid Vasenius,influenced,high
+Martin Heidegger,Jorge Rivera Cruchaga,influenced,high
+Jean-Luc Nancy,Mireia Calafell i Obiol,influenced,high
+Martin Heidegger,Francisco Soler Grima,influenced,high
+Martin Heidegger,Marina Garcés,influenced,high
+Martin Heidegger,Santiago Zabala,influenced,high
+Martin Heidegger,Alexander Dugin,influenced,high
+Michel Foucault,Gayle Rubin,influenced,high
+Michel Foucault,Teresa de Lauretis,influenced,high
+Muhammad Iqbal,Faiz Ahmad Faiz,influenced,high
+Michel Foucault,Samuel R. Delany,influenced,high
+Michel Foucault,Prezident,influenced,low
+Ralph Waldo Emerson,Adelbert Jenkins,influenced,high
+Michel Foucault,Pierre Raymond,influenced,high
+Milton Friedman,Geovanny Vicente-Romero,influenced,high
+Martin Heidegger,Radoslav Rochallyi,influenced,high
+John Stuart Mill,Giulio Giorello,influenced,high
+Martin Heidegger,Jacob Taubes,influenced,high
+Muhammad Iqbal,Abul Hasan Ali Hasani Nadwi,influenced,high
+John Stuart Mill,Ruwen Ogien,influenced,high
+Martin Heidegger,Stéphane Zagdanski,influenced,high
+Michel Foucault,Éric Alliez,influenced,high
+Muhammad Iqbal,Ghulam Ahmed Pervez,influenced,high
+Michel Foucault,Paul Rabinow,influenced,high
+John Stuart Mill,Henry Hyndman,influenced,high
+Martin Heidegger,J. Hunter Guthrie,influenced,high
+Milton Friedman,Vanessa Vallejo,influenced,high
+Martin Heidegger,Jakler Nichele,influenced,low
+Martin Heidegger,Francisco José Ramos,influenced,high
+Lucretius,Francisco José Ramos,influenced,high
+Martin Heidegger,Yuk Hui,influenced,high
+Jacques Maritain,William Schickel,influenced,low
+Muhammad Iqbal,Anas al-Dogheim,influenced,high
+Michel Foucault,Jamie Heckert,influenced,high
+Martin Heidegger,Nick Land,influenced,high
+Ralph Waldo Emerson,Henry Demarest Lloyd,influenced,high
+Jacques Maritain,Teresa Landy,influenced,high
+Michel Foucault,Vladimir Safatle,influenced,high
+Martin Heidegger,Reinhart Koselleck,influenced,high
+Erasmus,Stanislaus Hosius,influenced,high
+Martin Heidegger,Edgar Morin,influenced,high
+Kurt Vonnegut,Aka Morchiladze,influenced,high
+Martin Heidegger,Albert Lautman,influenced,high
+Jacques Maritain,José Bergamín,influenced,high
+William of Ockham,Peter Crockaert,influenced,high
+Martin Heidegger,Peter Rollins,influenced,high
+Martin Heidegger,Susan Taubes,influenced,high
+Michel Foucault,Bernard Bernier,influenced,high
+Jacques Maritain,Fabrice Hadjadj,influenced,high
+Martin Heidegger,Fabrice Hadjadj,influenced,high
+Milton Friedman,Thomas Sowell,influenced,high
+Erasmus,John Major,influenced,high
+Jacques Maritain,Ernest Psichari,influenced,high
+Ralph Waldo Emerson,Felix Adler,influenced,high
+Michel Foucault,Ivane Amirkhanashvili,influenced,low
+Confucius,Han Terra,influenced,high
+Michel Foucault,Jasbir Puar,influenced,high
+Jacques Maritain,Yves Floucat,influenced,high
+Michel Foucault,Eugene Thacker,influenced,high
+Martin Heidegger,Yasuhiko Sugimura,influenced,high
+Confucius,Cheng Duanli,influenced,high
+Martin Heidegger,Björn Höcke,influenced,high
+Michel Foucault,Jürgen Mümken,influenced,high
+Alexander Campbell Fraser,James Black Baillie,influenced,high
+Michel Foucault,Yves Charles Zarka,influenced,high
+Milton Friedman,Henry Schultz,influenced,high
+Milton Friedman,Andrei Shleifer,influenced,high
+Martin Heidegger,Rémi Brague,influenced,high
+Martin Heidegger,Luigi Pareyson,influenced,high
+Muhammad Iqbal,Muhammad Tahir-ul-Qadri,influenced,high
+Michel Foucault,Talal Asad,influenced,high
+Martin Heidegger,Barbara Cassin,influenced,high
+Martin Heidegger,Bernard Stiegler,influenced,high
+Martin Heidegger,François Laruelle,influenced,high
+Martin Heidegger,Henry Corbin,influenced,high
+Milton Friedman,Anders Lange,influenced,low
+Martin Heidegger,Byung-Chul Han,influenced,high
+Zhuang Zhou,Byung-Chul Han,influenced,high
+Michel Foucault,Byung-Chul Han,influenced,high
+Milton Friedman,Ricardo López Murphy,influenced,high
+Martin Heidegger,Tetsuro Watsuji,influenced,high
+Martin Heidegger,Hubert Dreyfus,influenced,high
+Michel Foucault,Hubert Dreyfus,influenced,high
+Muhammad Iqbal,Fazlur Rahman Malik,influenced,high
+John Stuart Mill,Søren Jaabæk,influenced,high
+Martin Heidegger,Tim Ingold,influenced,high
+Martin Heidegger,Andrzej Trzebiński,influenced,high
+Martin Heidegger,R.F. Beerling,influenced,high
+Jean-Luc Nancy,Valentin Husson,influenced,high
+Martin Heidegger,Sorin Cerin,influenced,high
+Bonaventure,Ilia Delio,influenced,high
+Michel Foucault,Thomas Berns,influenced,high
+Muhammad Iqbal,Mushir Husain Kidwai,influenced,low
+Bonaventure,Tommaso Bertolasi,influenced,high
+"Louis de Rouvroy, duc de Saint-Simon",Pierre-Joseph Proudhon,influenced,high
+Victor Cousin,Pierre-Joseph Proudhon,influenced,high
+"Claude Henri de Rouvroy, comte de Saint-Simon",Pierre-Joseph Proudhon,influenced,high
+Jean-Jacques Rousseau,Pierre-Joseph Proudhon,influenced,high
+Georg Wilhelm Friedrich Hegel,Pierre-Joseph Proudhon,influenced,high
+Karl Marx,Pierre-Joseph Proudhon,influenced,high
+Zheng Guanying,Mao Zedong,influenced,low
+Peter Kropotkin,Mao Zedong,influenced,high
+Rudolf Bultmann,Hans Jonas,influenced,high
+Edmund Husserl,Hans Jonas,influenced,high
+Voltaire,Johann Wolfgang von Goethe,influenced,high
+Hafez,Johann Wolfgang von Goethe,influenced,high
+Carl Linnaeus,Johann Wolfgang von Goethe,influenced,high
+Napoleon,Johann Wolfgang von Goethe,influenced,low
+William Shakespeare,Johann Wolfgang von Goethe,influenced,high
+Alfred Adler,Erich Fromm,influenced,high
+Johann Jakob Bachofen,Erich Fromm,influenced,high
+Hermann Cohen,Erich Fromm,influenced,high
+Meister Eckhart,Erich Fromm,influenced,high
+Søren Kierkegaard,Erich Fromm,influenced,high
+Laozi,Erich Fromm,influenced,high
+Sigmund Freud,Erich Fromm,influenced,high
+Karl Marx,Erich Fromm,influenced,high
+Giambattista Vico,Oswald Spengler,influenced,high
+Johann Jakob Bachofen,Oswald Spengler,influenced,high
+Eduard Meyer,Oswald Spengler,influenced,high
+Karl Lamprecht,Oswald Spengler,influenced,high
+Hans Vaihinger,Oswald Spengler,influenced,high
+Jacob Burckhardt,Oswald Spengler,influenced,high
+Johann Joachim Winckelmann,Oswald Spengler,influenced,high
+Leo Frobenius,Oswald Spengler,influenced,high
+Wilhelm Dilthey,Oswald Spengler,influenced,high
+Ernst Haeckel,Oswald Spengler,influenced,high
+Friedrich Nietzsche,Oswald Spengler,influenced,high
+Johann Wolfgang von Goethe,Oswald Spengler,influenced,high
+Theodor Lipps,Edmund Husserl,influenced,high
+Franz Brentano,Edmund Husserl,influenced,high
+Carl Stumpf,Edmund Husserl,influenced,high
+Gottlob Frege,Edmund Husserl,influenced,high
+Immanuel Kant,Edmund Husserl,influenced,high
+W. E. B. Du Bois,Kwame Anthony Appiah,influenced,high
+Georg Wilhelm Friedrich Hegel,Kwame Anthony Appiah,influenced,high
+Jean-Baptiste Robinet,Friedrich Wilhelm Joseph Schelling,influenced,high
+Jakob Böhme,Friedrich Wilhelm Joseph Schelling,influenced,high
+Friedrich Hölderlin,Friedrich Wilhelm Joseph Schelling,influenced,high
+Immanuel Kant,Friedrich Wilhelm Joseph Schelling,influenced,high
+Gottfried Wilhelm Leibniz,Friedrich Wilhelm Joseph Schelling,influenced,high
+Johann Wolfgang von Goethe,Friedrich Wilhelm Joseph Schelling,influenced,high
+Plato,Friedrich Wilhelm Joseph Schelling,influenced,high
+Friedrich Schleiermacher,Wilhelm Dilthey,influenced,high
+Immanuel Kant,Wilhelm Dilthey,influenced,high
+Georg Wilhelm Friedrich Hegel,Wilhelm Dilthey,influenced,high
+Jürgen Habermas,Karl-Otto Apel,influenced,high
+Ludwig Wittgenstein,Karl-Otto Apel,influenced,high
+Carl Schmitt,Hannah Arendt,influenced,high
+Karl Jaspers,Hannah Arendt,influenced,high
+Walter Benjamin,Hannah Arendt,influenced,high
+Hans Jonas,Hannah Arendt,influenced,high
+Edmund Husserl,Hannah Arendt,influenced,high
+Immanuel Kant,Hannah Arendt,influenced,high
+Søren Kierkegaard,Hannah Arendt,influenced,high
+Paul the Apostle,Hannah Arendt,influenced,high
+Karl Marx,Hannah Arendt,influenced,high
+Augustine of Hippo,Hannah Arendt,influenced,high
+Marcel Proust,Hannah Arendt,influenced,high
+Franz Kafka,Hannah Arendt,influenced,high
+Plato,Hannah Arendt,influenced,high
+Aristotle,Hannah Arendt,influenced,high
+Socrates,Hannah Arendt,influenced,high
+Jesus Christ,Hannah Arendt,influenced,high
+Augustine of Hippo,Albertus Magnus,influenced,high
+Avicenna,Albertus Magnus,influenced,high
+Oswald Spengler,Paul Morand,influenced,high
+Johann Wolfgang von Goethe,France Prešeren,influenced,high
+Edmund Husserl,Moritz Geiger,influenced,high
+Edmund Husserl,Oskar Becker,influenced,high
+Edmund Husserl,Alexander Pfänder,influenced,high
+Pierre-Joseph Proudhon,Peter Kropotkin,influenced,high
+Edmund Husserl,Max Scheler,influenced,high
+Friedrich Wilhelm Joseph Schelling,Alexander von Humboldt,influenced,high
+Karl-Otto Apel,Hans-Hermann Hoppe,influenced,high
+Friedrich Wilhelm Joseph Schelling,Søren Kierkegaard,influenced,high
+Friedrich Wilhelm Joseph Schelling,Eduard von Hartmann,influenced,high
+Friedrich Wilhelm Joseph Schelling,Rudolf Steiner,influenced,high
+Johann Wolfgang von Goethe,Rudolf Steiner,influenced,high
+Edmund Husserl,Rudolf Carnap,influenced,high
+Mao Zedong,Che Guevara,influenced,low
+Edmund Husserl,Adolf Reinach,influenced,high
+Edmund Husserl,Hermann Weyl,influenced,high
+Edmund Husserl,Hugo Bergmann,influenced,high
+Mao Zedong,Nicolae Ceaușescu,influenced,low
+Hannah Arendt,Jürgen Habermas,influenced,high
+Friedrich Wilhelm Joseph Schelling,Jürgen Habermas,influenced,high
+Karl-Otto Apel,Jürgen Habermas,influenced,high
+Edmund Husserl,Jürgen Habermas,influenced,high
+Johann Wolfgang von Goethe,Alexander Pushkin,influenced,high
+Johann Wolfgang von Goethe,Karl Jaspers,influenced,high
+Edmund Husserl,Leszek Kołakowski,influenced,high
+Friedrich Wilhelm Joseph Schelling,Georg Wilhelm Friedrich Hegel,influenced,high
+Wilhelm Dilthey,Hans-Georg Gadamer,influenced,high
+Edmund Husserl,Hans-Georg Gadamer,influenced,high
+Samuel von Pufendorf,John Locke,influenced,high
+Albertus Magnus,Thomas Aquinas,influenced,high
+Paul Tillich,Friedrich Nietzsche,influenced,high
+Oswald Spengler,Friedrich Nietzsche,influenced,high
+Johann Wolfgang von Goethe,Friedrich Nietzsche,influenced,high
+Johann Wolfgang von Goethe,Thomas Mann,influenced,high
+Edmund Husserl,Jean-Paul Sartre,influenced,high
+Charles Grandison Finney,William Booth,influenced,high
+Friedrich Wilhelm Joseph Schelling,Sergei Bulgakov,influenced,high
+Edmund Husserl,Thomas Luckmann,influenced,high
+Johann Wolfgang von Goethe,Walter Benjamin,influenced,high
+Pierre-Joseph Proudhon,Leo Tolstoy,influenced,high
+Johann Wolfgang von Goethe,Heinrich Heine,influenced,high
+Edmund Husserl,André Gorz,influenced,high
+Edmund Husserl,Jean Gebser,influenced,high
+Hannah Arendt,Achille Mbembe,influenced,high
+Edmund Husserl,Dylan Trigg,influenced,high
+Edmund Husserl,Sabine Gehlhaar,influenced,high
+Mao Zedong,Kent Ford,influenced,low
+Edmund Husserl,Marguerite D. Darkow,influenced,high
+Friedrich Wilhelm Joseph Schelling,Yuk Hui,influenced,high
+Edmund Husserl,Sorin Cerin,influenced,high
+Johann Wolfgang von Goethe,Sorin Cerin,influenced,high
+Paul Tillich,Martin Camroux,influenced,high
+Diogenes of Sinope,David Reynolds,influenced,high
+Oswald Spengler,Frederick Charles Weiss,influenced,high
+Johann Wolfgang von Goethe,Machado de Assis,influenced,high
+Johann Wolfgang von Goethe,Lucian Blaga,influenced,high
+Edmund Husserl,Jan Patočka,influenced,high
+Pierre-Joseph Proudhon,Mikhail Bakunin,influenced,high
+Johann Wolfgang von Goethe,Gustav Landauer,influenced,high
+Pierre-Joseph Proudhon,Gustav Landauer,influenced,high
+Oswald Spengler,Alexander Dugin,influenced,high
+Hannah Arendt,Richard Sennett,influenced,high
+Johann Wolfgang von Goethe,Hovhannes Tumanyan,influenced,high
+Wilhelm Dilthey,"Anthony Giddens, Baron Giddens",influenced,high
+Edmund Husserl,Merab Mamardashvili,influenced,high
+Friedrich Wilhelm Joseph Schelling,Pyotr Chaadayev,influenced,high
+Johann Wolfgang von Goethe,André Gide,influenced,high
+Pierre-Joseph Proudhon,Giovanni Rossi,influenced,high
+Mao Zedong,Dimitris Kitsikis,influenced,high
+Edmund Husserl,Maurice Godelier,influenced,high
+Johann Wolfgang von Goethe,Ja Bergonzoni,influenced,high
+Friedrich Wilhelm Joseph Schelling,Friedrich Tiedemann,influenced,high
+Friedrich Wilhelm Joseph Schelling,Henrik Steffens,influenced,high
+Edmund Husserl,Suzanne Bachelard,influenced,high
+Hannah Arendt,Étienne Tassin,influenced,high
+Johann Wolfgang von Goethe,Zaza Burchuladze,influenced,high
+Oswald Spengler,Örnulf Tigerstedt,influenced,high
+Johann Wolfgang von Goethe,Khachatur Abovian,influenced,high
+Johann Wolfgang von Goethe,Almeida Garrett,influenced,high
+Friedrich Wilhelm Joseph Schelling,Nikolai Stankevich,influenced,high
+Edmund Husserl,Henri Maldiney,influenced,high
+Johann Wolfgang von Goethe,Narcís Oller,influenced,high
+Hannah Arendt,Chantal Delsol,influenced,high
+Johann Wolfgang von Goethe,Oscar Milosz,influenced,high
+Pierre-Joseph Proudhon,Henri Tolain,influenced,low
+Friedrich Wilhelm Joseph Schelling,Zygmunt Krasiński,influenced,high
+Johann Wolfgang von Goethe,Álvares de Azevedo,influenced,high
+Paul Tillich,James H. Cone,influenced,high
+Mao Zedong,Aisiqi,influenced,high
+Albertus Magnus,Benedict Pereira,influenced,high
+Hannah Arendt,Carolyn Forché,influenced,high
+Charles Grandison Finney,Catherine Bramwell-Booth,influenced,low
+Pierre-Joseph Proudhon,Cody Rutledge Wilson,influenced,low
+Johann Wolfgang von Goethe,Nino Haratischwili,influenced,high
+Hannah Arendt,Barbara Cassin,influenced,high
+Mao Zedong,Abimael Guzmán,influenced,high
+Edmund Husserl,Niklas Luhmann,influenced,high
+Johann Wolfgang von Goethe,Jerzy Prokopiuk,influenced,high
+Edmund Husserl,Bernard Stiegler,influenced,high
+Friedrich Wilhelm Joseph Schelling,Fredrik Bergbom,influenced,high
+Paul Tillich,Jerome A. Stone,influenced,high
+Friedrich Wilhelm Joseph Schelling,Indalecio Armesto,influenced,high
+Pierre-Joseph Proudhon,Indalecio Armesto,influenced,high
+Johann Wolfgang von Goethe,Irma Shiolashvili,influenced,high
+Johann Wolfgang von Goethe,Ferenc Csentery,influenced,low
+Hannah Arendt,Bérénice Levet,influenced,high
+Hannah Arendt,Mery Sales,influenced,low
+Mao Zedong,Maria Antonietta Macciocchi,influenced,high
+Edmund Husserl,Aleksei Losev,influenced,high
+Edmund Husserl,Tommaso Bertolasi,influenced,high
+Pierre-Joseph Proudhon,Étienne Chouard,influenced,high
+Friedrich Wilhelm Joseph Schelling,Bronisław Trentowski,influenced,high
+Paul Tillich,Peter Rollins,influenced,high
+Hannah Arendt,Fabrice Hadjadj,influenced,high
+Pierre-Joseph Proudhon,Arthur Arnould,influenced,high
+Edmund Husserl,Dan Zahavi,influenced,high
+Johann Wolfgang von Goethe,Kazimierz Brodziński,influenced,high
+Edmund Husserl,Dominique Pradelle,influenced,high
+Hans Jonas,Jean-Pierre Dupuy,influenced,high
+Hannah Arendt,Géraldine Muhlmann,influenced,high
+Hannah Arendt,Miguel Abensour,influenced,high
+Jacob Peter Mynster,Søren Kierkegaard,influenced,high
+Johann Georg Hamann,Søren Kierkegaard,influenced,high
+Christian Wolff,Søren Kierkegaard,influenced,high
+Gotthold Ephraim Lessing,Søren Kierkegaard,influenced,high
+Martin Luther,Søren Kierkegaard,influenced,high
+Immanuel Kant,Søren Kierkegaard,influenced,high
+Georg Wilhelm Friedrich Hegel,Søren Kierkegaard,influenced,high
+Aristotle,Søren Kierkegaard,influenced,high
+Stanley Cavell,Axel Honneth,influenced,high
+Donald Winnicott,Axel Honneth,influenced,high
+George Herbert Mead,Axel Honneth,influenced,high
+Isaiah Berlin,Axel Honneth,influenced,high
+Max Horkheimer,Axel Honneth,influenced,high
+Jürgen Habermas,Axel Honneth,influenced,high
+Jean-Paul Sartre,Axel Honneth,influenced,high
+Georg Wilhelm Friedrich Hegel,Axel Honneth,influenced,high
+Georg Lukács,Walter Benjamin,influenced,high
+Gershom Scholem,Walter Benjamin,influenced,high
+Ernst Bloch,Walter Benjamin,influenced,high
+Bertolt Brecht,Walter Benjamin,influenced,high
+Karl Marx,Walter Benjamin,influenced,high
+Charles Baudelaire,Walter Benjamin,influenced,high
+Cornelius van Til,John Frame,influenced,high
+Alvin Plantinga,John Frame,influenced,high
+Gordon Haddon Clark,John Frame,influenced,high
+Jean-Jacques Rousseau,George Sand,influenced,high
+Jean-Jacques Rousseau,Georg Wilhelm Friedrich Hegel,influenced,high
+Jean-Jacques Rousseau,Immanuel Kant,influenced,high
+Paul Rée,Friedrich Nietzsche,influenced,high
+Jean-Jacques Rousseau,Friedrich Nietzsche,influenced,high
+Jean-Jacques Rousseau,Leo Tolstoy,influenced,high
+Søren Kierkegaard,Ludwig Wittgenstein,influenced,high
+Jean-Jacques Rousseau,Thomas Robert Malthus,influenced,high
+Jean-Jacques Rousseau,Mikhail Bakunin,influenced,high
+Søren Kierkegaard,Henrik Ibsen,influenced,high
+Jean-Jacques Rousseau,Maximilien Robespierre,influenced,high
+Jean-Jacques Rousseau,Louis-Claude de Saint-Martin,influenced,high
+Søren Kierkegaard,Karl Jaspers,influenced,high
+Søren Kierkegaard,Hans-Georg Gadamer,influenced,high
+Søren Kierkegaard,Walter Kaufmann,influenced,high
+Jean-Jacques Rousseau,Carl Schmitt,influenced,high
+Søren Kierkegaard,Martin Buber,influenced,high
+Søren Kierkegaard,Karl Popper,influenced,high
+Søren Kierkegaard,Karl Heim,influenced,high
+Jean-Jacques Rousseau,Johann Heinrich Pestalozzi,influenced,high
+Søren Kierkegaard,John Updike,influenced,high
+Walter Benjamin,Norbert Bolz,influenced,high
+Søren Kierkegaard,Walker Percy,influenced,high
+Jeremy Bentham,Joseph Priestley,influenced,high
+Søren Kierkegaard,W. H. Auden,influenced,high
+Walter Benjamin,Jean Baudrillard,influenced,high
+Jean-Jacques Rousseau,Monique Wittig,influenced,high
+Jeremy Bentham,William Stanley Jevons,influenced,high
+Jean-Jacques Rousseau,Emmanuel Joseph Sieyès,influenced,high
+Jean-Jacques Rousseau,René de Girardin,influenced,high
+Walter Benjamin,Juan Mayorga,influenced,high
+Walter Benjamin,Jacob Taubes,influenced,high
+Jeremy Bentham,Edward Bulwer-Lytton,influenced,high
+Jean-Jacques Rousseau,Dimitris Kitsikis,influenced,high
+Søren Kierkegaard,Hubert Dreyfus,influenced,high
+Jean-Jacques Rousseau,Benedetto Croce,influenced,high
+Søren Kierkegaard,Raniero Cantalamessa,influenced,high
+Walter Benjamin,Bob Black,influenced,high
+Eduard Zeller,Felix Adler,influenced,high
+Søren Kierkegaard,Eduardo Lourenço,influenced,high
+Walter Benjamin,Asja Lācis,influenced,low
+Walter Benjamin,Byung-Chul Han,influenced,high
+Henry Kissinger,Robert Greene,influenced,high
+Jean-Jacques Rousseau,Hermann Huber,influenced,low
+Søren Kierkegaard,Peter Rollins,influenced,high
+Walter Benjamin,Josep Fontana,influenced,high
+John Frame,Wayne Grudem,influenced,high
+Walter Benjamin,Beatriz Sarlo,influenced,high
+Jean-Jacques Rousseau,Sara Wacklin,influenced,high
+Walter Benjamin,Luigi Pareyson,influenced,high
+Jeremy Bentham,Juan Bautista Alberdi,influenced,high
+Jeremy Bentham,Dan M. Kahan,influenced,high
+Henry Hazlitt,John Chamberlain,influenced,high
+John Frame,Kevin Vanhoozer,influenced,high
+Jean-Jacques Rousseau,Peter Hallward,influenced,high
+Henry Kissinger,Alireza Salehi Nejad,influenced,high
+Walter Benjamin,Pedro María Egea Bruno,influenced,high
+Søren Kierkegaard,Sorin Cerin,influenced,high
+Walter Benjamin,Pierre Mouterde,influenced,high
+Jean-Jacques Rousseau,Alexandre Trofimovsky,influenced,low
+Lucien Jerphagnon,Michel Onfray,influenced,high
+Raoul Vaneigem,Michel Onfray,influenced,high
+Friedrich Nietzsche,Michel Onfray,influenced,high
+Alfred Adler,Simone de Beauvoir,influenced,high
+Jean-Paul Sartre,Simone de Beauvoir,influenced,high
+Laurence Sterne,Leo Tolstoy,influenced,high
+Henry George,Leo Tolstoy,influenced,high
+Petr Chelčický,Leo Tolstoy,influenced,high
+African Spir,Leo Tolstoy,influenced,high
+George Eliot,Leo Tolstoy,influenced,high
+Harriet Beecher Stowe,Leo Tolstoy,influenced,high
+Walter Scott,Leo Tolstoy,influenced,high
+The Buddha,Leo Tolstoy,influenced,high
+Fyodor Dostoyevsky,Leo Tolstoy,influenced,high
+Peter Kropotkin,Leo Tolstoy,influenced,high
+Alexander Pushkin,Leo Tolstoy,influenced,high
+Charles Dickens,Leo Tolstoy,influenced,high
+Aristotle,Leo Tolstoy,influenced,high
+Nikolai Gogol,Leo Tolstoy,influenced,high
+Plato,Leo Tolstoy,influenced,high
+Stendhal,Leo Tolstoy,influenced,high
+Ibn Zuhr,Avicenna,influenced,high
+Wasil ibn Ata,Avicenna,influenced,high
+Abu Zayd al-Balkhi,Avicenna,influenced,high
+Al-Kindi,Avicenna,influenced,high
+Al-Biruni,Avicenna,influenced,high
+Muhammad,Avicenna,influenced,low
+Galen,Avicenna,influenced,high
+Hippocrates,Avicenna,influenced,high
+Aristotle,Avicenna,influenced,high
+Plato,Augustine of Hippo,influenced,high
+Friedrich Schleiermacher,Ludwig Feuerbach,influenced,high
+Georg Wilhelm Friedrich Hegel,Ludwig Feuerbach,influenced,high
+Friedrich Schleiermacher,Hans-Georg Gadamer,influenced,high
+Immanuel Kant,Hans-Georg Gadamer,influenced,high
+Georg Wilhelm Friedrich Hegel,Hans-Georg Gadamer,influenced,high
+Aristotle,Hans-Georg Gadamer,influenced,high
+Plato,Hans-Georg Gadamer,influenced,high
+Meister Eckhart,Karl Jaspers,influenced,high
+Max Weber,Karl Jaspers,influenced,high
+Immanuel Kant,Karl Jaspers,influenced,high
+Ehrenfried Walther von Tschirnhaus,Christian Wolff,influenced,high
+Gottfried Wilhelm Leibniz,Christian Wolff,influenced,high
+Robert Nisbet,Hans-Hermann Hoppe,influenced,high
+Bertrand de Jouvenel,Hans-Hermann Hoppe,influenced,high
+Gustave de Molinari,Hans-Hermann Hoppe,influenced,high
+Erik von Kuehnelt-Leddihn,Hans-Hermann Hoppe,influenced,high
+Karl Ludwig von Haller,Hans-Hermann Hoppe,influenced,high
+Ludwig von Mises,Hans-Hermann Hoppe,influenced,high
+Jürgen Habermas,Hans-Hermann Hoppe,influenced,high
+Paul Lorenzen,Hans-Hermann Hoppe,influenced,high
+Immanuel Kant,Hans-Hermann Hoppe,influenced,high
+Juan Donoso Cortés,Carl Schmitt,influenced,high
+Georges Sorel,Carl Schmitt,influenced,high
+Bruno Bauer,Carl Schmitt,influenced,high
+Vilfredo Pareto,Carl Schmitt,influenced,high
+Aristotle,Carl Schmitt,influenced,high
+George Herbert Mead,Jürgen Habermas,influenced,high
+Talcott Parsons,Jürgen Habermas,influenced,high
+Jean Piaget,Jürgen Habermas,influenced,high
+Georg Lukács,Jürgen Habermas,influenced,high
+Wilhelm von Humboldt,Jürgen Habermas,influenced,high
+Max Horkheimer,Jürgen Habermas,influenced,high
+Erich Rothacker,Jürgen Habermas,influenced,high
+Max Weber,Jürgen Habermas,influenced,high
+Friedrich Nietzsche,Jürgen Habermas,influenced,high
+Immanuel Kant,Jürgen Habermas,influenced,high
+Georg Wilhelm Friedrich Hegel,Jürgen Habermas,influenced,high
+Sigmund Freud,Jürgen Habermas,influenced,high
+Karl Marx,Jürgen Habermas,influenced,high
+Niklas Luhmann,Jürgen Habermas,influenced,high
+Herbert Marcuse,Jürgen Habermas,influenced,high
+Willy Brandt,Jürgen Habermas,influenced,high
+Lycophron,Karl Popper,influenced,high
+Jakob Friedrich Fries,Karl Popper,influenced,high
+Hans Vaihinger,Karl Popper,influenced,high
+Georg Wilhelm Friedrich Hegel,Karl Popper,influenced,high
+René Descartes,Karl Popper,influenced,high
+Aristotle,Karl Popper,influenced,high
+Socrates,Karl Popper,influenced,high
+Edwin Thompson Jaynes,Eliezer Yudkowsky,influenced,high
+Judea Pearl,Eliezer Yudkowsky,influenced,high
+Stanley Cavell,Cornel West,influenced,high
+John Coltrane,Cornel West,influenced,low
+Anton Chekhov,Cornel West,influenced,high
+Josiah Royce,Clarence Irving Lewis,influenced,high
+Ludwig Wittgenstein,Harry Frankfurt,influenced,high
+Immanuel Kant,Harry Frankfurt,influenced,high
+René Descartes,Harry Frankfurt,influenced,high
+John Locke,Moses Mendelssohn,influenced,high
+Gottfried Wilhelm Leibniz,Moses Mendelssohn,influenced,high
+Alexandre Kojève,Leo Strauss,influenced,high
+Ze'ev Jabotinsky,Leo Strauss,influenced,high
+Plato,Leo Strauss,influenced,high
+Friedrich Albert Lange,Hermann Cohen,influenced,high
+Immanuel Kant,Hermann Cohen,influenced,high
+Georg Wilhelm Friedrich Hegel,Hermann Cohen,influenced,high
+René Descartes,Hermann Cohen,influenced,high
+Plato,Hermann Cohen,influenced,high
+Bruno Bauer,Max Stirner,influenced,high
+Ludwig Feuerbach,Max Stirner,influenced,high
+Adam Smith,Max Stirner,influenced,high
+Georg Wilhelm Friedrich Hegel,Max Stirner,influenced,high
+Max Weber,Georg Simmel,influenced,high
+Hans-Georg Gadamer,Dieter Henrich,influenced,high
+Moses Mendelssohn,Markus Herz,influenced,high
+Leo Tolstoy,Anton Chekhov,influenced,high
+Hermann Cohen,Hugo Bergmann,influenced,high
+Max Stirner,Emma Goldman,influenced,high
+Simone de Beauvoir,Boris Vian,influenced,high
+Jürgen Habermas,André Gorz,influenced,high
+Simone de Beauvoir,Germaine Greer,influenced,high
+Leo Tolstoy,Anna Akhmatova,influenced,high
+Friedrich Schleiermacher,Georg Wilhelm Friedrich Hegel,influenced,high
+Christian Wolff,Immanuel Kant,influenced,high
+Max Stirner,Karl Marx,influenced,high
+Ludwig Feuerbach,Karl Marx,influenced,high
+Jean-Marie Guyau,Friedrich Nietzsche,influenced,high
+Max Stirner,Friedrich Nietzsche,influenced,high
+Max Scheler,Friedrich Nietzsche,influenced,high
+Augustine of Hippo,Gottfried Wilhelm Leibniz,influenced,high
+Augustine of Hippo,Martin Luther,influenced,high
+Carl Schmitt,Otto Brunner,influenced,high
+Simone de Beauvoir,Helena Araújo,influenced,high
+Simone de Beauvoir,Michel Friedman,influenced,high
+Augustine of Hippo,Thomas Aquinas,influenced,high
+Avicenna,Thomas Aquinas,influenced,high
+Karl Jaspers,Jeanne Hersch,influenced,high
+Leo Tolstoy,Ilya Repin,influenced,high
+Leo Tolstoy,Simon Hollósy,influenced,low
+Karl Popper,Stephen Hawking,influenced,high
+Ludwig Feuerbach,Mikhail Bakunin,influenced,high
+Leo Tolstoy,Norman Mailer,influenced,high
+Leo Tolstoy,Ursula K. Le Guin,influenced,high
+Karl Popper,Yeshayahu Leibowitz,influenced,high
+Jürgen Habermas,"Anthony Giddens, Baron Giddens",influenced,high
+Georg Simmel,Johan Huizinga,influenced,high
+Leo Tolstoy,Margaret Atwood,influenced,high
+Leo Tolstoy,Roger Martin du Gard,influenced,high
+Karl Popper,Mario Vargas Llosa,influenced,high
+Rudolf Otto,Mircea Eliade,influenced,high
+Augustine of Hippo,Johannes Scotus Eriugena,influenced,high
+Simone de Beauvoir,Camille Paglia,influenced,high
+Simone de Beauvoir,Monique Wittig,influenced,high
+Jürgen Habermas,Seyla Benhabib,influenced,high
+Vladimir Jankélévitch,Edgar Morin,influenced,high
+Wilhelm von Humboldt,Benjamin Lee Whorf,influenced,high
+Georg Simmel,Ernst Bloch,influenced,high
+Ludwig Feuerbach,Ernst Bloch,influenced,high
+Christian Wolff,Mikhail Lomonosov,influenced,high
+Carl Schmitt,Reinhart Koselleck,influenced,high
+Leo Tolstoy,Gustav Landauer,influenced,high
+Leo Tolstoy,Philip Roth,influenced,high
+Jürgen Habermas,Ken Wilber,influenced,high
+Augustine of Hippo,Jacques Bénigne Bossuet,influenced,high
+Simone de Beauvoir,Françoise d'Eaubonne,influenced,high
+Karl Popper,Peter Cathcart Wason,influenced,high
+Hans-Hermann Hoppe,Hardy Bouillon,influenced,high
+Leo Tolstoy,Sergei Bulgakov,influenced,high
+Avicenna,Omar Khayyám,influenced,high
+Leo Tolstoy,Viktor Bout,influenced,low
+Simone de Beauvoir,Amina Mama,influenced,high
+Leo Strauss,Clifford Orwin,influenced,high
+Max Stirner,Cody Rutledge Wilson,influenced,low
+Moses Mendelssohn,David Friedrichsfeld,influenced,high
+Simone de Beauvoir,Grace Ji-Sun Kim,influenced,high
+Karl Popper,H. B. Acton,influenced,high
+Simone de Beauvoir,Élisabeth Badinter,influenced,high
+Ludwig Feuerbach,Alexander Herzen,influenced,high
+Carl Schmitt,Cui Zhiyuan,influenced,high
+Leo Strauss,Harvey Mansfield,influenced,high
+Augustine of Hippo,Czesław Miłosz,influenced,high
+Leo Tolstoy,Jonathan Franzen,influenced,high
+Karl Jaspers,Alexandre Kojève,influenced,high
+Carl Schmitt,Alexander Dugin,influenced,high
+Avicenna,Bahmanyār,influenced,high
+Simone de Beauvoir,Annie Ernaux,influenced,high
+Augustine of Hippo,John Calvin,influenced,high
+Clarence Irving Lewis,Saul Kripke,influenced,high
+Max Stirner,Saul Newman,influenced,high
+Karl Jaspers,Luigi Pareyson,influenced,high
+Carl Schmitt,Peter Thiel,influenced,high
+Leo Strauss,Peter Thiel,influenced,high
+Vladimir Jankélévitch,Pascal Bruckner,influenced,high
+Karl Jaspers,Pascal Bruckner,influenced,high
+Wilhelm von Humboldt,Felix Adler,influenced,high
+Hermann Cohen,Felix Adler,influenced,high
+Carl Schmitt,Liu Xiaofeng,influenced,high
+Leo Strauss,Liu Xiaofeng,influenced,high
+Leo Tolstoy,Harold Williams,influenced,high
+Avicenna,Omar Bagasra,influenced,high
+Avicenna,Todros Todrosi,influenced,high
+Mario Bunge,Dominique Raynaud,influenced,high
+Karl Popper,Ramón Montes Barreto,influenced,high
+Cornel West,Carolyn Ann Knight,influenced,high
+Avicenna,Insha-Allah Rahmati,influenced,high
+Friedrich Schleiermacher,Douglas Ottati,influenced,high
+Simone de Beauvoir,Sorin Cerin,influenced,high
+Leo Tolstoy,Alexandre Trofimovsky,influenced,low
+Leo Tolstoy,Arthur St. John,influenced,high
+Friedrich Eduard Beneke,Yevgeny Edelson,influenced,high
+Hans-Georg Gadamer,Luis Filipe Barreto,influenced,high
+Hans-Georg Gadamer,Santiago Zabala,influenced,high
+Carl Schmitt,Curtis Yarvin,influenced,high
+Hans-Hermann Hoppe,Curtis Yarvin,influenced,high
+Jürgen Habermas,Cristina Lafont,influenced,high
+Hans-Hermann Hoppe,Miguel Anxo Bastos,influenced,high
+Leo Tolstoy,Boris Saidman,influenced,high
+Leo Tolstoy,Narcís Oller,influenced,high
+Hans-Hermann Hoppe,Carlo Lottieri,influenced,high
+Dietrich Bonhoeffer,Peter Rollins,influenced,high
+Friedrich Schleiermacher,Auguste Sabatier,influenced,high
+Augustine of Hippo,Fabrice Hadjadj,influenced,high
+Hans-Georg Gadamer,Jorge Rivera Cruchaga,influenced,high
+Avicenna,Ibn Habal,influenced,high
+Dietrich Bonhoeffer,Rob Schenck,influenced,high
+Carl Schmitt,Jiang Shigong,influenced,high
+Augustine of Hippo,Luiz Felipe Pondé,influenced,high
+Max Stirner,Bob Black,influenced,high
+Moses Mendelssohn,Salomon Maimon,influenced,high
+Avicenna,Hossein Nasr,influenced,high
+Leo Strauss,Rémi Brague,influenced,high
+Wilhelm von Humboldt,Alexander Potebnja,influenced,high
+Dietrich Bonhoeffer,Gary Thomas,influenced,high
+Karl Popper,Eric Scerri,influenced,high
+Karl Popper,Grégoire Biyogo,influenced,high
+Carl Schmitt,Richard Spencer,influenced,high
+Carl Schmitt,Gan Yang,influenced,high
+Leo Strauss,Gan Yang,influenced,high
+Augustine of Hippo,Jaime Balmes,influenced,high
+Augustine of Hippo,Licinian of Cartagena,influenced,high
+Avicenna,Ibn al-Tilmīdh,influenced,high
+Max Stirner,John Moore,influenced,high
+Simone de Beauvoir,Iris Marion Young,influenced,high
+Hans-Georg Gadamer,Mohammad Mojtahed Shabestari,influenced,high
+Augustine of Hippo,Franciscus van den Enden,influenced,high
+Leo Tolstoy,Liu Cixin,influenced,high
+Simone de Beauvoir,Ti-Grace Atkinson,influenced,high
+Dietrich Bonhoeffer,Ezechiele Ramin,influenced,low
+Hermann Cohen,Vasily Seseman,influenced,high
+Leo Tolstoy,Mouatasem Alrifai,influenced,low
+Jürgen Habermas,Éric Dacheux,influenced,high
+Karl Jaspers,Eugène Minkowski,influenced,high
+Carl Schmitt,Jacob Taubes,influenced,high
+Anaximander,Aristotle,influenced,high
+Hippocrates,Aristotle,influenced,high
+Empedocles,Aristotle,influenced,high
+Zeno of Elea,Aristotle,influenced,high
+Plato,Aristotle,influenced,high
+Socrates,Aristotle,influenced,high
+Hesiod,Plato,influenced,high
+Aristophanes,Plato,influenced,high
+Pythagoras,Plato,influenced,high
+Socrates,Plato,influenced,high
+Anaxagoras,Socrates,influenced,high
+René Descartes,Isaac Newton,influenced,high
+Christiaan Huygens,Gottfried Wilhelm Leibniz,influenced,high
+Jacques Bénigne Bossuet,Gottfried Wilhelm Leibniz,influenced,high
+Nicholas of Cusa,Gottfried Wilhelm Leibniz,influenced,high
+Thomas Aquinas,Gottfried Wilhelm Leibniz,influenced,high
+John Amos Comenius,Gottfried Wilhelm Leibniz,influenced,high
+Ramon Llull,Gottfried Wilhelm Leibniz,influenced,high
+René Descartes,Gottfried Wilhelm Leibniz,influenced,high
+Giovanni Pico della Mirandola,Gottfried Wilhelm Leibniz,influenced,high
+Nicolas Steno,Gottfried Wilhelm Leibniz,influenced,high
+Jacob Bernoulli,Gottfried Wilhelm Leibniz,influenced,high
+Plato,Gottfried Wilhelm Leibniz,influenced,high
+Aristotle,Gottfried Wilhelm Leibniz,influenced,high
+Erhard Weigel,Gottfried Wilhelm Leibniz,influenced,high
+Jakob Thomasius,Gottfried Wilhelm Leibniz,influenced,high
+Georg Wilhelm Friedrich Hegel,Karl Marx,influenced,high
+Zoroaster,Voltaire,influenced,high
+"Henry St John, 1st Viscount Bolingbroke",Voltaire,influenced,high
+John Locke,Voltaire,influenced,high
+Pierre Bayle,Voltaire,influenced,high
+Miguel de Cervantes,Voltaire,influenced,high
+Lucian of Samosata,Voltaire,influenced,high
+Plato,Voltaire,influenced,high
+Jean Racine,Voltaire,influenced,high
+Isaac Newton,Voltaire,influenced,high
+William Shakespeare,Voltaire,influenced,high
+Mikhail Lermontov,Fyodor Dostoyevsky,influenced,high
+Nikolai Gogol,Fyodor Dostoyevsky,influenced,high
+Edgar Allan Poe,Fyodor Dostoyevsky,influenced,high
+Immanuel Kant,Fyodor Dostoyevsky,influenced,high
+Alexander Herzen,Fyodor Dostoyevsky,influenced,high
+Honoré de Balzac,Fyodor Dostoyevsky,influenced,high
+Vladimir Solovyov,Fyodor Dostoyevsky,influenced,high
+Alexander Pushkin,Fyodor Dostoyevsky,influenced,high
+Vissarion Belinsky,Fyodor Dostoyevsky,influenced,high
+Nikolay Karamzin,Fyodor Dostoyevsky,influenced,high
+Miguel de Cervantes,Fyodor Dostoyevsky,influenced,high
+Charles Dickens,Fyodor Dostoyevsky,influenced,high
+E. T. A. Hoffmann,Fyodor Dostoyevsky,influenced,high
+George Sand,Fyodor Dostoyevsky,influenced,high
+Adam Mickiewicz,Fyodor Dostoyevsky,influenced,high
+William Shakespeare,Fyodor Dostoyevsky,influenced,high
+Marin Mersenne,René Descartes,influenced,high
+Thomas Aquinas,René Descartes,influenced,high
+Plato,René Descartes,influenced,high
+Aristotle,René Descartes,influenced,high
+Immanuel Kant,Georg Wilhelm Friedrich Hegel,influenced,high
+Proclus,Georg Wilhelm Friedrich Hegel,influenced,high
+Nicholas of Cusa,Georg Wilhelm Friedrich Hegel,influenced,high
+René Descartes,Georg Wilhelm Friedrich Hegel,influenced,high
+Plato,Georg Wilhelm Friedrich Hegel,influenced,high
+Jakob Böhme,Georg Wilhelm Friedrich Hegel,influenced,high
+Aristotle,Georg Wilhelm Friedrich Hegel,influenced,high
+Michel de Montaigne,Immanuel Kant,influenced,high
+John Locke,Immanuel Kant,influenced,high
+Gottfried Wilhelm Leibniz,Immanuel Kant,influenced,high
+René Descartes,Immanuel Kant,influenced,high
+Plato,Immanuel Kant,influenced,high
+George Berkeley,Immanuel Kant,influenced,high
+Isaac Newton,Immanuel Kant,influenced,high
+Johannes Nikolaus Tetens,Immanuel Kant,influenced,high
+Robert Filmer,John Locke,influenced,high
+Thomas Sydenham,John Locke,influenced,low
+"Anthony Ashley Cooper, 1st Earl of Shaftesbury",John Locke,influenced,high
+René Descartes,John Locke,influenced,high
+Friedrich Albert Lange,Friedrich Nietzsche,influenced,high
+Stefan George,Friedrich Nietzsche,influenced,high
+Michel de Montaigne,Friedrich Nietzsche,influenced,high
+Georg Christoph Lichtenberg,Friedrich Nietzsche,influenced,high
+Johann Joachim Winckelmann,Friedrich Nietzsche,influenced,high
+Heinrich Heine,Friedrich Nietzsche,influenced,high
+Thucydides,Friedrich Nietzsche,influenced,high
+Aeschylus,Friedrich Nietzsche,influenced,high
+Richard Strauss,Friedrich Nietzsche,influenced,high
+Lou Andreas-Salomem,Friedrich Nietzsche,influenced,high
+Georg Wilhelm Friedrich Hegel,Friedrich Nietzsche,influenced,high
+William Butler Yeats,Friedrich Nietzsche,influenced,high
+Zoroaster,Friedrich Nietzsche,influenced,high
+Edgar Allan Poe,Friedrich Nietzsche,influenced,high
+Baltasar Gracián,Friedrich Nietzsche,influenced,high
+African Spir,Friedrich Nietzsche,influenced,high
+Gottfried Wilhelm Leibniz,Friedrich Nietzsche,influenced,high
+Hippolyte Taine,Friedrich Nietzsche,influenced,high
+Immanuel Kant,Friedrich Nietzsche,influenced,high
+Alexander Herzen,Friedrich Nietzsche,influenced,high
+François de La Rochefoucauld,Friedrich Nietzsche,influenced,high
+Theognis of Megara,Friedrich Nietzsche,influenced,high
+Paul Bourget,Friedrich Nietzsche,influenced,high
+Alexander the Great,Friedrich Nietzsche,influenced,low
+Ruđer Josip Bošković,Friedrich Nietzsche,influenced,high
+Cesare Borgia,Friedrich Nietzsche,influenced,low
+Richard Wagner,Friedrich Nietzsche,influenced,high
+Giacomo Leopardi,Friedrich Nietzsche,influenced,high
+Voltaire,Friedrich Nietzsche,influenced,high
+Sextus Empiricus,Friedrich Nietzsche,influenced,high
+Adalbert Stifter,Friedrich Nietzsche,influenced,high
+Fyodor Dostoyevsky,Friedrich Nietzsche,influenced,high
+Empedocles,Friedrich Nietzsche,influenced,high
+Plato,Friedrich Nietzsche,influenced,high
+Adam Mickiewicz,Friedrich Nietzsche,influenced,high
+Julius Caesar,Friedrich Nietzsche,influenced,high
+Socrates,Friedrich Nietzsche,influenced,high
+Stefan Zweig,Friedrich Nietzsche,influenced,high
+Mary Wigman,Friedrich Nietzsche,influenced,high
+William Shakespeare,Friedrich Nietzsche,influenced,high
+Aristotle,Friedrich Nietzsche,influenced,high
+Friedrich Wilhelm Ritschl,Friedrich Nietzsche,influenced,high
+Friedrich Hölderlin,Friedrich Nietzsche,influenced,high
+Stendhal,Friedrich Nietzsche,influenced,high
+Napoleon,Friedrich Nietzsche,influenced,low
+Georg Wilhelm Friedrich Hegel,Jean-Paul Sartre,influenced,high
+Karl Marx,Jean-Paul Sartre,influenced,high
+Louis-Ferdinand Céline,Jean-Paul Sartre,influenced,high
+Gregory I,Thomas Aquinas,influenced,high
+Paul the Apostle,Thomas Aquinas,influenced,high
+Al-Ghazali,Thomas Aquinas,influenced,high
+Al-Kindi,Thomas Aquinas,influenced,high
+Johannes Scotus Eriugena,Thomas Aquinas,influenced,high
+Plato,Thomas Aquinas,influenced,high
+Aristotle,Thomas Aquinas,influenced,high
+John Locke,George Berkeley,influenced,high
+Gottlob Frege,Ludwig Wittgenstein,influenced,high
+Andreas von Ettingshausen,Ernst Mach,influenced,high
+Richard Avenarius,Ernst Mach,influenced,high
+Jean Burdin,"Claude Henri de Rouvroy, comte de Saint-Simon",influenced,low
+Charles Jacques Julien Bougon,"Claude Henri de Rouvroy, comte de Saint-Simon",influenced,low
+Félix Vicq-d'Azyr,"Claude Henri de Rouvroy, comte de Saint-Simon",influenced,high
+Pierre Jean George Cabanis,"Claude Henri de Rouvroy, comte de Saint-Simon",influenced,high
+Augustin Thierry,"Claude Henri de Rouvroy, comte de Saint-Simon",influenced,high
+Xavier Bichat,"Claude Henri de Rouvroy, comte de Saint-Simon",influenced,high
+Konrad Engelbert Oelsner,"Claude Henri de Rouvroy, comte de Saint-Simon",influenced,high
+Salomon Buber,Martin Buber,influenced,high
+Baal Shem Tov,Martin Buber,influenced,low
+Friedrich Nietzsche,Martin Buber,influenced,high
+Immanuel Kant,Martin Buber,influenced,high
+Otto Weininger,Martin Buber,influenced,high
+Kitarō Nishida,Tetsuro Watsuji,influenced,high
+Georg Wilhelm Friedrich Hegel,Tetsuro Watsuji,influenced,high
+Dagfinn Føllesdal,Hubert Dreyfus,influenced,high
+Richard McKeon,John B. Cobb,influenced,high
+Daniel Day Williams,John B. Cobb,influenced,high
+Aristotle,Nicomachus,influenced,high
+John Locke,Richard Cantillon,influenced,high
+Isaac Newton,Richard Cantillon,influenced,high
+Fyodor Dostoyevsky,Norman Mailer,influenced,high
+Immanuel Kant,Dieter Henrich,influenced,high
+Georg Wilhelm Friedrich Hegel,Dieter Henrich,influenced,high
+Immanuel Kant,Hermann Weyl,influenced,high
+Laozi,Ursula K. Le Guin,influenced,high
+Friedrich Nietzsche,Jean Baudrillard,influenced,high
+Karl Marx,Jean Baudrillard,influenced,high
+Karl Marx,Arif Dirlik,influenced,high
+Thomas Aquinas,Benedict Pereira,influenced,high
+Aristotle,Benedict Pereira,influenced,high
+Plato,Benedict Pereira,influenced,high
+Martin Buber,Carolyn Forché,influenced,high
+Isaac Newton,Charles Hayes,influenced,high
+Friedrich Nietzsche,Cody Rutledge Wilson,influenced,low
+Jean-Paul Sartre,Dominik Smole,influenced,high
+Immanuel Kant,Fredrik Bergbom,influenced,high
+Friedrich Nietzsche,Lewis Call,influenced,high
+Fyodor Dostoyevsky,Charles Bukowski,influenced,high
+Noam Chomsky,Andrew Carnie,influenced,high
+Ludwig von Mises,Charles Koch,influenced,low
+Adam Smith,Charles Koch,influenced,low
+Socrates,Dmitry Galkovsky,influenced,high
+Aristotle,Dmitry Galkovsky,influenced,high
+Plato,Dmitry Galkovsky,influenced,high
+Jean-Paul Sartre,Veno Taufer,influenced,high
+Al-Ghazali,Baha ud-Din Walad,influenced,high
+Noam Chomsky,Pierre Pica,influenced,high
+Georg Wilhelm Friedrich Hegel,Catherine Malabou,influenced,high
+Friedrich Nietzsche,Georges Canguilhem,influenced,high
+Immanuel Kant,Georges Canguilhem,influenced,high
+René Descartes,Georges Canguilhem,influenced,high
+Karl Marx,Georges Canguilhem,influenced,high
+Aristotle,Georges Canguilhem,influenced,high
+Socrates,Phaedo of Elis,influenced,high
+Gottfried Wilhelm Leibniz,Stanisław Ignacy Witkiewicz,influenced,high
+Plato,Samuel R. Delany,influenced,high
+Georg Wilhelm Friedrich Hegel,Raya Dunayevskaya,influenced,high
+Karl Marx,Raya Dunayevskaya,influenced,high
+Immanuel Kant,Éric Weil,influenced,high
+Georg Wilhelm Friedrich Hegel,Éric Weil,influenced,high
+Aristotle,Éric Weil,influenced,high
+Immanuel Kant,Markus Herz,influenced,high
+Friedrich Nietzsche,Helene Stöcker,influenced,high
+Friedrich Nietzsche,Mikhail Bakhtin,influenced,high
+Immanuel Kant,Mikhail Bakhtin,influenced,high
+Fyodor Dostoyevsky,Mikhail Bakhtin,influenced,high
+Jean-Paul Sartre,Kurt Oscar Weber,influenced,low
+Al-Ghazali,Mohammed ibn Hajj al-Tilimsani,influenced,high
+Karl Marx,Svetozar Marković,influenced,high
+The Buddha,Marpa Chokyi Lodro,influenced,high
+Immanuel Kant,Hans Vaihinger,influenced,high
+Plato,Hans Vaihinger,influenced,high
+Georg Wilhelm Friedrich Hegel,Alexander Zinoviev,influenced,high
+Karl Marx,Alexander Zinoviev,influenced,high
+Karl Marx,Stuart Hall,influenced,high
+Aristotle,David Anhaght,influenced,high
+Plato,David Anhaght,influenced,high
+John Locke,Victor Cousin,influenced,high
+Georg Wilhelm Friedrich Hegel,Victor Cousin,influenced,high
+Plato,Victor Cousin,influenced,high
+Isaac Newton,James Stirling,influenced,high
+Jean-Paul Sartre,Arthur Coleman Danto,influenced,high
+Jean-Paul Sartre,Colin Wilson,influenced,high
+Noam Chomsky,Andrew Radford,influenced,high
+Jean-Paul Sartre,Juan José Sebreli,influenced,high
+Al-Ghazali,Sadegh Zibakalam,influenced,high
+Jean-Paul Sartre,Ivan Soll,influenced,high
+Immanuel Kant,Evald Ilyenkov,influenced,high
+Georg Wilhelm Friedrich Hegel,Evald Ilyenkov,influenced,high
+Karl Marx,Evald Ilyenkov,influenced,high
+Plato,Evald Ilyenkov,influenced,high
+Isaac Newton,Willem 's Gravesande,influenced,high
+Immanuel Kant,Felix Adler,influenced,high
+René Descartes,François Poullain de la Barre,influenced,high
+Ludwig Wittgenstein,James Tully,influenced,high
+Jean-Paul Sartre,Pascal Bruckner,influenced,high
+Karl Marx,Nildo Viana,influenced,high
+Ludwig Wittgenstein,Norman Malcolm,influenced,high
+Friedrich Nietzsche,Alexander Dugin,influenced,high
+Georg Wilhelm Friedrich Hegel,Alexander Dugin,influenced,high
+Friedrich Nietzsche,H. L. Mencken,influenced,high
+Ernst Mach,Rudolf Carnap,influenced,high
+Ludwig Wittgenstein,Rudolf Carnap,influenced,high
+Immanuel Kant,Rudolf Carnap,influenced,high
+Fyodor Dostoyevsky,Philip Roth,influenced,high
+Thomas Aquinas,Sebastián Izquierdo,influenced,high
+Aristotle,Sebastián Izquierdo,influenced,high
+Jean-Paul Sartre,James M. Edie,influenced,high
+Noam Chomsky,John M. Carroll,influenced,high
+Friedrich Nietzsche,Jordan Peterson,influenced,high
+Fyodor Dostoyevsky,Jordan Peterson,influenced,high
+Friedrich Nietzsche,Jonathan Lethem,influenced,high
+Karl Marx,Michael Walzer,influenced,high
+Georg Wilhelm Friedrich Hegel,Benedetto Croce,influenced,high
+Karl Marx,Benedetto Croce,influenced,high
+Karl Marx,Guillermo O'Donnell,influenced,high
+John Maynard Keynes,Victoria Chick,influenced,high
+Friedrich Nietzsche,Hermann Huber,influenced,low
+Al-Ghazali,Abū al-Qāsim Aḥmad ibn al-Ḥusayn ibn Qāsī,influenced,low
+Karl Marx,Jaime Hurtado,influenced,high
+Georg Wilhelm Friedrich Hegel,Ferdinand Lassalle,influenced,high
+Karl Marx,Ferdinand Lassalle,influenced,high
+Gottfried Wilhelm Leibniz,Wilhelm Wundt,influenced,high
+Immanuel Kant,Gustav Fechner,influenced,high
+George Berkeley,Shem-Tov Gefen,influenced,high
+Immanuel Kant,Shem-Tov Gefen,influenced,high
+Friedrich Nietzsche,Nick Land,influenced,high
+Immanuel Kant,Gabriel Jean Edmond Séailles,influenced,high
+Martin Buber,Friedrich Thieberger,influenced,high
+"Claude Henri de Rouvroy, comte de Saint-Simon",Simon Ganneau,influenced,low
+Jean-Paul Sartre,William S. Burroughs,influenced,high
+Immanuel Kant,Aleksei Losev,influenced,high
+Fyodor Dostoyevsky,Aleksei Losev,influenced,high
+Friedrich Nietzsche,Bob Black,influenced,high
+Friedrich Nietzsche,Ramiro de Maeztu,influenced,high
+Karl Marx,Claude Lefort,influenced,high
+Karl Marx,Giovanni Arrighi,influenced,high
+Friedrich Nietzsche,Micha Josef Berdyczewski,influenced,high
+Karl Marx,Mike Davis,influenced,high
+Ludwig Wittgenstein,Talal Asad,influenced,high
+Friedrich Nietzsche,Talal Asad,influenced,high
+Immanuel Kant,Roger Scruton,influenced,high
+Georg Wilhelm Friedrich Hegel,Roger Scruton,influenced,high
+Karl Marx,Ralf Dahrendorf,influenced,high
+Jean-Paul Sartre,Lewis Gordon,influenced,high
+Friedrich Nietzsche,Luboš Blaha,influenced,high
+Karl Marx,Luboš Blaha,influenced,high
+Noam Chomsky,Luboš Blaha,influenced,high
+Karl Marx,Marcello Musto,influenced,high
+Jean-Paul Sartre,Mark Poster,influenced,high
+Ludwig Wittgenstein,Michael Peters,influenced,high
+Bernard Bosanquet,James Black Baillie,influenced,high
+Georg Wilhelm Friedrich Hegel,James Black Baillie,influenced,high
+James Watson,Joan A. Steitz,influenced,high
+John Maynard Keynes,Paul Davidson,influenced,high
+Aristotle,Ploutarchos of Athens,influenced,high
+Plato,Ploutarchos of Athens,influenced,high
+Georg Wilhelm Friedrich Hegel,Jean Hyppolite,influenced,high
+Karl Marx,Jean Hyppolite,influenced,high
+Fyodor Dostoyevsky,Margaret Atwood,influenced,high
+Ludwig von Mises,James M. Buchanan,influenced,high
+Noam Chomsky,Étienne Chouard,influenced,high
+Karl Marx,Bernard Lahire,influenced,high
+Adam Smith,Søren Jaabæk,influenced,high
+John Maynard Keynes,Axel Leijonhufvud,influenced,high
+Thomas Aquinas,Peter Crockaert,influenced,high
+Georg Wilhelm Friedrich Hegel,Bronisław Trentowski,influenced,high
+Karl Marx,Bernard Bernier,influenced,high
+René Descartes,Gilles-François Boulduc,influenced,high
+Thomas Aquinas,Fabrice Hadjadj,influenced,high
+Friedrich Nietzsche,Fabrice Hadjadj,influenced,high
+Aristotle,Fabrice Hadjadj,influenced,high
+Plato,Fabrice Hadjadj,influenced,high
+Jean-Paul Sartre,John Fowles,influenced,high
+Ludwig von Mises,George Reisman,influenced,high
+Immanuel Kant,Johann Friedrich Herbart,influenced,high
+René Descartes,Marin Mersenne,influenced,high
+Adam Smith,Thomas Sowell,influenced,high
+Fyodor Dostoyevsky,Michel del Castillo,influenced,high
+Thomas Aquinas,Jaime Balmes,influenced,high
+René Descartes,Jaime Balmes,influenced,high
+Gottfried Wilhelm Leibniz,Jaime Balmes,influenced,high
+René Descartes,Pierre Bergounioux,influenced,high
+Jean-Paul Sartre,Seyhan Kurt,influenced,high
+Ludwig Wittgenstein,Yeshayahu Leibowitz,influenced,high
+Immanuel Kant,Yeshayahu Leibowitz,influenced,high
+Aristotle,Yeshayahu Leibowitz,influenced,high
+Plato,Yeshayahu Leibowitz,influenced,high
+Fyodor Dostoyevsky,Joyce Carol Oates,influenced,high
+Immanuel Kant,Salomon Maimon,influenced,high
+Gottfried Wilhelm Leibniz,Salomon Maimon,influenced,high
+Immanuel Kant,Merab Mamardashvili,influenced,high
+René Descartes,Merab Mamardashvili,influenced,high
+Karl Marx,Merab Mamardashvili,influenced,high
+Socrates,Merab Mamardashvili,influenced,high
+Fyodor Dostoyevsky,Saul Bellow,influenced,high
+Jean-Paul Sartre,André Gorz,influenced,high
+Karl Marx,André Gorz,influenced,high
+Plato,Władysław Witwicki,influenced,high
+Immanuel Kant,Deng Xiaomang,influenced,high
+Thomas Aquinas,Teresa Landy,influenced,high
+Karl Marx,Witold Rola Piekarski,influenced,low
+Friedrich Nietzsche,Luiz Felipe Pondé,influenced,high
+Fyodor Dostoyevsky,Luiz Felipe Pondé,influenced,high
+Friedrich Nietzsche,Elisabeth Förster-Nietzsche,influenced,high
+Immanuel Kant,Friedrich von Gentz,influenced,high
+Ernst Mach,Robert Musil,influenced,high
+Friedrich Nietzsche,Robert Musil,influenced,high
+Friedrich Nietzsche,Rudolf Steiner,influenced,high
+Ludwig von Mises,Gary North,influenced,high
+Isaac Newton,Roger Cotes,influenced,high
+Isaac Newton,William Whiston,influenced,high
+Georg Wilhelm Friedrich Hegel,Eduard von Hartmann,influenced,high
+Gottfried Wilhelm Leibniz,Eduard von Hartmann,influenced,high
+Thomas Aquinas,Jean-Yves Leloup,influenced,high
+Thomas Aquinas,Jean Borella,influenced,high
+Plato,Jean Borella,influenced,high
+Friedrich Nietzsche,John Moore,influenced,high
+Ludwig Wittgenstein,David Bloor,influenced,high
+Isaac Newton,Philippe Vayringe,influenced,high
+John Maynard Keynes,Gaël Giraud,influenced,high
+Immanuel Kant,Gaël Giraud,influenced,high
+Immanuel Kant,Géraldine Muhlmann,influenced,high
+Karl Marx,Gérard de Bernis,influenced,high
+Friedrich Nietzsche,Sun Liangang,influenced,low
+Georg Wilhelm Friedrich Hegel,Yevgeny Edelson,influenced,high
+Fyodor Dostoyevsky,Tzvi Fishman,influenced,high
+Karl Marx,Miguel Robles-Durán,influenced,low
+Ludwig Wittgenstein,Stephen Toulmin,influenced,high
+Jean-Paul Sartre,Tim White-Sobieski,influenced,low
+"Claude Henri de Rouvroy, comte de Saint-Simon",Panagiotis Sophianopoulos,influenced,low
+Hubert Dreyfus,Patricia Benner,influenced,high
+Karl Marx,Carlo Cafiero,influenced,high
+Jean-Paul Sartre,Nikos Poulantzas,influenced,high
+Karl Marx,Nikos Poulantzas,influenced,high
+Aristotle,Chantal Delsol,influenced,high
+Jean-Paul Sartre,Frantz Fanon,influenced,high
+Immanuel Kant,Ferdinand Alquié,influenced,high
+René Descartes,Ferdinand Alquié,influenced,high
+Plato,Ferdinand Alquié,influenced,high
+Karl Marx,Bernard Friot,influenced,high
+Friedrich Nietzsche,R.F. Beerling,influenced,high
+Georg Wilhelm Friedrich Hegel,R.F. Beerling,influenced,high
+The Buddha,Rahul Sankrityayan,influenced,high
+Karl Marx,Rahul Sankrityayan,influenced,high
+Aristotle,Pierre Manent,influenced,high
+Immanuel Kant,Raoul Allier,influenced,high
+Al-Ghazali,Sidi Abderrahmane ath-Thaalibi,influenced,high
+Noam Chomsky,"Anthony Giddens, Baron Giddens",influenced,high
+Ludwig Wittgenstein,Hilary Putnam,influenced,high
+Jean-Paul Sartre,Subimal Mishra,influenced,high
+Jean-Paul Sartre,Shalom Rosenberg,influenced,high
+John Maynard Keynes,Mark Blyth,influenced,high
+Jean-Paul Sartre,Neel Burton,influenced,low
+Aristotle,Neel Burton,influenced,low
+Plato,Neel Burton,influenced,low
+Friedrich Nietzsche,Eugene Thacker,influenced,high
+Immanuel Kant,Eugene Thacker,influenced,high
+René Descartes,Eugene Thacker,influenced,high
+Aristotle,Eugene Thacker,influenced,high
+Jean-Paul Sartre,Kenzaburō Ōe,influenced,high
+Georg Wilhelm Friedrich Hegel,Antonio Gramsci,influenced,high
+Karl Marx,Antonio Gramsci,influenced,high
+Friedrich Nietzsche,Karl Reinhardt,influenced,high
+Immanuel Kant,Nachman Krochmal,influenced,high
+Georg Wilhelm Friedrich Hegel,Nachman Krochmal,influenced,high
+Ludwig Wittgenstein,Gustav Bergmann,influenced,high
+Noam Chomsky,Ray C. Dougherty,influenced,high
+Jean-Paul Sartre,Snell Putney,influenced,high
+Immanuel Kant,Stephen Law,influenced,high
+Adam Smith,Tom Campbell,influenced,high
+Jean-Paul Sartre,Trent Zelazny,influenced,high
+Martin Buber,Björn Höcke,influenced,high
+Aldo Leopold,Rachel Carson,influenced,high
+Aristotle,John Major,influenced,high
+Ernst Mach,Otto Neurath,influenced,high
+Isaac Newton,Abraham de Moivre,influenced,high
+Jean-Paul Sartre,Edward Said,influenced,high
+Jean-Paul Sartre,Paul Georgescu,influenced,high
+Karl Marx,Ray Brassier,influenced,high
+Noam Chomsky,Steven Pinker,influenced,high
+Jean-Paul Sartre,R. D. Laing,influenced,high
+Friedrich Nietzsche,Gaston Bachelard,influenced,high
+Friedrich Nietzsche,Kåre Johannessen,influenced,high
+Immanuel Kant,Indalecio Armesto,influenced,high
+Georg Wilhelm Friedrich Hegel,Indalecio Armesto,influenced,high
+Gottfried Wilhelm Leibniz,Indalecio Armesto,influenced,high
+Aristotle,Indalecio Armesto,influenced,high
+Plato,Indalecio Armesto,influenced,high
+Martin Buber,Asher Hananel,influenced,high
+Jean-Paul Sartre,Horia Gârbea,influenced,high
+Al-Ghazali,Sadreddinzade Şirvani,influenced,high
+The Buddha,Han Terra,influenced,high
+Georg Wilhelm Friedrich Hegel,Mikhail Vasilyevich Popov,influenced,high
+Karl Marx,Mikhail Vasilyevich Popov,influenced,high
+John Maynard Keynes,Mariana Mazzucato,influenced,high
+Aristotle,Jean Buridan,influenced,high
+Plato,Ralph Cudworth,influenced,high
+Aristotle,Hasdai Crescas,influenced,high
+Aldo Leopold,Wendell Berry,influenced,high
+Friedrich Nietzsche,Oscar Levy,influenced,high
+John Maynard Keynes,Paul Samuelson,influenced,high
+Karl Marx,Monique Pinçon-Charlot,influenced,high
+Noam Chomsky,Normand Baillargeon,influenced,high
+Karl Marx,Joseph Gabel,influenced,high
+Karl Marx,Lucien Sève,influenced,high
+Fyodor Dostoyevsky,John Updike,influenced,high
+Jean-Paul Sartre,Frithjof Bergmann,influenced,high
+Aristotle,Jean Gebser,influenced,high
+Plato,Jean Gebser,influenced,high
+Karl Marx,Eric Wolf,influenced,high
+Friedrich Nietzsche,Pinchas Sadeh,influenced,high
+Immanuel Kant,Monroe Beardsley,influenced,high
+Karl Marx,Carlos Astrada,influenced,high
+Georg Wilhelm Friedrich Hegel,Christian Ruby,influenced,high
+Karl Marx,Christian Ruby,influenced,high
+René Descartes,Quentin Meillassoux,influenced,high
+Isaac Newton,John Theophilus Desaguliers,influenced,high
+Aristotle,Rémi Brague,influenced,high
+Plato,Rémi Brague,influenced,high
+John Maynard Keynes,Steve Keen,influenced,high
+Karl Marx,Steve Keen,influenced,high
+Karl Marx,Henry Hyndman,influenced,high
+Friedrich Nietzsche,Peter Lamborn Wilson,influenced,high
+Gottfried Wilhelm Leibniz,Guillaume de l'Hôpital,influenced,high
+Fyodor Dostoyevsky,Jamal Naji,influenced,high
+Gottfried Wilhelm Leibniz,Aleksei Aleksandrovich Kozlov,influenced,high
+Karl Marx,Li Minqi,influenced,high
+George Berkeley,Lev Lopatin,influenced,high
+René Descartes,Lev Lopatin,influenced,high
+Gottfried Wilhelm Leibniz,Lev Lopatin,influenced,high
+Karl Marx,Natalia Moszkowska,influenced,high
+Immanuel Kant,Oleg Nogovitsyn,influenced,high
+Georg Wilhelm Friedrich Hegel,Oleg Nogovitsyn,influenced,high
+Aristotle,Oleg Nogovitsyn,influenced,high
+Plato,Oleg Nogovitsyn,influenced,high
+Aristotle,John Langshaw Austin,influenced,high
+Jean-Paul Sartre,Alexander Tarasov,influenced,high
+Jean-Paul Sartre,Benny Lévy,influenced,high
+Noam Chomsky,Todd May,influenced,high
+Jean-Paul Sartre,Robert C. Solomon,influenced,high
+Noam Chomsky,Yehoshua Bar-Hillel,influenced,high
+Ludwig Wittgenstein,John Wisdom,influenced,high
+Ludwig Wittgenstein,Heinz von Foerster,influenced,high
+Martin Buber,Hugo Bergmann,influenced,high
+Immanuel Kant,Hugo Bergmann,influenced,high
+Friedrich Nietzsche,Emma Goldman,influenced,high
+Cebes,Robert Moray,influenced,high
+Fyodor Dostoyevsky,Kjell Askildsen,influenced,high
+Adam Smith,Juan Bautista Alberdi,influenced,high
+John Locke,Juan Bautista Alberdi,influenced,high
+Ludwig von Mises,Maurice Allais,influenced,high
+Aristotle,Barry Smith,influenced,high
+"Claude Henri de Rouvroy, comte de Saint-Simon",Barthélemy-Prosper Enfantin,influenced,high
+Friedrich Nietzsche,Bernard Stiegler,influenced,high
+Aristotle,Bernard Stiegler,influenced,high
+Plato,Bernard Stiegler,influenced,high
+Plato,Christos Androutsos,influenced,high
+Friedrich Nietzsche,Franco Bolelli,influenced,high
+Fyodor Dostoyevsky,Július Barč-Ivan,influenced,high
+Fyodor Dostoyevsky,Fyodor Stepun,influenced,high
+Jean-Paul Sartre,Michel Friedman,influenced,high
+Thomas Aquinas,Riccoldo da Monte di Croce,influenced,high
+Georg Wilhelm Friedrich Hegel,Zygmunt Krasiński,influenced,high
+Jean-Paul Sartre,André Comte-Sponville,influenced,high
+René Descartes,Frans van Schooten,influenced,high
+Ludwig von Mises,Max Eastman,influenced,high
+Immanuel Kant,Michel Houellebecq,influenced,high
+Immanuel Kant,Francis Ellingwood Abbot,influenced,high
+Georg Wilhelm Friedrich Hegel,Francis Ellingwood Abbot,influenced,high
+Aristotle,Jacopo Stellini,influenced,high
+Karl Marx,Agnivesh,influenced,high
+Friedrich Nietzsche,Anna Maria Carassiti,influenced,high
+Ludwig von Mises,Geovanny Vicente-Romero,influenced,high
+Ludwig von Mises,Miguel Anxo Bastos,influenced,high
+René Descartes,Pierre Guenancia,influenced,high
+Friedrich Nietzsche,Karl Roretz,influenced,high
+Karl Marx,Mahfoud Bennoune,influenced,high
+Georg Wilhelm Friedrich Hegel,Vladimir Safatle,influenced,high
+Karl Marx,Vladimir Safatle,influenced,high
+Georg Wilhelm Friedrich Hegel,Ángel Amor Ruibal,influenced,high
+Aristotle,Andreas Thuronius,influenced,high
+Thomas Aquinas,Rodrigo de Arriaga,influenced,high
+Aristotle,Rodrigo de Arriaga,influenced,high
+Immanuel Kant,Petite Meller,influenced,low
+John Maynard Keynes,Pierre Fortin,influenced,high
+Immanuel Kant,Marina Garcés,influenced,high
+Jean-Paul Sartre,Natalia Magnat,influenced,low
+Ludwig von Mises,Curtis Yarvin,influenced,high
+Jean-Paul Sartre,Dimitri Uchaneishvili,influenced,high
+Friedrich Nietzsche,Dimitri Uchaneishvili,influenced,high
+Fyodor Dostoyevsky,Dimitri Uchaneishvili,influenced,high
+Georg Wilhelm Friedrich Hegel,Kohei Saito,influenced,high
+Karl Marx,Kohei Saito,influenced,high
+Noam Chomsky,Alireza Salehi Nejad,influenced,high
+Martin Buber,Maurice Stanley Friedman,influenced,high
+Immanuel Kant,Pierre-Jean Labarrière,influenced,high
+Georg Wilhelm Friedrich Hegel,Pierre-Jean Labarrière,influenced,high
+Plato,Pierre-Jean Labarrière,influenced,high
+Plato,Vladimir Solovyov,influenced,high
+Karl Marx,Étienne Balibar,influenced,high
+Immanuel Kant,Jean Piaget,influenced,high
+Ludwig Wittgenstein,Saul Kripke,influenced,high
+René Descartes,Tommaso Campailla,influenced,high
+Karl Marx,Valentino Gerratana,influenced,high
+John Maynard Keynes,Keith Lewin,influenced,high
+Karl Marx,Aisiqi,influenced,high
+Georg Wilhelm Friedrich Hegel,Oleg Anisimov,influenced,high
+Aristotle,Al-Jubba'i,influenced,high
+Immanuel Kant,Valentin Asmus,influenced,high
+Karl Marx,Valentin Asmus,influenced,high
+Plato,Valentin Asmus,influenced,high
+Aristotle,Vasily Seseman,influenced,high
+Ludwig Wittgenstein,Alice Ambrose,influenced,high
+Jean-Paul Sartre,Amina Mama,influenced,high
+Isaac Newton,Andrew J. Richards,influenced,high
+Plato,Frithjof Schuon,influenced,high
+John Locke,Emmanuel Joseph Sieyès,influenced,high
+Voltaire,Emmanuel Joseph Sieyès,influenced,high
+Ludwig Wittgenstein,John Searle,influenced,high
+Isaac Newton,John Craig,influenced,high
+Karl Marx,Ladislaus Bortkiewicz,influenced,high
+George Berkeley,Ernst von Glasersfeld,influenced,high
+Friedrich Nietzsche,Otokar Březina,influenced,high
+Aristotle,Proclus,influenced,high
+Plato,Proclus,influenced,high
+Ernst Mach,Nikolay Zhukovsky,influenced,high
+Ludwig Wittgenstein,Annette Baier,influenced,high
+Friedrich Nietzsche,Paul Morand,influenced,high
+Fyodor Dostoyevsky,Paul Morand,influenced,high
+Friedrich Nietzsche,Adolf Hitler,influenced,low
+Plato,Iamblichus,influenced,high
+Fyodor Dostoyevsky,Kazuo Ishiguro,influenced,high
+Friedrich Nietzsche,Geo Milev,influenced,high
+Immanuel Kant,Jean-Baptiste Girard,influenced,high
+Friedrich Nietzsche,Colette Peignot,influenced,high
+René Descartes,Élisabeth Badinter,influenced,high
+Plato,Eliphas Levi,influenced,low
+Gottfried Wilhelm Leibniz,Charles Bonnet,influenced,high
+Ludwig Wittgenstein,William Alston,influenced,high
+Georg Wilhelm Friedrich Hegel,William Alston,influenced,high
+Friedrich Nietzsche,François Laruelle,influenced,high
+Karl Marx,François Laruelle,influenced,high
+Georg Wilhelm Friedrich Hegel,Dumitru D. Roșca,influenced,high
+Isaac Newton,Nicholas Saunderson,influenced,high
+Gottfried Wilhelm Leibniz,Ruđer Josip Bošković,influenced,high
+Aristotle,Nicolaus Copernicus,influenced,high
+Karl Marx,Sidney Hook,influenced,high
+Voltaire,Denis Diderot,influenced,high
+Aristotle,Denis Diderot,influenced,high
+The Buddha,Viktor Bout,influenced,low
+Socrates,Aristobulus of Paneas,influenced,high
+Plato,Aristobulus of Paneas,influenced,high
+Karl Marx,Arno J. Mayer,influenced,high
+Karl Marx,Edmund Wilson,influenced,high
+Isaac Newton,Neil deGrasse Tyson,influenced,high
+Karl Marx,Joseph Stalin,influenced,high
+Georg Wilhelm Friedrich Hegel,Claude Lévi-Strauss,influenced,high
+Gottfried Wilhelm Leibniz,Georges Friedmann,influenced,high
+Fyodor Dostoyevsky,Shelby Foote,influenced,high
+Fyodor Dostoyevsky,Vasily Rozanov,influenced,high
+Noam Chomsky,Piergiorgio Odifreddi,influenced,high
+Jean-Paul Sartre,Franco Basaglia,influenced,high
+Gottfried Wilhelm Leibniz,Gregory Chaitin,influenced,high
+Ludwig Wittgenstein,P. F. Strawson,influenced,high
+Noam Chomsky,Matthew Alford,influenced,high
+Immanuel Kant,Mirko Hribar,influenced,high
+Plato,Mirko Hribar,influenced,high
+Plato,Dimitris Michalopoulos,influenced,high
+Immanuel Kant,Metrofan Aksyonov,influenced,high
+Plato,Metrofan Aksyonov,influenced,high
+Thomas Aquinas,Joan Roig Gironella,influenced,high
+Noam Chomsky,Kyle Kulinski,influenced,high
+Georg Wilhelm Friedrich Hegel,Pierre Raymond,influenced,high
+Karl Marx,Pierre Raymond,influenced,high
+Jean-Paul Sartre,Camilo José Cela,influenced,high
+Ludwig Wittgenstein,Donald Davidson,influenced,high
+Immanuel Kant,Donald Davidson,influenced,high
+Georg Wilhelm Friedrich Hegel,Giovanni Gentile,influenced,high
+Karl Marx,Lyubov Axelrod,influenced,high
+Plato,Jorge Luis Borges,influenced,high
+Voltaire,Machado de Assis,influenced,high
+Immanuel Kant,Ali Larijani,influenced,high
+Aldo Leopold,Edward Abbey,influenced,high
+Socrates,Stefan Molyneux,influenced,high
+Aristotle,Stefan Molyneux,influenced,high
+Aristotle,Strato of Lampsacus,influenced,high
+Karl Marx,Abimael Guzmán,influenced,high
+Karl Marx,Jacques Ellul,influenced,high
+John Maynard Keynes,Paul Krugman,influenced,high
+Ernst Mach,Pierre Duhem,influenced,high
+Aristotle,Hryhorii Skovoroda,influenced,high
+Plato,Hryhorii Skovoroda,influenced,high
+Karl Marx,Maurice Godelier,influenced,high
+Aristotle,Giovanni Botero,influenced,high
+Ludwig Wittgenstein,Alan Watts,influenced,high
+Aristotle,Siger of Brabant,influenced,high
+Friedrich Nietzsche,André Malraux,influenced,high
+John Locke,George Sand,influenced,high
+Gottfried Wilhelm Leibniz,George Sand,influenced,high
+Aristotle,George Sand,influenced,high
+Friedrich Nietzsche,Salvador Dalí,influenced,high
+Jean-Paul Sartre,Bernard-Henri Lévy,influenced,high
+Immanuel Kant,Luitzen Egbertus Jan Brouwer,influenced,high
+Karl Marx,Anton Pannekoek,influenced,high
+Gottfried Wilhelm Leibniz,Albert Lautman,influenced,high
+Gottfried Wilhelm Leibniz,Abraham Robinson,influenced,high
+Ernst Mach,Julian Barbour,influenced,high
+Georg Wilhelm Friedrich Hegel,Kostas Axelos,influenced,high
+Karl Marx,Kostas Axelos,influenced,high
+Immanuel Kant,Nikolai Stankevich,influenced,high
+Georg Wilhelm Friedrich Hegel,Nikolai Stankevich,influenced,high
+John Maynard Keynes,Thomas Piketty,influenced,high
+Fyodor Dostoyevsky,Simon Hollósy,influenced,low
+Georg Wilhelm Friedrich Hegel,Zachris Topelius,influenced,high
+Fyodor Dostoyevsky,Anton Ingolič,influenced,high
+Jean-Paul Sartre,Txillardegi,influenced,high
+Friedrich Nietzsche,Alfred Adler,influenced,high
+Karl Marx,Terry Eagleton,influenced,high
+Georg Wilhelm Friedrich Hegel,Vladimir Lenin,influenced,low
+Karl Marx,Vladimir Lenin,influenced,low
+Immanuel Kant,Leszek Kołakowski,influenced,high
+Georg Wilhelm Friedrich Hegel,Leszek Kołakowski,influenced,high
+Karl Marx,Leszek Kołakowski,influenced,high
+Voltaire,Alessandro Manzoni,influenced,high
+Fyodor Dostoyevsky,Anton Chekhov,influenced,high
+Aristotle,Andrea Cesalpino,influenced,high
+Isaac Newton,David Brewster,influenced,high
+Georg Wilhelm Friedrich Hegel,Alexandre Kojève,influenced,high
+Karl Marx,Alexandre Kojève,influenced,high
+Thomas Aquinas,Walker Percy,influenced,high
+Jean-Paul Sartre,Walker Percy,influenced,high
+Georg Wilhelm Friedrich Hegel,Achille Mbembe,influenced,high
+Georg Wilhelm Friedrich Hegel,Antonio Labriola,influenced,high
+Karl Marx,Antonio Labriola,influenced,high
+Karl Marx,David Harvey,influenced,high
+Voltaire,Émilie du Châtelet,influenced,high
+Gottfried Wilhelm Leibniz,Émilie du Châtelet,influenced,high
+Isaac Newton,Émilie du Châtelet,influenced,high
+Karl Marx,Che Guevara,influenced,low
+Friedrich Nietzsche,Aleister Crowley,influenced,high
+Karl Marx,Sergei Bulgakov,influenced,high
+Fyodor Dostoyevsky,Sergei Bulgakov,influenced,high
+Gottfried Wilhelm Leibniz,Pierre-Louis Moreau de Maupertuis,influenced,high
+Aristotle,Alexander the Great,influenced,low
+Aristotle,C. S. Lewis,influenced,high
+Plato,C. S. Lewis,influenced,high
+Ernst Mach,Nikola Tesla,influenced,high
+Karl Marx,Erich Honecker,influenced,high
+Aristotle,Charles Maurras,influenced,high
+Jean-Paul Sartre,Boris Vian,influenced,high
+Noam Chomsky,Stephen Jay Gould,influenced,high
+Jean-Paul Sartre,Julio Cortázar,influenced,high
+Aristotle,Ibn al-Haytham,influenced,high
+The Buddha,Ashoka,influenced,low
+Voltaire,Alexander Pushkin,influenced,high
+Jean-Paul Sartre,Mario Vargas Llosa,influenced,high
+John Maynard Keynes,Joseph Stiglitz,influenced,high
+Fyodor Dostoyevsky,Lucie Ceccaldi,influenced,low
+Georg Wilhelm Friedrich Hegel,José Rafael Herrera,influenced,high
+Karl Marx,José Rafael Herrera,influenced,high
+René Descartes,Robert Boyle,influenced,high
+Thomas Aquinas,Miguel Trujillo Iriarte,influenced,high
+John Maynard Keynes,Frank Hogan,influenced,high
+Karl Marx,Alfred Herman,influenced,high
+Fyodor Dostoyevsky,Lucio Freni,influenced,high
+Immanuel Kant,David Hilbert,influenced,high
+Immanuel Kant,Hans Christian Ørsted,influenced,high
+Friedrich Nietzsche,Lou Andreas-Salomem,influenced,high
+Thomas Aquinas,Alexander Tschugguel,influenced,low
+Plato,Florin George Călian,influenced,high
+Ludwig von Mises,Vanessa Vallejo,influenced,high
+Ludwig Wittgenstein,Mathias Iven,influenced,high
+Martin Buber,Robert H. Bolton,influenced,high
+Al-Ghazali,Isaac ben Nathan,influenced,low
+Friedrich Nietzsche,Bronze Age Pervert,influenced,high
+Plato,Bronze Age Pervert,influenced,high
+Friedrich Nietzsche,Jakler Nichele,influenced,low
+Karl Marx,Joan Tafalla,influenced,high
+Friedrich Nietzsche,Francisco José Ramos,influenced,high
+Isaac Newton,James Clerk Maxwell,influenced,high
+Karl Marx,Bruno Kreisky,influenced,high
+Isaac Newton,John Couch Adams,influenced,high
+Georg Wilhelm Friedrich Hegel,Mikhail Bakunin,influenced,high
+Karl Marx,Mikhail Bakunin,influenced,high
+Fyodor Dostoyevsky,Mikhail Bakunin,influenced,high
+Aristotle,Ptolemy,influenced,high
+Immanuel Kant,T. S. Eliot,influenced,high
+Friedrich Nietzsche,William Butler Yeats,influenced,high
+Georg Wilhelm Friedrich Hegel,Heinrich Heine,influenced,high
+Fyodor Dostoyevsky,Czesław Miłosz,influenced,high
+Gottfried Wilhelm Leibniz,Louis Couturat,influenced,high
+Socrates,Aristophanes,influenced,high
+Noam Chomsky,David Weininger,influenced,high
+Karl Marx,Yuk Hui,influenced,high
+Noam Chomsky,György Szépe,influenced,high
+Karl Marx,Harry Waton,influenced,high
+Ludwig Wittgenstein,Sorin Cerin,influenced,high
+Jean-Paul Sartre,Sorin Cerin,influenced,high
+Friedrich Nietzsche,Sorin Cerin,influenced,high
+Immanuel Kant,Sorin Cerin,influenced,high
+Friedrich Nietzsche,Vir Cano,influenced,high
+Fyodor Dostoyevsky,David Reynolds,influenced,high
+Friedrich Nietzsche,Knut Hamsun,influenced,high
+Fyodor Dostoyevsky,Knut Hamsun,influenced,high
+The Buddha,Jigme Khesar Namgyel Wangchuck,influenced,low
+Georg Wilhelm Friedrich Hegel,Karl Korsch,influenced,high
+Karl Marx,Karl Korsch,influenced,high
+Friedrich Nietzsche,André Gide,influenced,high
+Fyodor Dostoyevsky,André Gide,influenced,high
+René Descartes,Christina of Sweden,influenced,high
+Karl Marx,Enver Hoxha,influenced,low
+Friedrich Nietzsche,Gustav Landauer,influenced,high
+Friedrich Nietzsche,Walter Kaufmann,influenced,high
+Georg Wilhelm Friedrich Hegel,Walter Kaufmann,influenced,high
+The Buddha,A. H. Salunkhe,influenced,high
+Immanuel Kant,Niklas Luhmann,influenced,high
+Georg Wilhelm Friedrich Hegel,Niklas Luhmann,influenced,high
+Georg Wilhelm Friedrich Hegel,Ernst Bloch,influenced,high
+Karl Marx,Ernst Bloch,influenced,high
+Katie Cannon,Ada Maria Isasi-Diaz,influenced,medium
+Beverly Wildung Harrison,Ada Maria Isasi-Diaz,influenced,medium
+Delores Williams,Ada Maria Isasi-Diaz,influenced,medium
+G. E. M. Anscombe,Alasdair MacIntyre,influenced,medium
+Aristotle,Alasdair MacIntyre,influenced,medium
+Augustine,Alasdair MacIntyre,influenced,medium
+Karl Barth,Alasdair MacIntyre,influenced,medium
+R. G. Collingwood,Alasdair MacIntyre,influenced,medium
+G. W. F. Hegel,Alasdair MacIntyre,influenced,medium
+Søren Kierkegaard,Alasdair MacIntyre,influenced,medium
+Thomas Kuhn,Alasdair MacIntyre,influenced,medium
+Imre Lakatos,Alasdair MacIntyre,influenced,medium
+Karl Marx,Alasdair MacIntyre,influenced,medium
+Albert Murray,Alasdair MacIntyre,influenced,medium
+John Henry Newman,Alasdair MacIntyre,influenced,medium
+Friedrich Nietzsche,Alasdair MacIntyre,influenced,medium
+Edith Stein,Alasdair MacIntyre,influenced,medium
+Thomas Aquinas,Alasdair MacIntyre,influenced,medium
+Ludwig Wittgenstein,Alasdair MacIntyre,influenced,medium
+Gautama Buddha,Amartya Sen,influenced,medium
+Adam Smith,Amartya Sen,influenced,medium
+John Rawls,Amartya Sen,influenced,medium
+John Maynard Keynes,Amartya Sen,influenced,medium
+B. R. Ambedkar,Amartya Sen,influenced,medium
+Kenneth Arrow,Amartya Sen,influenced,medium
+Piero Sraffa,Amartya Sen,influenced,medium
+Maurice Dobb,Amartya Sen,influenced,medium
+Mary Wollstonecraft,Amartya Sen,influenced,medium
+Karl Marx,Amartya Sen,influenced,medium
+Montesquieu,Anne Robert Jacques Turgot,influenced,medium
+·,Anne Robert Jacques Turgot,influenced,medium
+Quesnay,Anne Robert Jacques Turgot,influenced,medium
+James Luther Adams,Beverly Wildung Harrison,influenced,medium
+John Bennett,Beverly Wildung Harrison,influenced,medium
+Tom F. Driver,Beverly Wildung Harrison,influenced,medium
+Karl Marx,Beverly Wildung Harrison,influenced,medium
+Robert McAfee Brown,Beverly Wildung Harrison,influenced,medium
+Carter Heyward,Beverly Wildung Harrison,influenced,medium
+Reinhold Niebuhr,Beverly Wildung Harrison,influenced,medium
+Rosemary Radford Ruether,Beverly Wildung Harrison,influenced,medium
+Roger L. Shinn,Beverly Wildung Harrison,influenced,medium
+Dorothee Sölle,Beverly Wildung Harrison,influenced,medium
+Delores S. Williams,Beverly Wildung Harrison,influenced,medium
+Alexander of Hales,Bonaventure,influenced,medium
+Aristotle,Bonaventure,influenced,medium
+Augustine of Hippo,Bonaventure,influenced,medium
+Pseudo-Dionysius,Bonaventure,influenced,medium
+Anselm of Canterbury,Bonaventure,influenced,medium
+Avicebron,Bonaventure,influenced,medium
+Francis of Assisi,Bonaventure,influenced,medium
+Stoicism,Bonaventure,influenced,medium
+(through,Bonaventure,influenced,medium
+Cicero,Bonaventure,influenced,medium
+),Bonaventure,influenced,medium
+Plato,C. H. Douglas,influenced,medium
+Aristotle,C. H. Douglas,influenced,medium
+Socrates,C. H. Douglas,influenced,medium
+Augustine,C. H. Douglas,influenced,medium
+Aquinas,C. H. Douglas,influenced,medium
+Alighieri,C. H. Douglas,influenced,medium
+Montaigne,C. H. Douglas,influenced,medium
+Erasmus,C. H. Douglas,influenced,medium
+More,C. H. Douglas,influenced,medium
+Fisher,C. H. Douglas,influenced,medium
+Milton,C. H. Douglas,influenced,medium
+Smith,C. H. Douglas,influenced,medium
+Hume,C. H. Douglas,influenced,medium
+Montesquieu,C. H. Douglas,influenced,medium
+George,C. H. Douglas,influenced,medium
+Burke,C. H. Douglas,influenced,medium
+Maistre,C. H. Douglas,influenced,medium
+MacDonald,C. H. Douglas,influenced,medium
+Chesterton,C. H. Douglas,influenced,medium
+Belloc,C. H. Douglas,influenced,medium
+Tolkien,C. H. Douglas,influenced,medium
+Lewis,C. H. Douglas,influenced,medium
+Benson,C. H. Douglas,influenced,medium
+Carlyle,C. H. Douglas,influenced,medium
+Maurras,C. H. Douglas,influenced,medium
+Newman,C. H. Douglas,influenced,medium
+Marx,C. H. Douglas,influenced,medium
+Veblen,C. H. Douglas,influenced,medium
+Gesell,C. H. Douglas,influenced,medium
+Pareto,C. H. Douglas,influenced,medium
+Keynes,C. H. Douglas,influenced,medium
+Ronald Coase,David D. Friedman,influenced,medium
+Friedrich Hayek,David D. Friedman,influenced,medium
+Robert A. Heinlein,David D. Friedman,influenced,medium
+Milton Friedman,David D. Friedman,influenced,medium
+Rose Friedman,David D. Friedman,influenced,medium
+Adam Smith,David D. Friedman,influenced,medium
+Richard Timberlake,David D. Friedman,influenced,medium
+Alfred Marshall,David D. Friedman,influenced,medium
+Murray Rothbard,David D. Friedman,influenced,medium
+Bentham,David Ricardo,influenced,medium
+·,David Ricardo,influenced,medium
+Smith,David Ricardo,influenced,medium
+Gospels,Erasmus,influenced,medium
+Jerome,Erasmus,influenced,medium
+Origen,Erasmus,influenced,medium
+Lorenzo Valla,Erasmus,influenced,medium
+John Colet,Erasmus,influenced,medium
+Jean Vitrier,Erasmus,influenced,medium
+John Fisher,Erasmus,influenced,medium
+Aldus Manutius,Erasmus,influenced,medium
+Socrates,Erasmus,influenced,medium
+Augustine of Hippo,Erasmus,influenced,medium
+Thomas Aquinas,Erasmus,influenced,medium
+Cobden,Frédéric Bastiat,influenced,medium
+Machiavelli,Frédéric Bastiat,influenced,medium
+Montaigne,Frédéric Bastiat,influenced,medium
+Descartes,Frédéric Bastiat,influenced,medium
+Moliere,Frédéric Bastiat,influenced,medium
+Spinoza,Frédéric Bastiat,influenced,medium
+Hobbes,Frédéric Bastiat,influenced,medium
+Locke,Frédéric Bastiat,influenced,medium
+Hume,Frédéric Bastiat,influenced,medium
+Gibbon,Frédéric Bastiat,influenced,medium
+Diderot,Frédéric Bastiat,influenced,medium
+Montesquieu,Frédéric Bastiat,influenced,medium
+Voltaire,Frédéric Bastiat,influenced,medium
+Rousseau,Frédéric Bastiat,influenced,medium
+Hugo,Frédéric Bastiat,influenced,medium
+Jefferson,Frédéric Bastiat,influenced,medium
+Paine,Frédéric Bastiat,influenced,medium
+Franklin,Frédéric Bastiat,influenced,medium
+Twain,Frédéric Bastiat,influenced,medium
+Smith,Frédéric Bastiat,influenced,medium
+Turgot,Frédéric Bastiat,influenced,medium
+Reinhold Niebuhr,Gary Dorrien,influenced,medium
+Edward Caird,George Blewett,influenced,medium
+G. W. F. Hegel,George Blewett,influenced,medium
+Karl Barth,H. Richard Niebuhr,influenced,medium
+Jonathan Edwards,H. Richard Niebuhr,influenced,medium
+Søren Kierkegaard,H. Richard Niebuhr,influenced,medium
+F. D. Maurice,H. Richard Niebuhr,influenced,medium
+George Herbert Mead,H. Richard Niebuhr,influenced,medium
+Josiah Royce,H. Richard Niebuhr,influenced,medium
+Paul Tillich,H. Richard Niebuhr,influenced,medium
+Ernst Troeltsch,H. Richard Niebuhr,influenced,medium
+Kant,Hans-Hermann Hoppe,influenced,medium
+Haller,Hans-Hermann Hoppe,influenced,medium
+Molinari,Hans-Hermann Hoppe,influenced,medium
+Mises,Hans-Hermann Hoppe,influenced,medium
+Jouvenel,Hans-Hermann Hoppe,influenced,medium
+Kuehnelt-Leddihn,Hans-Hermann Hoppe,influenced,medium
+Lorenzen,Hans-Hermann Hoppe,influenced,medium
+Apel,Hans-Hermann Hoppe,influenced,medium
+Rothbard,Hans-Hermann Hoppe,influenced,medium
+Habermas,Hans-Hermann Hoppe,influenced,medium
+George Albert Coe,Harry F. Ward,influenced,medium
+John H. Gray,Harry F. Ward,influenced,medium
+Vladimir Lenin,Harry F. Ward,influenced,medium
+Karl Marx,Harry F. Ward,influenced,medium
+J. B. Lightfoot,Hastings Rashdall,influenced,medium
+Henry Sidgwick,Hastings Rashdall,influenced,medium
+Rerum novarum,Heinrich Pesch,influenced,medium
+Benjamin Anderson,Henry Hazlitt,influenced,medium
+Frédéric Bastiat,Henry Hazlitt,influenced,medium
+Jeremy Bentham,Henry Hazlitt,influenced,medium
+David Hume,Henry Hazlitt,influenced,medium
+William James,Henry Hazlitt,influenced,medium
+H. L. Mencken,Henry Hazlitt,influenced,medium
+Ludwig von Mises,Henry Hazlitt,influenced,medium
+Wilhelm Röpke,Henry Hazlitt,influenced,medium
+Adam Smith,Henry Hazlitt,influenced,medium
+Herbert Spencer,Henry Hazlitt,influenced,medium
+Philip Wicksteed,Henry Hazlitt,influenced,medium
+Paulo Freire,Howard Richards (academic),influenced,medium
+Rom Harré,Howard Richards (academic),influenced,medium
+Gandhi,Howard Richards (academic),influenced,medium
+H. Richard Niebuhr,James Gustafson,influenced,medium
+Plato,James Robert Brown,influenced,medium
+Augustine of Hippo,Jean Bethke Elshtain,influenced,medium
+Reinhold Niebuhr,Jean Bethke Elshtain,influenced,medium
+Michael Walzer,Jean Bethke Elshtain,influenced,medium
+Thomas Aquinas,Jean Porter (theologian),influenced,medium
+Richard Cantillon,Jean-Baptiste Say,influenced,medium
+Adam Smith,Jean-Baptiste Say,influenced,medium
+Pietro Verri,Jean-Baptiste Say,influenced,medium
+Thomas Bouquillon,John A. Ryan,influenced,medium
+Ignatius L. Donnelly,John A. Ryan,influenced,medium
+Richard T. Ely,John A. Ryan,influenced,medium
+J. A. Hobson,John A. Ryan,influenced,medium
+John Ireland,John A. Ryan,influenced,medium
+William J. Kerby,John A. Ryan,influenced,medium
+Pope Leo XIII,John A. Ryan,influenced,medium
+Karl Barth,John Howard Yoder,influenced,medium
+Harold S. Bender,John Howard Yoder,influenced,medium
+Hendrikus Berkhof,John Howard Yoder,influenced,medium
+Oscar Cullmann,John Howard Yoder,influenced,medium
+Guy Hershberger,John Howard Yoder,influenced,medium
+André Trocmé,John Howard Yoder,influenced,medium
+Bentham,John Maynard Keynes,influenced,medium
+Burke,John Maynard Keynes,influenced,medium
+Silvio Gesell,John Maynard Keynes,influenced,medium
+Johannsen,John Maynard Keynes,influenced,medium
+Keynes Sr,John Maynard Keynes,influenced,medium
+Malthus,John Maynard Keynes,influenced,medium
+Marshall,John Maynard Keynes,influenced,medium
+Newton,John Maynard Keynes,influenced,medium
+Wicksell,John Maynard Keynes,influenced,medium
+Russell,John Maynard Keynes,influenced,medium
+G. E. Moore,John Maynard Keynes,influenced,medium
+Sraffa,John Maynard Keynes,influenced,medium
+Thomas Aquinas,John Milbank,influenced,medium
+Augustine of Hippo,John Milbank,influenced,medium
+Hans Urs von Balthasar,John Milbank,influenced,medium
+Cambridge Platonists,John Milbank,influenced,medium
+V. A. Demant,John Milbank,influenced,medium
+Meister Eckhart,John Milbank,influenced,medium
+Neville Figgis,John Milbank,influenced,medium
+George Grant,John Milbank,influenced,medium
+Gregory of Nyssa,John Milbank,influenced,medium
+Johann Georg Hamann,John Milbank,influenced,medium
+Richard Hooker,John Milbank,influenced,medium
+Henri de Lubac,John Milbank,influenced,medium
+Nicholas of Cusa,John Milbank,influenced,medium
+Plato,John Milbank,influenced,medium
+Rowan Williams,John Milbank,influenced,medium
+Gillian Rose,John Milbank,influenced,medium
+Odon Lottin,Josef Fuchs (theologian),influenced,medium
+[,Josef Fuchs (theologian),influenced,medium
+Wikidata,Josef Fuchs (theologian),influenced,medium
+],Josef Fuchs (theologian),influenced,medium
+Karl Rahner,Josef Fuchs (theologian),influenced,medium
+Bruno Schüller,Josef Fuchs (theologian),influenced,medium
+W. E. B. Du Bois,Liam Kofi Bright,influenced,medium
+John Henry Newman,Linda Zagzebski,influenced,medium
+Plato,Lima Vaz,influenced,medium
+Aristotle,Lima Vaz,influenced,medium
+Augustine,Lima Vaz,influenced,medium
+Thomas Aquinas,Lima Vaz,influenced,medium
+René Descartes,Lima Vaz,influenced,medium
+Immanuel Kant,Lima Vaz,influenced,medium
+Georg Wilhelm Friedrich Hegel,Lima Vaz,influenced,medium
+Karl Marx,Lima Vaz,influenced,medium
+Henri de Lubac,Lima Vaz,influenced,medium
+Joseph Maréchal,Lima Vaz,influenced,medium
+Emmanuel Mounier,Lima Vaz,influenced,medium
+Maurílio Teixeira-Leite Penido,Lima Vaz,influenced,medium
+Carl Menger,Ludwig von Mises,influenced,medium
+Eugen Böhm von Bawerk,Ludwig von Mises,influenced,medium
+Friedrich von Wieser,Ludwig von Mises,influenced,medium
+Edmund Husserl,Ludwig von Mises,influenced,medium
+Frank Fetter,Ludwig von Mises,influenced,medium
+Max Weber,Ludwig von Mises,influenced,medium
+Jean-Baptiste Say,Ludwig von Mises,influenced,medium
+Immanuel Kant,Ludwig von Mises,influenced,medium
+Sigmund Freud,Ludwig von Mises,influenced,medium
+Bentham,Milton Friedman,influenced,medium
+Burns,Milton Friedman,influenced,medium
+George,Milton Friedman,influenced,medium
+Hayek,Milton Friedman,influenced,medium
+Hotelling,Milton Friedman,influenced,medium
+H. Jones,Milton Friedman,influenced,medium
+Knight,Milton Friedman,influenced,medium
+Kuznets,Milton Friedman,influenced,medium
+Schultz,Milton Friedman,influenced,medium
+H.C. Simons,Milton Friedman,influenced,medium
+Smith,Milton Friedman,influenced,medium
+Marx,Milton Friedman,influenced,medium
+Keynes,Milton Friedman,influenced,medium
+Stigler,Milton Friedman,influenced,medium
+Viner,Milton Friedman,influenced,medium
+Aristotle,Murray Rothbard,influenced,medium
+Aquinas,Murray Rothbard,influenced,medium
+Bastiat,Murray Rothbard,influenced,medium
+Böhm-Bawerk,Murray Rothbard,influenced,medium
+Cajetan,Murray Rothbard,influenced,medium
+Cantillon,Murray Rothbard,influenced,medium
+Chodorov,Murray Rothbard,influenced,medium
+Condillac,Murray Rothbard,influenced,medium
+Francis,Murray Rothbard,influenced,medium
+Garrett,Murray Rothbard,influenced,medium
+Grotius,Murray Rothbard,influenced,medium
+Hazlitt,Murray Rothbard,influenced,medium
+Locke,Murray Rothbard,influenced,medium
+Mencken,Murray Rothbard,influenced,medium
+Menger,Murray Rothbard,influenced,medium
+Mises,Murray Rothbard,influenced,medium
+Nock,Murray Rothbard,influenced,medium
+Oppenheimer,Murray Rothbard,influenced,medium
+Paterson,Murray Rothbard,influenced,medium
+Spencer,Murray Rothbard,influenced,medium
+Spooner,Murray Rothbard,influenced,medium
+Thoreau,Murray Rothbard,influenced,medium
+Tucker,Murray Rothbard,influenced,medium
+Turgot,Murray Rothbard,influenced,medium
+Vitoria,Murray Rothbard,influenced,medium
+Dan Wikler,Nir Eyal (bioethicist),influenced,medium
+Academic,Noam Chomsky,influenced,medium
+J. L. Austin,Noam Chomsky,influenced,medium
+William Chomsky,Noam Chomsky,influenced,medium
+C. West Churchman,Noam Chomsky,influenced,medium
+René Descartes,Noam Chomsky,influenced,medium
+Galileo,Noam Chomsky,influenced,medium
+Nelson Goodman,Noam Chomsky,influenced,medium
+Morris Halle,Noam Chomsky,influenced,medium
+Zellig Harris,Noam Chomsky,influenced,medium
+Wilhelm von Humboldt,Noam Chomsky,influenced,medium
+David Hume,Noam Chomsky,influenced,medium
+Roman Jakobson,Noam Chomsky,influenced,medium
+Immanuel Kant,Noam Chomsky,influenced,medium
+George Armitage Miller,Noam Chomsky,influenced,medium
+Pāṇini,Noam Chomsky,influenced,medium
+Hilary Putnam,Noam Chomsky,influenced,medium
+W. V. O. Quine,Noam Chomsky,influenced,medium
+Bertrand Russell,Noam Chomsky,influenced,medium
+Ferdinand de Saussure,Noam Chomsky,influenced,medium
+Marcel-Paul Schützenberger,Noam Chomsky,influenced,medium
+Alan Turing,Noam Chomsky,influenced,medium
+Ludwig Wittgenstein,Noam Chomsky,influenced,medium
+Political,Noam Chomsky,influenced,medium
+Mikhail Bakunin,Noam Chomsky,influenced,medium
+Alex Carey,Noam Chomsky,influenced,medium
+John Dewey,Noam Chomsky,influenced,medium
+Thomas Jefferson,Noam Chomsky,influenced,medium
+Karl Korsch,Noam Chomsky,influenced,medium
+Peter Kropotkin,Noam Chomsky,influenced,medium
+Karl Liebknecht,Noam Chomsky,influenced,medium
+Rosa Luxemburg,Noam Chomsky,influenced,medium
+John Locke,Noam Chomsky,influenced,medium
+Dwight Macdonald,Noam Chomsky,influenced,medium
+Paul Mattick,Noam Chomsky,influenced,medium
+John Stuart Mill,Noam Chomsky,influenced,medium
+George Orwell,Noam Chomsky,influenced,medium
+Anton Pannekoek,Noam Chomsky,influenced,medium
+Pierre-Joseph Proudhon,Noam Chomsky,influenced,medium
+Rudolf Rocker,Noam Chomsky,influenced,medium
+Jean-Jacques Rousseau,Noam Chomsky,influenced,medium
+Diego Abad de Santillán,Noam Chomsky,influenced,medium
+Adam Smith,Noam Chomsky,influenced,medium
+Augustine of Hippo,Oliver O'Donovan,influenced,medium
+Paul,Pierre Teilhard de Chardin,influenced,medium
+John,Pierre Teilhard de Chardin,influenced,medium
+Ignatius,Pierre Teilhard de Chardin,influenced,medium
+John of the Cross,Pierre Teilhard de Chardin,influenced,medium
+Darwin,Pierre Teilhard de Chardin,influenced,medium
+Édouard Le Roy,Pierre Teilhard de Chardin,influenced,medium
+Bergson,Raimundo de Farias Brito,influenced,medium
+Spinoza,Raimundo de Farias Brito,influenced,medium
+Kant,Raimundo de Farias Brito,influenced,medium
+Lange,Raimundo de Farias Brito,influenced,medium
+Fischer,Raimundo de Farias Brito,influenced,medium
+Gratry,Raimundo de Farias Brito,influenced,medium
+Schopenhauer,Raimundo de Farias Brito,influenced,medium
+Malebranche,Raimundo de Farias Brito,influenced,medium
+Barreto,Raimundo de Farias Brito,influenced,medium
+Boutroux,Raimundo de Farias Brito,influenced,medium
+Draper,Raimundo de Farias Brito,influenced,medium
+Augustine of Hippo,Reinhold Niebuhr,influenced,medium
+Martin Buber,Reinhold Niebuhr,influenced,medium
+Immanuel Kant,Reinhold Niebuhr,influenced,medium
+Søren Kierkegaard,Reinhold Niebuhr,influenced,medium
+Walter Rauschenbusch,Reinhold Niebuhr,influenced,medium
+Pierre Teilhard de Chardin,Roger S. Gottlieb,influenced,medium
+and,Roger S. Gottlieb,influenced,medium
+Thomas Berry,Roger S. Gottlieb,influenced,medium
+(spiritual ecology),Roger S. Gottlieb,influenced,medium
+Søren Kierkegaard,Roger S. Gottlieb,influenced,medium
+Karl Marx,Roger S. Gottlieb,influenced,medium
+Mahatma Gandhi,Roger S. Gottlieb,influenced,medium
+Martin Luther King,Roger S. Gottlieb,influenced,medium
+Elie Wiesel,Roger S. Gottlieb,influenced,medium
+Joanna Macy,Roger S. Gottlieb,influenced,medium
+Gautama Buddha,Roger S. Gottlieb,influenced,medium
+Jewish tradition (the prophets of the bible),Roger S. Gottlieb,influenced,medium
+feminism (feminist theorists),Roger S. Gottlieb,influenced,medium
+the New Left,Roger S. Gottlieb,influenced,medium
+and environmental ethicists,Roger S. Gottlieb,influenced,medium
+Friedrich Schleiermacher,Rudolf Otto,influenced,medium
+Immanuel Kant,Rudolf Otto,influenced,medium
+Jakob Fries,Rudolf Otto,influenced,medium
+Thomas Nagel,Samuel Scheffler,influenced,medium
+John Rawls,Samuel Scheffler,influenced,medium
+George Lindbeck,Stanley Grenz,influenced,medium
+Thomas Aquinas,Stanley Hauerwas,influenced,medium
+Aristotle,Stanley Hauerwas,influenced,medium
+Karl Barth,Stanley Hauerwas,influenced,medium
+Michel Foucault,Stanley Hauerwas,influenced,medium
+Julian Hartt,Stanley Hauerwas,influenced,medium
+William James,Stanley Hauerwas,influenced,medium
+Søren Kierkegaard,Stanley Hauerwas,influenced,medium
+Alasdair MacIntyre,Stanley Hauerwas,influenced,medium
+George Lindbeck,Stanley Hauerwas,influenced,medium
+Ludwig Wittgenstein,Stanley Hauerwas,influenced,medium
+John Howard Yoder,Stanley Hauerwas,influenced,medium
+Homi Minocher Dastur,Sunil K. Pandya,influenced,medium
+Thomas Aquinas,Thomas Bouquillon,influenced,medium
+Alphonsus Liguori,Thomas Bouquillon,influenced,medium
+Francisco Suárez,Thomas Bouquillon,influenced,medium
+Mou Zongsan,Tu Weiming,influenced,medium
+Tang Junyi,Tu Weiming,influenced,medium
+Xu Fuguan,Tu Weiming,influenced,medium
+Plato,Tyler Cowen,influenced,medium
+Borden Parker Bowne,Walter George Muelder,influenced,medium
+Edgar S. Brightman,Walter George Muelder,influenced,medium
+Harry Emerson Fosdick,Walter George Muelder,influenced,medium
+Mahatma Gandhi,Walter George Muelder,influenced,medium
+Max Horkheimer,Walter George Muelder,influenced,medium
+William James,Walter George Muelder,influenced,medium
+Albert C. Knudson,Walter George Muelder,influenced,medium
+Karl Mannheim,Walter George Muelder,influenced,medium
+Rudolf Otto,Walter George Muelder,influenced,medium
+Kirby Page,Walter George Muelder,influenced,medium
+James Bissett Pratt,Walter George Muelder,influenced,medium
+Walter Rauschenbusch,Walter George Muelder,influenced,medium
+Paul Tillich,Walter George Muelder,influenced,medium
+Ernst Troeltsch,Walter George Muelder,influenced,medium
+W. D. P. Bliss,Walter Rauschenbusch,influenced,medium
+Horace Bushnell,Walter Rauschenbusch,influenced,medium
+Richard T. Ely,Walter Rauschenbusch,influenced,medium
+Henry George,Walter Rauschenbusch,influenced,medium
+Washington Gladden,Walter Rauschenbusch,influenced,medium
+Adolf von Harnack,Walter Rauschenbusch,influenced,medium
+Johann Gottfried Herder,Walter Rauschenbusch,influenced,medium
+Immanuel Kant,Walter Rauschenbusch,influenced,medium
+Gottfried Wilhelm Leibniz,Walter Rauschenbusch,influenced,medium
+Albrecht Ritschl,Walter Rauschenbusch,influenced,medium
+Frederick William Robertson,Walter Rauschenbusch,influenced,medium
+Friedrich Schleiermacher,Walter Rauschenbusch,influenced,medium
+Josiah Strong,Walter Rauschenbusch,influenced,medium
+Johannes Weiss,Walter Rauschenbusch,influenced,medium
+George Berkeley,Borden Parker Bowne,influenced,medium
+René Descartes,Borden Parker Bowne,influenced,medium
+Immanuel Kant,Borden Parker Bowne,influenced,medium
+Gottfried Wilhelm Leibniz,Borden Parker Bowne,influenced,medium
+Hermann Lotze,Borden Parker Bowne,influenced,medium
+Appleton,John Stuart Mill,influenced,medium
+Bentham,John Stuart Mill,influenced,medium
+Carlyle,John Stuart Mill,influenced,medium
+Comte,John Stuart Mill,influenced,medium
+Fourier,John Stuart Mill,influenced,medium
+James Mill,John Stuart Mill,influenced,medium
+Owen,John Stuart Mill,influenced,medium
+Priestley,John Stuart Mill,influenced,medium
+Ricardo,John Stuart Mill,influenced,medium
+Saint-Simon,John Stuart Mill,influenced,medium
+Smith,John Stuart Mill,influenced,medium
+Taylor,John Stuart Mill,influenced,medium
+Taylor Mill,John Stuart Mill,influenced,medium
+Andrew Sereda,Simon Rogerson,influenced,medium
+Christine Fidler,Simon Rogerson,influenced,medium
+Terrell Ward Bynum,Simon Rogerson,influenced,medium
+Donald Gotterbarn,Simon Rogerson,influenced,medium
+Alasdair MacIntyre,Edward Feser,influenced,medium
+Alasdair MacIntyre,postliberal theology,influenced,medium
+Alasdair MacIntyre,radical orthodoxy,influenced,medium
+Alasdair MacIntyre,Christian Smith,influenced,medium
+Amartya Sen,Sabina Alkire,influenced,medium
+Amartya Sen,Jean-Louis Arcand,influenced,medium
+Amartya Sen,Tim Besley,influenced,medium
+Amartya Sen,Jean Drèze,influenced,medium
+Amartya Sen,Robin Hahnel,influenced,medium
+Amartya Sen,Inge Kaul,influenced,medium
+Amartya Sen,M. A. Oommen,influenced,medium
+Amartya Sen,Max Roser,influenced,medium
+Amartya Sen,Lars Pålsson Syll,influenced,medium
+Anne Robert Jacques Turgot,Böhm-Bawerk,influenced,medium
+Anne Robert Jacques Turgot,·,influenced,medium
+Anne Robert Jacques Turgot,Condorcet,influenced,medium
+Anne Robert Jacques Turgot,Maistre,influenced,medium
+Anne Robert Jacques Turgot,Schumpeter,influenced,medium
+Anne Robert Jacques Turgot,Smith,influenced,medium
+Beverly Wildung Harrison,Jacquelyn Grant,influenced,medium
+Beverly Wildung Harrison,Delores S. Williams,influenced,medium
+Bonaventure,Peter John Olivi,influenced,medium
+Bonaventure,Dante Alighieri,influenced,medium
+Bonaventure,Duns Scotus,influenced,medium
+Bonaventure,Nicholas of Cusa,influenced,medium
+Bonaventure,John of the Cross,influenced,medium
+Bonaventure,Louis de Montfort,influenced,medium
+Bonaventure,Edmund Burke,influenced,medium
+Bonaventure,Joseph De Maistre,influenced,medium
+Bonaventure,Joseph Ratzinger,influenced,medium
+Bonaventure,Hans Urs von Balthasar,influenced,medium
+Bonaventure,Maurice Blondel,influenced,medium
+Bonaventure,Jean-Luc Marion,influenced,medium
+Bonaventure,Søren Kierkegaard,influenced,medium
+Bonaventure,Martin Heidegger,influenced,medium
+Erasmus,Thomas More,influenced,medium
+Erasmus,Martin Luther,influenced,medium
+Erasmus,Philip Melanchthon,influenced,medium
+Erasmus,Huldrych Zwingli,influenced,medium
+Erasmus,Johannes Oecolampadius,influenced,medium
+Erasmus,William Tyndale,influenced,medium
+Erasmus,John Calvin,influenced,medium
+Erasmus,Wolfgang Capito,influenced,medium
+Erasmus,Damião de Góis,influenced,medium
+Erasmus,François Rabelais,influenced,medium
+Erasmus,Miguel de Cervantes,influenced,medium
+Erasmus,William Shakespeare,influenced,medium
+Erasmus,Ignatius of Loyola,influenced,medium
+Erasmus,Francis De Sales,influenced,medium
+Erasmus,John Henry Newman,influenced,medium
+Erasmus,Henri de Lubac,influenced,medium
+George Blewett,E. J. Pratt,influenced,medium
+George Blewett,J. S. Woodsworth,influenced,medium
+H. Richard Niebuhr,James W. Fowler,influenced,medium
+H. Richard Niebuhr,Stanley Hauerwas,influenced,medium
+H. Richard Niebuhr,Gordon Kaufman,influenced,medium
+Harry F. Ward,J. King Gordon,influenced,medium
+Hastings Rashdall,Henry Herbert Symonds,influenced,medium
+John A. Ryan,Philip Murray,influenced,medium
+John B. Cobb,Monica Coleman,influenced,medium
+John B. Cobb,·,influenced,medium
+John B. Cobb,Bruce Epperly,influenced,medium
+John B. Cobb,Roland Faber,influenced,medium
+John B. Cobb,David Ray Griffin,influenced,medium
+John B. Cobb,C. Robert Mesle,influenced,medium
+John B. Cobb,Michel Weber,influenced,medium
+John Howard Yoder,Greg Boyd,influenced,medium
+John Howard Yoder,Shane Claiborne,influenced,medium
+John Howard Yoder,Donald W. Dayton,influenced,medium
+John Howard Yoder,John Dear,influenced,medium
+John Howard Yoder,Stan Goff,influenced,medium
+John Howard Yoder,Marlin Miller,influenced,medium
+John Howard Yoder,James William McClendon Jr.,influenced,medium
+John Howard Yoder,Bryan Stone,influenced,medium
+John Howard Yoder,Jim Wallis,influenced,medium
+John Howard Yoder,Howard Zehr,influenced,medium
+John Milbank,William T. Cavanaugh,influenced,medium
+John Milbank,David Bentley Hart,influenced,medium
+John Milbank,D. Stephen Long,influenced,medium
+John Milbank,Simon Oliver,influenced,medium
+John Milbank,Catherine Pickstock,influenced,medium
+John Milbank,James K. A. Smith,influenced,medium
+Josef Fuchs (theologian),Charles Curran,influenced,medium
+Josef Fuchs (theologian),Richard A. McCormick,influenced,medium
+Noam Chomsky,In academia,influenced,medium
+Noam Chomsky,John Backus,influenced,medium
+Noam Chomsky,Derek Bickerton,influenced,medium
+Noam Chomsky,Julian C. Boyd,influenced,medium
+Noam Chomsky,Daniel Dennett,influenced,medium
+Noam Chomsky,Daniel Everett,influenced,medium
+Noam Chomsky,Jerry Fodor,influenced,medium
+Noam Chomsky,Gilbert Harman,influenced,medium
+Noam Chomsky,Marc Hauser,influenced,medium
+Noam Chomsky,Norbert Hornstein,influenced,medium
+Noam Chomsky,Niels Kaj Jerne,influenced,medium
+Noam Chomsky,Donald Knuth,influenced,medium
+Noam Chomsky,Georges J. F. Köhler,influenced,medium
+Noam Chomsky,Peter Ludlow,influenced,medium
+Noam Chomsky,Colin McGinn,influenced,medium
+Noam Chomsky,César Milstein,influenced,medium
+Noam Chomsky,John Searle,influenced,medium
+Noam Chomsky,Neil Smith,influenced,medium
+Noam Chomsky,Crispin Wright,influenced,medium
+Noam Chomsky,In politics,influenced,medium
+Noam Chomsky,Michael Albert,influenced,medium
+Noam Chomsky,Julian Assange,influenced,medium
+Noam Chomsky,Bono,influenced,medium
+Noam Chomsky,Jean Bricmont,influenced,medium
+Noam Chomsky,Hugo Chávez,influenced,medium
+Noam Chomsky,Zack de la Rocha,influenced,medium
+Noam Chomsky,Clinton Fernandes,influenced,medium
+Noam Chomsky,Norman Finkelstein,influenced,medium
+Noam Chomsky,Robert Fisk,influenced,medium
+Noam Chomsky,Amy Goodman,influenced,medium
+Noam Chomsky,Glenn Greenwald,influenced,medium
+Noam Chomsky,Christopher Hitchens,influenced,medium
+Noam Chomsky,Naomi Klein,influenced,medium
+Noam Chomsky,Michael Moore,influenced,medium
+Noam Chomsky,John Nichols,influenced,medium
+Noam Chomsky,Ann Nocenti,influenced,medium
+Noam Chomsky,John Pilger,influenced,medium
+Noam Chomsky,Harold Pinter,influenced,medium
+Noam Chomsky,Arundhati Roy,influenced,medium
+Noam Chomsky,Edward Said,influenced,medium
+Noam Chomsky,Aaron Swartz,influenced,medium
+Oliver O'Donovan,James K. A. Smith,influenced,medium
+Pierre Teilhard de Chardin,De Lubac,influenced,medium
+Pierre Teilhard de Chardin,Berry,influenced,medium
+Pierre Teilhard de Chardin,Huxley,influenced,medium
+Pierre Teilhard de Chardin,Dobzhansky,influenced,medium
+Pierre Teilhard de Chardin,Pope Benedict XVI,influenced,medium
+Pierre Teilhard de Chardin,Pope Francis,influenced,medium
+Pierre Teilhard de Chardin,Tipler,influenced,medium
+Pierre Teilhard de Chardin,McLuhan,influenced,medium
+Pierre Teilhard de Chardin,Ting,influenced,medium
+Pierre Teilhard de Chardin,Swimme,influenced,medium
+Pierre Teilhard de Chardin,Barlow,influenced,medium
+Raimundo de Farias Brito,Figueiredo,influenced,medium
+Raimundo de Farias Brito,Salgado,influenced,medium
+Raimundo de Farias Brito,dos Santos,influenced,medium
+Raimundo de Farias Brito,Aranha,influenced,medium
+Raimundo de Farias Brito,Reale,influenced,medium
+Reinhold Niebuhr,Masao Abe,influenced,medium
+Reinhold Niebuhr,W. H. Auden,influenced,medium
+Reinhold Niebuhr,Robert McAfee Brown,influenced,medium
+Reinhold Niebuhr,Frederick Buechner,influenced,medium
+Reinhold Niebuhr,E. H. Carr,influenced,medium
+Reinhold Niebuhr,Jacques Ellul,influenced,medium
+Reinhold Niebuhr,Jimmy Carter,influenced,medium
+Reinhold Niebuhr,Hillary Clinton,influenced,medium
+Reinhold Niebuhr,William Sloane Coffin,influenced,medium
+Reinhold Niebuhr,Nelson Cruikshank,influenced,medium
+Reinhold Niebuhr,Samuel Ifor Enoch,influenced,medium
+Reinhold Niebuhr,Gabriel Fackre,influenced,medium
+Reinhold Niebuhr,J. King Gordon,influenced,medium
+Reinhold Niebuhr,Douglas John Hall,influenced,medium
+Reinhold Niebuhr,Richard Hofstadter,influenced,medium
+Reinhold Niebuhr,Myles Horton,influenced,medium
+Reinhold Niebuhr,Samuel P. Huntington,influenced,medium
+Reinhold Niebuhr,George F. Kennan,influenced,medium
+Reinhold Niebuhr,Howard Kester,influenced,medium
+Reinhold Niebuhr,Christopher Lasch,influenced,medium
+Reinhold Niebuhr,Alexander Miller,influenced,medium
+Reinhold Niebuhr,William Lee Miller,influenced,medium
+Reinhold Niebuhr,Hans Morgenthau,influenced,medium
+Reinhold Niebuhr,Samuel DeWitt Proctor,influenced,medium
+Reinhold Niebuhr,Arthur M. Schlesinger Jr.,influenced,medium
+Reinhold Niebuhr,Seymour Siegel,influenced,medium
+Reinhold Niebuhr,Alec Vidler,influenced,medium
+Reinhold Niebuhr,Kenneth Waltz,influenced,medium
+Reinhold Niebuhr,Cornel West,influenced,medium
+Rosemary Radford Ruether,Pauli Murray,influenced,medium
+Rudolf Otto,Eliade,influenced,medium
+Rudolf Otto,Jung,influenced,medium
+Rudolf Otto,Campbell,influenced,medium
+Rudolf Otto,C. S. Lewis,influenced,medium
+Rudolf Otto,Tillich,influenced,medium
+Rudolf Otto,Barth,influenced,medium
+Rudolf Otto,Rahner,influenced,medium
+Rudolf Otto,Heidegger,influenced,medium
+Rudolf Otto,Wach,influenced,medium
+Rudolf Otto,Horkheimer,influenced,medium
+Rudolf Otto,Gadamer,influenced,medium
+Rudolf Otto,Strauss,influenced,medium
+Shelly Kagan,Derek Parfit,influenced,medium
+Stanley Hauerwas,Rodney Clapp,influenced,medium
+Stanley Hauerwas,Stan Goff,influenced,medium
+Stanley Hauerwas,Emmanuel Katongole,influenced,medium
+Stanley Hauerwas,James K. A. Smith,influenced,medium
+Stanley Hauerwas,Bryan Stone,influenced,medium
+Thomas Bouquillon,William J. Kerby,influenced,medium
+Walter George Muelder,Stanley Hallett,influenced,medium
+Walter George Muelder,Martin Luther King Jr.,influenced,medium
+Walter Rauschenbusch,Frederic M. Hudson,influenced,medium
+Walter Rauschenbusch,Lucy Randolph Mason,influenced,medium
+Walter Rauschenbusch,James McClendon,influenced,medium
+Walter Rauschenbusch,Richard Rorty,influenced,medium
+Walter Rauschenbusch,Norman Thomas,influenced,medium
+Walter Rauschenbusch,Desmond Tutu,influenced,medium
+Borden Parker Bowne,Randall Auxier,influenced,medium
+Borden Parker Bowne,John W. E. Bowen Sr.,influenced,medium
+Borden Parker Bowne,T. C. Chao,influenced,medium
+Shrimad Rajchandra,Mahatma Gandhi,taught,high
+Adam Sedgwick,Charles Darwin,taught,high
+Remigio dei Girolami,Dante Alighieri,taught,high
+Cecco d'Ascoli,Dante Alighieri,taught,high
+Brunetto Latini,Dante Alighieri,taught,high
+Abu Jafar ibn Harun al-Turjali,Avempace,taught,high
+Theon of Alexandria,Hypatia,taught,high
+Hierocles of Alexandria,Hypatia,taught,high
+Friedrich August Wilhelm Wenck,Johann Gottlieb Fichte,taught,high
+Johann August Heinrich Ulrich,Johann Gottlieb Fichte,taught,high
+Christian Friedrich Petzold,Johann Gottlieb Fichte,taught,high
+Ernst Platner,Johann Gottlieb Fichte,taught,high
+Franz Volkmar Reinhard,Johann Gottlieb Fichte,taught,high
+Immanuel Kant,Johann Gottlieb Fichte,taught,high
+Douglas Hofstadter,Hamid Ekbia,taught,high
+Edward J. Hall,Sarah McGrath,taught,high
+Susan Sherwin,Carolyn McLeod,taught,high
+Stephen Yablo,Carolina Sartório,taught,high
+Grayson Douglas Browning,George Harris,taught,high
+Isidore of Alexandria,Boethius,taught,high
+Quintus Aurelius Memmius Symmachus,Boethius,taught,high
+Gerhard Vollmer,Christoph Lütge,taught,high
+Gordon Haddon Clark,Carl F. H. Henry,taught,high
+Ernest Sosa,Allan Hazlett,taught,high
+Trevor Bench-Capon,Latifa Al-Abdulkarim,taught,high
+Katie Atkinson,Latifa Al-Abdulkarim,taught,high
+Marin Mersenne,Blaise Pascal,taught,high
+Philo of Larissa,Cicero,taught,high
+Tyrannion of Amisus,Cicero,taught,high
+Lucius Aelius Stilo Praeconinus,Cicero,taught,high
+Apollonius Molon,Cicero,taught,high
+Antiochus of Ascalon,Cicero,taught,high
+Trosius Aper,Marcus Aurelius,taught,high
+Sextus of Chaeronea,Marcus Aurelius,taught,high
+Gnaeus Claudius Severus Arabianus,Marcus Aurelius,taught,high
+Alexander of Cotiaeum,Marcus Aurelius,taught,high
+Marcus Cornelius Fronto,Marcus Aurelius,taught,high
+Herodes Atticus,Marcus Aurelius,taught,high
+Junius Rusticus,Marcus Aurelius,taught,high
+Numa Denis Fustel de Coulanges,Émile Durkheim,taught,high
+Émile Boutroux,Émile Durkheim,taught,high
+Wilhelm Wundt,Émile Durkheim,taught,high
+Amiya Kumar Dasgupta,Amartya Sen,taught,high
+Piero Sraffa,Amartya Sen,taught,high
+Joan Robinson,Amartya Sen,taught,high
+Daniel Encontre,Auguste Comte,taught,high
+Jean Nicolas Pierre Hachette,Auguste Comte,taught,high
+Alexis Thérèse Petit,Auguste Comte,taught,high
+Louis Poinsot,Auguste Comte,taught,high
+Louis Jacques Thénard,Auguste Comte,taught,high
+"Claude Henri de Rouvroy, comte de Saint-Simon",Auguste Comte,taught,high
+François Arago,Auguste Comte,taught,high
+Augustin-Louis Cauchy,Auguste Comte,taught,high
+William Morris Hunt,William James,taught,high
+Pierre Janet,William James,taught,high
+Hermann von Helmholtz,William James,taught,high
+Ammonius Saccas,Plotinus,taught,high
+Xenophanes,Parmenides,taught,high
+Jacob Gordin,Emmanuel Levinas,taught,high
+Martin Heidegger,Emmanuel Levinas,taught,high
+Henri Bergson,Gabriel Marcel,taught,high
+Yehuda Ha-Cohen Ibn Susan,Moshe ben Maimon,taught,high
+Maimon ben Yossef HaDayan,Moshe ben Maimon,taught,high
+Bernhard Sekles,Theodor W. Adorno,taught,high
+Alban Berg,Theodor W. Adorno,taught,high
+Hans Cornelius,Theodor W. Adorno,taught,high
+Étienne Borne,Jacques Derrida,taught,high
+Jean-Toussaint Desanti,Jacques Derrida,taught,high
+Jean Hyppolite,Jacques Derrida,taught,high
+Louis Althusser,Jacques Derrida,taught,high
+Michel Foucault,Jacques Derrida,taught,high
+Jacob Lasson,Hugo Grotius,taught,high
+Henri Gouhier,Pierre Bourdieu,taught,high
+Georges Canguilhem,Pierre Bourdieu,taught,high
+Sidney Hook,Leonard Peikoff,taught,high
+Thomas of Villanova,Domingo de Soto,taught,high
+Juan de Celaya,Domingo de Soto,taught,high
+Francisco de Vitoria,Domingo de Soto,taught,high
+Nachman Shlomo Greenspan,Immanuel Jakobovits,taught,high
+Leib Gurwicz,Immanuel Jakobovits,taught,high
+Elyah Lopian,Immanuel Jakobovits,taught,high
+Solomon ben Abraham of Montpellier,Yonah Gerondi,taught,high
+Victor Cousin,Félix Ravaisson-Mollien,taught,high
+Friedrich Wilhelm Joseph Schelling,Félix Ravaisson-Mollien,taught,high
+Franjo Marković,Đuro Arnold,taught,high
+Wilfrid Sellars,Héctor-Neri Castañeda,taught,high
+Cécile Fabre,Alasdair Cochrane,taught,high
+John James Francis Fournier,Alexander Pruss,taught,high
+Nicholas Rescher,Alexander Pruss,taught,high
+Thomas Nagel,Samuel Scheffler,taught,high
+Papirius Fabianus,Seneca,taught,high
+Attalus,Seneca,taught,high
+Sotion,Seneca,taught,high
+Abu Bishr Matta ibn Yunus,Farabi,taught,high
+Muhammad ibn al-Sari ibn al-Sarraj,Farabi,taught,high
+Yuhanna ibn Haylan,Farabi,taught,high
+Ali ibn Sahl Rabban al-Tabari,Abu Bakr al-Razi,taught,high
+Democritus,Protagoras,taught,high
+Stilpo,Zeno of Citium,taught,high
+Léon Brunschvicg,Raymond Aron,taught,high
+Célestin Bouglé,Raymond Aron,taught,high
+Hippolyte Rigault,Raymond Aron,taught,high
+Charles Salomon,Raymond Aron,taught,high
+Édouard Le Roy,Raymond Aron,taught,high
+Alexandre Kojève,Raymond Aron,taught,high
+Leo Spitzer,Raymond Aron,taught,high
+Walter Terence Stace,John Rawls,taught,high
+Charles Panzéra,Roland Barthes,taught,high
+Jacques-Alain Miller,Slavoj Žižek,taught,high
+Philistion of Locri,Eudoxus of Cnidus,taught,high
+Conufis,Eudoxus of Cnidus,taught,high
+Archytas,Eudoxus of Cnidus,taught,high
+Plato,Eudoxus of Cnidus,taught,high
+Panaetius,Posidonius,taught,high
+Plato,Theophrastus,taught,high
+Aristotle,Theophrastus,taught,high
+Socrates,Antisthenes,taught,high
+G. E. Moore,R. B. Braithwaite,taught,high
+Ludwig Wittgenstein,R. B. Braithwaite,taught,high
+Stilpo,Nicarete of Megara,taught,high
+Burton Dreben,T. M. Scanlon,taught,high
+Émile Schmitt,Marie-Jo Thiel,taught,high
+Krister Bykvist,William MacAskill,taught,high
+Klaus Held,Peter Trawny,taught,high
+Gilbert Harman,Joshua Greene,taught,high
+David Lewis,Joshua Greene,taught,high
+Hal Abelson,Latanya Arvette Sweeney,taught,high
+Ola Didrik Saugstad,Stefan Kutzsche,taught,high
+Socrates,Aristippus,taught,high
+Gaius Musonius Rufus,Epictetus,taught,high
+Marcellin Boule,Pierre Teilhard de Chardin,taught,high
+William of Ware,John Duns Scotus,taught,high
+Simon of Faversham,John Duns Scotus,taught,high
+Gonsalvus of Spain,John Duns Scotus,taught,high
+William Davidson Niven,Alfred North Whitehead,taught,high
+Edward Routh,Alfred North Whitehead,taught,high
+Jean Guitton,Louis Althusser,taught,high
+Jean-Toussaint Desanti,Louis Althusser,taught,high
+Jean Hyppolite,Louis Althusser,taught,high
+Bryson of Achaea,Pyrrho,taught,high
+Apelles,Pyrrho,taught,high
+Anaxarchus,Pyrrho,taught,high
+Jean Hyppolite,Gilles Deleuze,taught,high
+Georges Canguilhem,Gilles Deleuze,taught,high
+Philibert Fezaye,Pierre Gassendi,taught,high
+Keith Donnellan,John Perry,taught,high
+Franz Josef Gerstner,Bernard Bolzano,taught,high
+Gilbert Ryle,Daniel Dennett,taught,high
+Paul Weiss,Richard Rorty,taught,high
+Abu’l-Hasan,Ibn Tufayl,taught,high
+Cleanthes,Chrysippus of Soli,taught,high
+Arcesilaus,Chrysippus of Soli,taught,high
+Jean Laporte,Maurice Merleau-Ponty,taught,high
+Léon Brunschvicg,Maurice Merleau-Ponty,taught,high
+Alexandre Kojève,Maurice Merleau-Ponty,taught,high
+Émile Bréhier,Maurice Merleau-Ponty,taught,high
+Friedrich Adolf Trendelenburg,Friedrich Paulsen,taught,high
+Balthasar Haug,Friedrich Schiller,taught,high
+Johann Wolfgang Döbereiner,Friedrich Schiller,taught,high
+Aristippus,Arete of Cyrene,taught,high
+Kenneth Arrow,John Harsanyi,taught,high
+Francesco Solimena,Alphonsus Maria de Liguori,taught,high
+John Joseph of the Cross,Alphonsus Maria de Liguori,taught,high
+Giambattista Vico,Alphonsus Maria de Liguori,taught,high
+Jules Lagneau,Alain,taught,high
+Maurice Natanson,Judith Butler,taught,high
+Ludwig Wittgenstein,G. E. M. Anscombe,taught,high
+James Ward,G. E. Moore,taught,high
+George Frederick Stout,G. E. Moore,taught,high
+Ludwig von Mises,Murray Rothbard,taught,high
+Baruch Brody,Hajj Muhammad Legenhausen,taught,high
+Ermanno Bencivenga,Hajj Muhammad Legenhausen,taught,high
+Richard Grandy,Hajj Muhammad Legenhausen,taught,high
+Bogusław Wolniewicz,Ulrich Schrade,taught,high
+Pierre Aubenque,Alberto Buela Lamas,taught,high
+Antipater of Tarsus,Panaetius,taught,high
+Crates of Mallus,Panaetius,taught,high
+Diogenes of Babylon,Panaetius,taught,high
+Abd al-Karīm ibn Hawāzin Qushayri,Nizam al-Mulk,taught,high
+Imam al-Muwaffaq,Nizam al-Mulk,taught,high
+Frieda Granot,Jadranka Skorin-Kapov,taught,high
+George Frederick Stout,Bertrand Russell,taught,high
+Alfred North Whitehead,Bertrand Russell,taught,high
+Franciscus van den Enden,Benedictus de Spinoza,taught,high
+Abu Jafar ibn Harun al-Turjali,Averroes,taught,high
+Ibn Bashkuwāl,Averroes,taught,high
+Ibn Zuhr,Averroes,taught,high
+Ibn Tufayl,Averroes,taught,high
+Leucippus,Democritus,taught,high
+Al-Bahrani,Nasir al-Din al-Tusi,taught,high
+Kamal al-Din bin Younis,Nasir al-Din al-Tusi,taught,high
+Gottfried Wilhelm Leibniz,Nicolas Malebranche,taught,high
+Crates of Thebes,Cleanthes,taught,high
+Zeno of Citium,Cleanthes,taught,high
+Dorothy Emmet,Alasdair MacIntyre,taught,high
+Abel-François Villemain,Jules Michelet,taught,high
+François Guizot,Jules Michelet,taught,high
+Émile Boutroux,Henri Bergson,taught,high
+Félix Ravaisson-Mollien,Henri Bergson,taught,high
+Peter Crockaert,Francisco de Vitoria,taught,high
+Parmenides,Euclid of Megara,taught,high
+Socrates,Euclid of Megara,taught,high
+Ignaz von Döllinger,"John Dalberg-Acton, 1st Baron Acton",taught,high
+Martín Gutiérrez,Francisco Suárez,taught,high
+Alonso Rodriguez,Francisco Suárez,taught,high
+Gershom Carmichael,Francis Hutcheson,taught,high
+Nahum Rabinovitch,Jonathan Sacks,taught,high
+Rey Chow,Fredric Jameson,taught,high
+Erich Auerbach,Fredric Jameson,taught,high
+Bryson of Achaea,Crates of Thebes,taught,high
+Stilpo,Crates of Thebes,taught,high
+Diogenes of Sinope,Crates of Thebes,taught,high
+Shmaya,Hillel the Elder,taught,high
+Abtalion,Hillel the Elder,taught,high
+Eliʻezer Don-Yiḥya,Abraham Isaac Kook,taught,high
+Naftali Zvi Yehuda Berlin,Abraham Isaac Kook,taught,high
+Lamprus of Erythrae,Aristoxenus,taught,high
+Xenophilus,Aristoxenus,taught,high
+Aristotle,Aristoxenus,taught,high
+Eino Kaila,Georg Henrik von Wright,taught,high
+John Rawls,Thomas Nagel,taught,high
+Ronald Coase,David D. Friedman,taught,high
+Robert A. Heinlein,David D. Friedman,taught,high
+Milton Friedman,David D. Friedman,taught,high
+Friedrich Hayek,David D. Friedman,taught,high
+Gorgias,Polus,taught,high
+Burchard de Volder,Bernard Mandeville,taught,high
+G. E. M. Anscombe,Michael Sandel,taught,high
+Isaiah Berlin,Michael Sandel,taught,high
+David Einhorn,Kaufmann Kohler,taught,high
+Jean-François Courtine,Marc Crépon,taught,high
+Marvin Minsky,K. Eric Drexler,taught,high
+Thomas Aquinas,Giles of Rome,taught,high
+H. L. A. Hart,John Finnis,taught,high
+Ariel Colonomos,Emmanuel Goffi,taught,high
+Paul Ricœur,Nicolas Grimaldi,taught,high
+Alain Renaut,Patrick Savidan,taught,high
+François Chabas,Roberto Andorno,taught,high
+Maurice Clavelin,Sandra Laugier,taught,high
+Jacques Bouveresse,Sandra Laugier,taught,high
+Anders Lansner,Anders Sandberg,taught,high
+Roscellinus,Peter Abelard,taught,high
+William of Champeaux,Peter Abelard,taught,high
+Praxiphanes,Epicurus,taught,high
+Nausiphanes,Epicurus,taught,high
+George Hermonymus,Erasmus,taught,high
+John Colet,Erasmus,taught,high
+Jan Standonck,Erasmus,taught,high
+Alexander Hegius von Heek,Erasmus,taught,high
+Lanfranc,Anselm of Canterbury,taught,high
+Ivo of Chartres,Anselm of Canterbury,taught,high
+John of la Rochelle,Bonaventure,taught,high
+Alexander of Hales,Bonaventure,taught,high
+Eudes Rigaud,Bonaventure,taught,high
+Henry of Harclay,William of Ockham,taught,high
+John Duns Scotus,William of Ockham,taught,high
+Jean-Toussaint Desanti,Michel Foucault,taught,high
+Daniel Lagache,Michel Foucault,taught,high
+Jean Hyppolite,Michel Foucault,taught,high
+Georges Canguilhem,Michel Foucault,taught,high
+Maurice Merleau-Ponty,Michel Foucault,taught,high
+Louis Althusser,Michel Foucault,taught,high
+Simon Kuznets,Milton Friedman,taught,high
+Carl Braig,Martin Heidegger,taught,high
+Heinrich Rickert,Martin Heidegger,taught,high
+Edmund Husserl,Martin Heidegger,taught,high
+James Mill,John Stuart Mill,taught,high
+Jeremy Bentham,John Stuart Mill,taught,high
+Paraebates,Hegesias of Cyrene,taught,high
+Frederic Brenton Fitch,Ruth Barcan Marcus,taught,high
+Craig Callender,Nick Bostrom,taught,high
+Colin Howson,Nick Bostrom,taught,high
+Raymond Aron,Jon Elster,taught,high
+Henri Bergson,Jacques Maritain,taught,high
+Gérard Granel,Jean-Luc Nancy,taught,high
+Jacques Ellul,Jean-Luc Nancy,taught,high
+Chaïm Perelman,David Hartman,taught,high
+William Baumol,Harold T. Shapiro,taught,high
+Crates of Athens,Crantor,taught,high
+Polemon,Crantor,taught,high
+Xenocrates,Crantor,taught,high
+Gösta Rooth,Ola Didrik Saugstad,taught,high
+Dominique Folscheid,Éric Fiat,taught,high
+Władysław Wicher,Tadeusz Ślipko,taught,high
+John Rawls,Allan Gibbard,taught,high
+Andrzej Mostowski,Andrzej Grzegorczyk,taught,high
+Richard Brandt,Anita L. Allen,taught,high
+Ernest Nagel,Arthur Caplan,taught,high
+Peter Lyman,danah boyd,taught,high
+Alain Renaut,Raphael Zagury-Orly,taught,high
+Jean-Jacques Aly,Thomas Lepeltier,taught,high
+Lynn Andrea Stein,Joanna J. Bryson,taught,high
+Li Yuanfu,Mao Zedong,taught,high
+Johann Schweighäuser,Johann Wolfgang von Goethe,taught,high
+Justus Christian Loder,Johann Wolfgang von Goethe,taught,high
+Adam Friedrich Oeser,Johann Wolfgang von Goethe,taught,high
+Alfred Weber,Erich Fromm,taught,high
+Alois Riehl,Oswald Spengler,taught,high
+Erhard Weigel,Samuel von Pufendorf,taught,high
+Xeniades,Diogenes of Sinope,taught,high
+Antisthenes,Diogenes of Sinope,taught,high
+Martin Heidegger,Hans Jonas,taught,high
+Leopold Kronecker,Edmund Husserl,taught,high
+Wilhelm Wundt,Edmund Husserl,taught,high
+Leo Königsberger,Edmund Husserl,taught,high
+Carl Stumpf,Edmund Husserl,taught,high
+Franz Brentano,Edmund Husserl,taught,high
+Karl Weierstraß,Edmund Husserl,taught,high
+Friedrich Paulsen,Edmund Husserl,taught,high
+Karl Jaspers,Hannah Arendt,taught,high
+Martin Heidegger,Hannah Arendt,taught,high
+Guerric of Saint-Quentin,Albertus Magnus,taught,high
+Jordan of Saxony,Albertus Magnus,taught,high
+Ludwig Joseph Uhland,Friedrich Wilhelm Joseph Schelling,taught,high
+Johann Friedrich LeBret,Friedrich Wilhelm Joseph Schelling,taught,high
+Johann Gottlieb Fichte,Friedrich Wilhelm Joseph Schelling,taught,high
+Johann Friedrich Flatt,Friedrich Wilhelm Joseph Schelling,taught,high
+Gottlob Christian Storr,Friedrich Wilhelm Joseph Schelling,taught,high
+Christian Friedrich von Schnurrer,Friedrich Wilhelm Joseph Schelling,taught,high
+Gilbert Harman,David B. Wong,taught,high
+Eduardo Nicol,Juliana González Valenzuela,taught,high
+Cécile Fabre,Carissa Véliz,taught,high
+Roger Crisp,Carissa Véliz,taught,high
+Beverly Wildung Harrison,Rebecca Todd Peters,taught,high
+Simon A. Levin,Kai M.A. Chan,taught,high
+Paraebates,Anniceris,taught,high
+D. H. Mellor,Kwame Anthony Appiah,taught,high
+Thomas Schelling,Tyler Cowen,taught,high
+Frank Dignum,Virginia Dignum,taught,high
+John-Jules Ch Meyer,Virginia Dignum,taught,high
+Fei-Fei Li,Timnit Gebru,taught,high
+Frederik Christian Sibbern,Søren Kierkegaard,taught,high
+Hans Lassen Martensen,Søren Kierkegaard,taught,high
+Poul Martin Møller,Søren Kierkegaard,taught,high
+Richard Herbertz,Walter Benjamin,taught,high
+David Schmidtz,Jason Brennan,taught,high
+Joseph Raz,John Tasioulas,taught,high
+Renaud Barbaras,Étienne Bimbenet,taught,high
+Luís García Soto,Oscar Horta,taught,high
+Jean-Marie Vincent,Estelle Ferrarese,taught,high
+Arete of Cyrene,Aristippus the Younger,taught,high
+Charles De Koninck,Ralph McInerny,taught,high
+Norman Malcolm,James D. Wallace,taught,high
+Robert E. Butts,James Robert Brown,taught,high
+Paul Friedländer,Hans-Georg Gadamer,taught,high
+Richard Hönigswald,Hans-Georg Gadamer,taught,high
+Martin Heidegger,Hans-Georg Gadamer,taught,high
+Paul Natorp,Hans-Georg Gadamer,taught,high
+Nicolai Hartmann,Hans-Georg Gadamer,taught,high
+Oskar Becker,Jürgen Habermas,taught,high
+Max Horkheimer,Jürgen Habermas,taught,high
+Theodor W. Adorno,Jürgen Habermas,taught,high
+Erich Rothacker,Jürgen Habermas,taught,high
+Wolfgang Abendroth,Jürgen Habermas,taught,high
+Reinhold Seeberg,Dietrich Bonhoeffer,taught,high
+Franz Nissl,Karl Jaspers,taught,high
+Christoph Pfautz,Christian Wolff,taught,high
+Ehrenfried Walther von Tschirnhaus,Christian Wolff,taught,high
+Ewald Friedrich von Hertzberg,Christian Wolff,taught,high
+Caspar Neumann,Christian Wolff,taught,high
+Gottfried Wilhelm Leibniz,Christian Wolff,taught,high
+Simone Goyard-Fabre,Michel Onfray,taught,high
+Abu Abdullah Nateli,Avicenna,taught,high
+Qumri,Avicenna,taught,high
+Abu Sahl 'Isa ibn Yahya al-Masihi,Avicenna,taught,high
+Jürgen Habermas,Hans-Hermann Hoppe,taught,high
+Murray Rothbard,Hans-Hermann Hoppe,taught,high
+Christian Kopp,Max Stirner,taught,high
+Heinrich Ritter,Max Stirner,taught,high
+Georg Benedikt Winer,Max Stirner,taught,high
+Carl Ritter,Max Stirner,taught,high
+Georg Wilhelm Friedrich Hegel,Max Stirner,taught,high
+Israel Zamosz,Moses Mendelssohn,taught,high
+Friedrich Albert Lange,Hermann Cohen,taught,high
+Friedrich Adolf Trendelenburg,Hermann Cohen,taught,high
+Raymond Geuss,Cornel West,taught,high
+Sheldon Wolin,Cornel West,taught,high
+Ernst Cassirer,Leo Strauss,taught,high
+Fritz van Calker,Carl Schmitt,taught,high
+Karl Bühler,Karl Popper,taught,high
+Moritz Schlick,Karl Popper,taught,high
+Derek Parfit,Toby Ord,taught,high
+Jonathan Mattingly,Rachel Thomas,taught,high
+Michael C. Reed,Rachel Thomas,taught,high
+Kazimierz Twardowski,Tadeusz Kotarbiński,taught,high
+Meir ben Baruch,Asher ben Jehiel,taught,high
+Josiah Royce,Clarence Irving Lewis,taught,high
+Léon Brunschvicg,Vladimir Jankélévitch,taught,high
+Hilary Putnam,Norman Daniels,taught,high
+Willard Van Orman Quine,Norman Daniels,taught,high
+Reid Gordon Simmons,Sven Koenig,taught,high
+Joseph Dan,Tamar Ross,taught,high
+Dionysius,Plato,taught,high
+Hermogenes,Plato,taught,high
+Theodoros of Cyrene,Plato,taught,high
+Socrates,Plato,taught,high
+Isaac Barrow,Isaac Newton,taught,high
+Benjamin Pulleyn,Isaac Newton,taught,high
+Plato,Aristotle,taught,high
+Johann Heinrich Boeckler,Gottfried Wilhelm Leibniz,taught,high
+Erhard Weigel,Gottfried Wilhelm Leibniz,taught,high
+Christiaan Huygens,Gottfried Wilhelm Leibniz,taught,high
+Jakob Thomasius,Gottfried Wilhelm Leibniz,taught,high
+Bartholomäus Leonhard Schwendendörffer,Gottfried Wilhelm Leibniz,taught,high
+Benedictus de Spinoza,Gottfried Wilhelm Leibniz,taught,high
+Étienne Noël,René Descartes,taught,high
+Jean François,René Descartes,taught,high
+Jacobus Golius,René Descartes,taught,high
+Isaac Beeckman,René Descartes,taught,high
+Zellig S. Harris,Noam Chomsky,taught,high
+Roman Jakobson,Noam Chomsky,taught,high
+Nelson Goodman,Noam Chomsky,taught,high
+Friedrich Wilhelm Joseph Schelling,Georg Wilhelm Friedrich Hegel,taught,high
+Martin Knutzen,Immanuel Kant,taught,high
+Johann Gottfried Teske,Immanuel Kant,taught,high
+Bruno Bauer,Karl Marx,taught,high
+Friedrich Gottlieb Welcker,Karl Marx,taught,high
+Friedrich Wilhelm Ritschl,Friedrich Nietzsche,taught,high
+Jacob Burckhardt,Friedrich Nietzsche,taught,high
+Francis Hutcheson,Adam Smith,taught,high
+Abū ‘Alī al-Fadl b. Muhammad al-Fāramidhī,Al-Ghazali,taught,high
+Al-Juwayni,Al-Ghazali,taught,high
+G. E. Moore,Ludwig Wittgenstein,taught,high
+Frank P. Ramsey,Ludwig Wittgenstein,taught,high
+Bertrand Russell,Ludwig Wittgenstein,taught,high
+Albertus Magnus,Thomas Aquinas,taught,high
+Alfred North Whitehead,John Maynard Keynes,taught,high
+William Ernest Johnson,John Maynard Keynes,taught,high
+Ernest William Hobson,John Maynard Keynes,taught,high
+Alfred Marshall,John Maynard Keynes,taught,high
+Alara Kalama,The Buddha,taught,high
+Mah maudgalyana,The Buddha,taught,high
+Salvador Luria,James Watson,taught,high
+Hermann Joseph Muller,James Watson,taught,high
+Willard Van Orman Quine,Gilbert Harman,taught,high
+Philolaus,Cebes,taught,high
+Socrates,Cebes,taught,high
+Natsume Sōseki,Tetsuro Watsuji,taught,high
+Stanley Rosen,Robert B. Pippin,taught,high
+Kevin J. S. Zollman,Liam Kofi Bright,taught,high
+Edward J. Hall,Adina L. Roskies,taught,high
+Dennis D.M. O’Leary,Adina L. Roskies,taught,high
+Alphonse Darlu,Élie Halévy,taught,high
+Alan Fiske,Jonathan Haidt,taught,high
+Jonathan Baron,Jonathan Haidt,taught,high
+James Edward Roseblade,John Lennox,taught,high
+Charles Hartshorne,John B. Cobb,taught,high
+Willard Van Orman Quine,Henry Hiż,taught,high
+Eugen von Böhm-Bawerk,Ludwig von Mises,taught,high
+Carl Friedrich von Weizsäcker,Gernot Böhme,taught,high
+Andreas von Ettingshausen,Ernst Mach,taught,high
+August Kunzek,Ernst Mach,taught,high

@@ -1,0 +1,27 @@
+submission_id,"Will this project have major impacts on staff, either in terms of their numbers or their r: No",The algorithm used will be a (trade) secret: No,The algorithmic process will be difficult to interpret or to explain: No,system used by a different part of the organization than the ones who developed it?: Yes,system use data from multiple different sources?: Yes,system interface with other IT systems?: Yes,Have you developed a process to document how data quality issues were resolved during the : Yes,all key decision points identifiable in the audit trail?: Yes,audit trail identify precisely which version of the system was used for each decision it s: Yes,system able to produce reasons for its decisions or recommendations when required?: Yes,"Is there a process in place to grant, monitor, and revoke access permission to the system?: Yes",Is there a mechanism to capture feedback by users of the system?: Yes,Is there a process in place to log the instances when overrides were performed?: Yes,system used by a different part of the organization than the ones who developed it?: No,system interface with other IT systems?: No,Have you developed a process to document how data quality issues were resolved during the : No,audit trail identify precisely which version of the system was used for each decision it s: No,system able to produce reasons for its decisions or recommendations when required?: No,The algorithm used will be a (trade) secret: Yes,system use data from multiple different sources?: No,"Is there a process in place to grant, monitor, and revoke access permission to the system?: No",Is there a mechanism to capture feedback by users of the system?: No,Is there a process in place to log the instances when overrides were performed?: No,Will you be developing a process to document how data quality issues were resolved during : No,data used for this system be posted on the Open Government Portal?: No,Will all key decision points be identifiable in the audit trail?: Yes,audit trail show who the authorized decision-maker is?: Yes,system be able to produce reasons for its decisions or recommendations when required?: Yes,Will there be a mechanism to capture feedback by users of the system?: Yes,Will there be a process in place to log the instances when overrides were performed?: Yes,audit trail include change control processes to record modifications to the system's opera: Yes,all key decision points identifiable in the audit trail?: No,The algorithmic process will be difficult to interpret or to explain: Yes,"Will this project have major impacts on staff, either in terms of their numbers or their r: Yes",Will you be developing a process to document how data quality issues were resolved during : Yes
+3,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+8,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+9,1,1,1,0,1,0,0,1,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+12,1,0,1,0,1,1,1,1,0,1,1,1,1,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+21,1,0,1,1,0,0,0,1,1,1,1,1,1,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+22,1,1,1,0,1,0,1,1,1,0,0,0,1,1,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+28,1,0,1,1,0,1,0,1,1,1,1,1,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+32,1,1,1,0,1,1,1,1,1,0,0,0,1,1,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+35,1,1,1,1,1,0,1,1,1,1,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+38,1,1,1,0,0,0,0,1,0,1,1,0,0,1,1,1,1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+47,1,1,1,1,1,1,0,1,1,1,1,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+48,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+53,1,1,1,1,1,0,1,1,1,1,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+54,1,0,1,1,0,1,0,1,1,1,1,1,0,0,0,1,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+59,1,1,1,0,1,0,1,0,1,1,0,1,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+64,1,1,1,1,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+68,1,1,1,1,0,0,1,1,1,1,1,1,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+75,1,1,1,0,1,1,0,1,1,1,1,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+83,1,0,0,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+86,1,1,1,0,1,0,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+89,0,1,1,1,0,0,1,1,1,1,1,1,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+95,1,1,0,1,0,1,1,1,1,0,1,1,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+97,1,0,0,1,0,1,0,1,0,1,1,1,1,0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+109,1,1,1,0,0,1,1,1,1,1,1,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+112,1,0,1,1,0,1,1,1,1,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+120,1,1,1,0,1,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,0,0,0,1

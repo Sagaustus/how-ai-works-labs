@@ -1,0 +1,313 @@
+slug,sector,featured,for_side_now,draft_swap
+lib-270,(none),False,using,False
+lib-277,(none),False,using,True
+lib-335,(none),False,using,False
+lib-336,(none),False,using,True
+lib-338,(none),False,using,False
+lib-339,(none),False,using,True
+lib-340,(none),False,using,False
+lib-342,(none),False,using,True
+lib-347,(none),False,using,False
+lib-351,(none),False,using,True
+lib-352,(none),False,using,False
+lib-354,(none),False,using,True
+lib-356,(none),False,using,False
+lib-358,(none),False,using,True
+lib-359,(none),False,using,False
+lib-361,(none),False,using,True
+lib-363,(none),False,using,False
+lib-366,(none),False,using,True
+lib-367,(none),False,using,False
+lib-368,(none),False,using,True
+lib-369,(none),False,using,False
+lib-370,(none),False,using,True
+lib-372,(none),False,using,False
+lib-374,(none),False,using,True
+lib-375,(none),False,using,False
+lib-376,(none),False,using,True
+lib-377,(none),False,using,False
+lib-378,(none),False,using,True
+lib-380,(none),False,using,False
+lib-382,(none),False,using,True
+lib-387,(none),False,using,False
+lib-389,(none),False,using,True
+lib-390,(none),False,using,False
+lib-392,(none),False,using,True
+lib-395,(none),False,using,False
+lib-396,(none),False,using,True
+lib-397,(none),False,using,False
+lib-398,(none),False,using,True
+lib-399,(none),False,using,False
+pro-after-aida,AI governance,False,cautious,False
+pro-boilerplate-reasons,AI governance,False,cautious,False
+pro-chatbot-promise,AI governance,False,cautious,False
+pro-impact-level,AI governance,False,cautious,False
+pro-model-risk,AI governance,False,cautious,False
+pro-vendor-secret,AI governance,False,cautious,False
+lib-64,Agriculture & Food,False,using,False
+lib-65,Agriculture & Food,False,using,True
+lib-66,Agriculture & Food,False,using,False
+lib-68,Agriculture & Food,False,using,True
+lib-69,Agriculture & Food,False,using,False
+lib-70,Agriculture & Food,False,using,True
+lib-71,Agriculture & Food,False,using,False
+lib-72,Agriculture & Food,False,using,True
+lib-73,Agriculture & Food,False,using,False
+lib-12,Automobile,False,using,False
+lib-13,Automobile,False,using,True
+lib-14,Automobile,False,using,False
+lib-18,Automobile,False,using,True
+lib-22,Automobile,False,using,False
+lib-25,Automobile,False,using,True
+lib-52,Criminal Justice,False,using,False
+lib-53,Criminal Justice,False,using,True
+lib-54,Criminal Justice,False,using,False
+lib-55,Criminal Justice,False,using,True
+lib-56,Criminal Justice,False,using,False
+lib-57,Criminal Justice,False,using,True
+lib-59,Criminal Justice,False,using,False
+lib-60,Criminal Justice,False,using,True
+lib-61,Criminal Justice,False,using,False
+lib-62,Criminal Justice,False,using,True
+lib-63,Criminal Justice,False,using,False
+lib-228,Cybersecurity & Critical Infrastructure,False,using,False
+lib-229,Cybersecurity & Critical Infrastructure,False,using,True
+lib-230,Cybersecurity & Critical Infrastructure,False,using,False
+lib-231,Cybersecurity & Critical Infrastructure,False,using,True
+lib-232,Cybersecurity & Critical Infrastructure,False,using,False
+lib-233,Cybersecurity & Critical Infrastructure,False,using,True
+lib-234,Cybersecurity & Critical Infrastructure,False,using,False
+lib-235,Cybersecurity & Critical Infrastructure,False,using,True
+lib-236,Cybersecurity & Critical Infrastructure,False,using,False
+lib-237,Cybersecurity & Critical Infrastructure,False,using,True
+lib-238,Cybersecurity & Critical Infrastructure,False,using,False
+lib-239,Cybersecurity & Critical Infrastructure,False,using,True
+lib-240,Cybersecurity & Critical Infrastructure,False,using,False
+lib-241,Cybersecurity & Critical Infrastructure,False,using,True
+lib-82,Cybersecurity & Critical Infrastructure,False,using,False
+lib-16,Defense & Military,False,using,False
+lib-160,Defense & Military,False,using,True
+lib-161,Defense & Military,False,using,False
+lib-162,Defense & Military,False,using,True
+lib-163,Defense & Military,False,using,False
+lib-164,Defense & Military,False,using,True
+lib-165,Defense & Military,False,using,False
+lib-166,Defense & Military,False,using,True
+lib-167,Defense & Military,False,using,False
+lib-168,Defense & Military,False,using,True
+lib-169,Defense & Military,False,using,False
+lib-170,Defense & Military,False,using,True
+lib-171,Defense & Military,False,using,False
+lib-172,Defense & Military,False,using,True
+exam-proctor,Education,True,using,False
+lib-26,Education,False,using,False
+lib-27,Education,False,using,True
+lib-28,Education,False,using,False
+lib-30,Education,False,using,True
+lib-31,Education,False,using,False
+lib-33,Education,False,using,True
+lib-34,Education,False,using,False
+lib-35,Education,False,using,True
+lib-36,Education,False,using,False
+lib-38,Education,False,using,True
+lib-4,Education,False,using,False
+deepfake-election,Elections,True,using,True
+hiring-algorithm,Employment,True,using,False
+lib-74,Energy & Utilities,False,using,False
+lib-76,Energy & Utilities,False,using,True
+lib-77,Energy & Utilities,False,using,False
+lib-78,Energy & Utilities,False,using,True
+lib-81,Energy & Utilities,False,using,False
+lib-83,Energy & Utilities,False,using,True
+lib-84,Energy & Utilities,False,using,False
+lib-85,Energy & Utilities,False,using,True
+lib-86,Energy & Utilities,False,using,False
+lib-151,Entertainment & Gaming,False,using,False
+lib-187,Entertainment & Gaming,False,using,True
+lib-203,Entertainment & Gaming,False,using,False
+lib-204,Entertainment & Gaming,False,using,True
+lib-205,Entertainment & Gaming,False,using,False
+lib-206,Entertainment & Gaming,False,using,True
+lib-207,Entertainment & Gaming,False,using,False
+lib-208,Entertainment & Gaming,False,using,True
+lib-209,Entertainment & Gaming,False,using,False
+lib-210,Entertainment & Gaming,False,using,True
+lib-211,Entertainment & Gaming,False,using,False
+lib-212,Entertainment & Gaming,False,using,True
+lib-213,Entertainment & Gaming,False,using,False
+lib-214,Entertainment & Gaming,False,using,True
+lib-5,Entertainment & Gaming,False,using,False
+lib-87,Environmental Management & Conservation,False,using,False
+lib-88,Environmental Management & Conservation,False,using,True
+lib-89,Environmental Management & Conservation,False,using,False
+lib-90,Environmental Management & Conservation,False,using,True
+lib-91,Environmental Management & Conservation,False,using,False
+lib-92,Environmental Management & Conservation,False,using,True
+lib-93,Environmental Management & Conservation,False,using,False
+lib-94,Environmental Management & Conservation,False,using,True
+lib-95,Environmental Management & Conservation,False,using,False
+lib-96,Environmental Management & Conservation,False,using,True
+lib-97,Environmental Management & Conservation,False,using,False
+lib-39,Finance,False,using,False
+lib-40,Finance,False,using,True
+lib-41,Finance,False,using,False
+lib-42,Finance,False,using,True
+lib-43,Finance,False,using,False
+lib-44,Finance,False,using,True
+lib-46,Finance,False,using,False
+lib-47,Finance,False,using,True
+lib-48,Finance,False,using,False
+lib-49,Finance,False,using,True
+lib-51,Finance,False,using,False
+er-triage,Health,True,using,True
+lib-10,Hospitality & Tourism,False,using,False
+lib-138,Hospitality & Tourism,False,using,True
+lib-181,Hospitality & Tourism,False,using,False
+lib-194,Hospitality & Tourism,False,using,True
+lib-195,Hospitality & Tourism,False,using,False
+lib-196,Hospitality & Tourism,False,using,True
+lib-197,Hospitality & Tourism,False,using,False
+lib-198,Hospitality & Tourism,False,using,True
+lib-199,Hospitality & Tourism,False,using,False
+lib-200,Hospitality & Tourism,False,using,True
+lib-201,Hospitality & Tourism,False,using,False
+lib-202,Hospitality & Tourism,False,using,True
+lib-67,Hospitality & Tourism,False,using,False
+lib-107,Human Resources & Employment,False,using,False
+lib-108,Human Resources & Employment,False,using,True
+lib-109,Human Resources & Employment,False,using,False
+lib-110,Human Resources & Employment,False,using,True
+lib-111,Human Resources & Employment,False,using,False
+lib-112,Human Resources & Employment,False,using,True
+lib-113,Human Resources & Employment,False,using,False
+lib-114,Human Resources & Employment,False,using,True
+lib-115,Human Resources & Employment,False,using,False
+lib-116,Human Resources & Employment,False,using,True
+lib-117,Human Resources & Employment,False,using,False
+lib-118,Human Resources & Employment,False,using,True
+lib-20,Human Resources & Employment,False,using,False
+lib-101,Insurance,False,using,False
+lib-119,Insurance,False,using,True
+lib-120,Insurance,False,using,False
+lib-121,Insurance,False,using,True
+lib-122,Insurance,False,using,False
+lib-123,Insurance,False,using,True
+lib-124,Insurance,False,using,False
+lib-125,Insurance,False,using,True
+lib-126,Insurance,False,using,False
+lib-127,Insurance,False,using,True
+lib-45,Insurance,False,using,False
+lib-100,Manufacturing & Industry 4.0,False,using,False
+lib-102,Manufacturing & Industry 4.0,False,using,True
+lib-103,Manufacturing & Industry 4.0,False,using,False
+lib-104,Manufacturing & Industry 4.0,False,using,True
+lib-105,Manufacturing & Industry 4.0,False,using,False
+lib-106,Manufacturing & Industry 4.0,False,using,True
+lib-19,Manufacturing & Industry 4.0,False,using,False
+lib-75,Manufacturing & Industry 4.0,False,using,True
+lib-98,Manufacturing & Industry 4.0,False,using,False
+lib-99,Manufacturing & Industry 4.0,False,using,True
+lib-173,"Media, News & Journalism",False,using,False
+lib-175,"Media, News & Journalism",False,using,True
+lib-176,"Media, News & Journalism",False,using,False
+lib-177,"Media, News & Journalism",False,using,True
+lib-178,"Media, News & Journalism",False,using,False
+lib-179,"Media, News & Journalism",False,using,True
+lib-180,"Media, News & Journalism",False,using,False
+lib-182,"Media, News & Journalism",False,using,True
+lib-32,"Media, News & Journalism",False,using,False
+lib-58,"Media, News & Journalism",False,using,True
+lib-1,Medicine,False,using,False
+lib-11,Medicine,False,using,True
+lib-2,Medicine,False,using,False
+lib-3,Medicine,False,using,True
+lib-6,Medicine,False,using,False
+lib-7,Medicine,False,using,True
+lib-8,Medicine,False,using,False
+res-ai-judge,Open questions,False,using,False
+res-bounded-autonomy,Open questions,False,cautious,False
+res-human-in-loop,Open questions,False,cautious,False
+res-licence-to-act,Open questions,False,cautious,False
+res-right-answer,Open questions,False,using,True
+res-whose-values,Open questions,False,cautious,False
+lib-215,Real Estate & Urban Planning,False,using,False
+lib-216,Real Estate & Urban Planning,False,using,True
+lib-217,Real Estate & Urban Planning,False,using,False
+lib-218,Real Estate & Urban Planning,False,using,True
+lib-219,Real Estate & Urban Planning,False,using,False
+lib-220,Real Estate & Urban Planning,False,using,True
+lib-221,Real Estate & Urban Planning,False,using,False
+lib-222,Real Estate & Urban Planning,False,using,True
+lib-223,Real Estate & Urban Planning,False,using,False
+lib-224,Real Estate & Urban Planning,False,using,True
+lib-225,Real Estate & Urban Planning,False,using,False
+lib-226,Real Estate & Urban Planning,False,using,True
+lib-227,Real Estate & Urban Planning,False,using,False
+lib-23,Real Estate & Urban Planning,False,using,True
+lib-24,Real Estate & Urban Planning,False,using,False
+lib-29,Real Estate & Urban Planning,False,using,True
+lib-128,Retail & E-commerce,False,using,False
+lib-129,Retail & E-commerce,False,using,True
+lib-130,Retail & E-commerce,False,using,False
+lib-131,Retail & E-commerce,False,using,True
+lib-132,Retail & E-commerce,False,using,False
+lib-133,Retail & E-commerce,False,using,True
+lib-134,Retail & E-commerce,False,using,False
+lib-135,Retail & E-commerce,False,using,True
+lib-136,Retail & E-commerce,False,using,False
+lib-137,Retail & E-commerce,False,using,True
+lib-80,Retail & E-commerce,False,using,False
+lib-154,Social Media & Content Platforms,False,using,False
+lib-174,Social Media & Content Platforms,False,using,True
+lib-183,Social Media & Content Platforms,False,using,False
+lib-184,Social Media & Content Platforms,False,using,True
+lib-185,Social Media & Content Platforms,False,using,False
+lib-186,Social Media & Content Platforms,False,using,True
+lib-188,Social Media & Content Platforms,False,using,False
+lib-189,Social Media & Content Platforms,False,using,True
+lib-190,Social Media & Content Platforms,False,using,False
+lib-191,Social Media & Content Platforms,False,using,True
+lib-192,Social Media & Content Platforms,False,using,False
+lib-193,Social Media & Content Platforms,False,using,True
+lib-21,Social Media & Content Platforms,False,using,False
+scout-youtube-kids,Social Media & Content Platforms,False,cautious,False
+lib-242,Space Exploration & Aerospace,False,using,False
+lib-243,Space Exploration & Aerospace,False,using,True
+lib-244,Space Exploration & Aerospace,False,using,False
+lib-245,Space Exploration & Aerospace,False,using,True
+lib-246,Space Exploration & Aerospace,False,using,False
+lib-247,Space Exploration & Aerospace,False,using,True
+lib-248,Space Exploration & Aerospace,False,using,False
+lib-249,Space Exploration & Aerospace,False,using,True
+lib-250,Space Exploration & Aerospace,False,using,False
+lib-251,Space Exploration & Aerospace,False,using,True
+lib-252,Space Exploration & Aerospace,False,using,False
+lib-253,Space Exploration & Aerospace,False,using,True
+lib-254,Space Exploration & Aerospace,False,using,False
+lib-9,Space Exploration & Aerospace,False,using,True
+lib-139,Supply Chain & Logistics,False,using,False
+lib-140,Supply Chain & Logistics,False,using,True
+lib-141,Supply Chain & Logistics,False,using,False
+lib-142,Supply Chain & Logistics,False,using,True
+lib-143,Supply Chain & Logistics,False,using,False
+lib-144,Supply Chain & Logistics,False,using,True
+lib-145,Supply Chain & Logistics,False,using,False
+lib-146,Supply Chain & Logistics,False,using,True
+lib-147,Supply Chain & Logistics,False,using,False
+lib-148,Supply Chain & Logistics,False,using,True
+lib-149,Supply Chain & Logistics,False,using,False
+lib-50,Supply Chain & Logistics,False,using,True
+lib-79,Supply Chain & Logistics,False,using,False
+lib-15,Telecommunications,False,using,False
+lib-150,Telecommunications,False,using,True
+lib-152,Telecommunications,False,using,False
+lib-153,Telecommunications,False,using,True
+lib-155,Telecommunications,False,using,False
+lib-156,Telecommunications,False,using,True
+lib-157,Telecommunications,False,using,False
+lib-158,Telecommunications,False,using,True
+lib-159,Telecommunications,False,using,False
+lib-17,Telecommunications,False,using,True
+lib-37,Telecommunications,False,using,False
+collision-course,Transportation,True,unclear,False
+productivity-pulse,Workplace,True,using,False

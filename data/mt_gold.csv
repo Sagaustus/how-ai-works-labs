@@ -1,0 +1,1057 @@
+string_id,locale,language,source,draft,back_translation,similarity,engine,human
+556,ha,Hausa,English translation by your names here.,Fassarar Turanci ta sunayenku a nan.,,,facebook/nllb-200-distilled-600M,Fassarar Turanci ta sunayenku a nan.
+557,ha,Hausa,Russian,Rasha,,,facebook/nllb-200-distilled-600M,Rashanci (Russian)
+559,ha,Hausa,Export to Spyral,Aikin fitarwa zuwa Spyral,,,facebook/nllb-200-distilled-600M,Fitarwa zuwa Spyral
+560,ha,Hausa,a new Spyral Notebook from this tool and data,Wani sabon kwamfutar tafi-da-gidanka na Spyral daga wannan kayan aiki da bayanai,,,facebook/nllb-200-distilled-600M,Sabon Littafin Spyral daga wannan kayan aiki da bayanai
+563,ha,Hausa,JSON,JSON,,,facebook/nllb-200-distilled-600M,JSON
+566,ha,Hausa,Place,Wurin da ake yi,,,facebook/nllb-200-distilled-600M,Wuri
+567,ha,Hausa,Keyword,Kalmar da ta fi dacewa da ita ce keyword,,,facebook/nllb-200-distilled-600M,kalmar maɓalli
+571,ha,Hausa,title,title,,,facebook/nllb-200-distilled-600M,take
+572,ha,Hausa,author,marubucin,,,facebook/nllb-200-distilled-600M,marubuci
+574,ha,Hausa,Publication Date,Ranar Bugawa,,,facebook/nllb-200-distilled-600M,Ranar Bugawa
+576,ha,Hausa,Location,Location,,,facebook/nllb-200-distilled-600M,Wuri
+577,ha,Hausa,Keywords,Mahimman kalmomi,,,facebook/nllb-200-distilled-600M,Kalmomin maɓalli
+579,ha,Hausa,User-Defined Metadata,Mai amfani da aka bayyana metadata,,,facebook/nllb-200-distilled-600M,Bayanan Takarda da Mai Amfani Ya Sanya
+580,ha,Hausa,Additional Metadata,Ƙarin Metadata,,,facebook/nllb-200-distilled-600M,Ƙarin Bayanan Takarda
+581,ha,Hausa,Russian,Rasha,,,facebook/nllb-200-distilled-600M,Rashanci (Russian)
+582,ha,Hausa,limit,Ƙarfin iyaka,,,facebook/nllb-200-distilled-600M,iyaka
+584,ha,Hausa,branches,rassan da ke cikin rassan.,,,facebook/nllb-200-distilled-600M,rassa
+586,ha,Hausa,context,Yanayi na mahallin,,,facebook/nllb-200-distilled-600M,mahalli
+588,ha,Hausa,Portuguese,Yaren mutanen Portugal,,,facebook/nllb-200-distilled-600M,Harshen Potugis (Portuguese)
+590,ha,Hausa,HTML,HTML,,,facebook/nllb-200-distilled-600M,HTML
+591,ha,Hausa,relative frequency:,Yawan da ake yi:,,,facebook/nllb-200-distilled-600M,yawan fitowa bisa kaso:
+595,ha,Hausa,Edit,Shirya,,,facebook/nllb-200-distilled-600M,Gyara
+599,ha,Hausa,Confirm Remove,Tabbatar da Cirewar,,,facebook/nllb-200-distilled-600M,Tabbatar da Cirewa
+600,ha,Hausa,remove this block,Ka cire wannan toshe,,,facebook/nllb-200-distilled-600M,cire wannan sashin
+606,ha,Hausa,Code,Code,,,facebook/nllb-200-distilled-600M,Lambar
+609,ha,Hausa,HTML,HTML,,,facebook/nllb-200-distilled-600M,HTML
+611,ha,Hausa,JSON,JSON,,,facebook/nllb-200-distilled-600M,JSON
+612,ha,Hausa,Text,Rubutun da aka rubuta,,,facebook/nllb-200-distilled-600M,Rubutu
+613,ha,Hausa,TSV (tab-separated values),TSV (tab-separated values),,,facebook/nllb-200-distilled-600M,TSV (ƙimar da aka raba ta hanyar tab)
+614,ha,Hausa,XML,XML,,,facebook/nllb-200-distilled-600M,XML
+620,ha,Hausa,Autosave Available,Ana samun AutoSave Available,,,facebook/nllb-200-distilled-600M,Ana samun ajiyar atomatik
+626,ha,Hausa,Error,Kuskuren,,,facebook/nllb-200-distilled-600M,Kuskure
+636,ha,Hausa,Original JSON string,JSON na asali na asali,,,facebook/nllb-200-distilled-600M,Fasalin JSON na asali
+639,ha,Hausa,Correlation (r),Haɗin kai (r),,,facebook/nllb-200-distilled-600M,Dangantaka (r)
+641,ha,Hausa,(No results.),(Babu wani sakamako.),,,facebook/nllb-200-distilled-600M,(Ba a samu sakamako ba.)
+643,ha,Hausa,minimum coverage (%{0}),Ƙananan ɗaukar hoto (%{0}),,,facebook/nllb-200-distilled-600M,mafi ƙarancin yaɗuwa (%{0})
+644,ha,Hausa,Significance (p),Ma'ana (p),,,facebook/nllb-200-distilled-600M,Muhimmanci (p)
+646,ha,Hausa,Term 1,Lokacin 1,,,facebook/nllb-200-distilled-600M,Kalma 1
+648,ha,Hausa,Term 2,Lokacin 2,,,facebook/nllb-200-distilled-600M,Kalma 2
+650,ha,Hausa,Correlations,Haɗin kai,,,facebook/nllb-200-distilled-600M,Dangantakar Kalmomi
+652,ha,Hausa,Add Filter,Ƙara Filter,,,facebook/nllb-200-distilled-600M,Ƙara Tacewa
+654,ha,Hausa,Animate,Animate,,,facebook/nllb-200-distilled-600M,Motsa
+655,ha,Hausa,Animations,Animations,,,facebook/nllb-200-distilled-600M,Motsin Zane
+656,ha,Hausa,Speed,Saurin sa.,,,facebook/nllb-200-distilled-600M,Sauri
+657,ha,Hausa,Annotate,Annotate,,,facebook/nllb-200-distilled-600M,Rubuta Bayani
+663,ha,Hausa,authors','marubucin',,,facebook/nllb-200-distilled-600M,marubutan
+664,ha,Hausa,Base Layer,Layer L,,,facebook/nllb-200-distilled-600M,Taswirar Bango
+666,ha,Hausa,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Soke
+667,ha,Hausa,Cities,Cities,,,facebook/nllb-200-distilled-600M,Garuruwa
+668,ha,Hausa,maximum count,Ƙididdigar ƙidaya ta ƙarshe ta ƙarshe,,,facebook/nllb-200-distilled-600M,adadi mafi girma
+669,ha,Hausa,minimum occurrences,Ƙananan abubuwan da suka faru,,,facebook/nllb-200-distilled-600M,mafi ƙarancin fitowa
+670,ha,Hausa,minimum population,Ƙananan yawan jama'a,,,facebook/nllb-200-distilled-600M,mafi ƙarancin yawan jama'a
+671,ha,Hausa,Connections,Hanyoyin Haɗi,,,facebook/nllb-200-distilled-600M,Alaƙoƙi
+672,ha,Hausa,maximum count,Ƙididdigar ƙidaya ta ƙarshe ta ƙarshe,,,facebook/nllb-200-distilled-600M,adadi mafi girma
+673,ha,Hausa,minimum occurrences,Ƙananan abubuwan da suka faru,,,facebook/nllb-200-distilled-600M,mafi ƙarancin fitowa
+674,ha,Hausa,Display,Nuna,,,facebook/nllb-200-distilled-600M,Nuna
+676,ha,Hausa,Edit Annotation,Shirya Bayani,,,facebook/nllb-200-distilled-600M,Gyara Bayani
+678,ha,Hausa,Select Alternative Location,Zaɓi wani wuri mai kyau,,,facebook/nllb-200-distilled-600M,Zaɓi Wani Wuri
+680,ha,Hausa,No locations found.,Babu wurare da aka samu.,,,facebook/nllb-200-distilled-600M,Ba a sami wurare ba.
+684,ha,Hausa,Filter,Filter,,,facebook/nllb-200-distilled-600M,Tacewa
+687,ha,Hausa,keywords',keywords',,,facebook/nllb-200-distilled-600M,kalmomin maɓallin
+688,ha,Hausa,Map,Taswirar,,,facebook/nllb-200-distilled-600M,Taswira
+690,ha,Hausa,Mercator (WGS84),Mercator (WGS84),,,facebook/nllb-200-distilled-600M,Mercator (WGS84)
+691,ha,Hausa,milliseconds per animation,Milliseconds a kowane zane mai rai,,,facebook/nllb-200-distilled-600M,milisakan a kowane motsi
+694,ha,Hausa,Occurrences,Abubuwan da suka faru,,,facebook/nllb-200-distilled-600M,Fitowa
+695,ha,Hausa,Open in Voyant,Budewa a Voyant,,,facebook/nllb-200-distilled-600M,Buɗe a Voyant
+696,ha,Hausa,Open Street Map,Open Street Map,,,facebook/nllb-200-distilled-600M,Bude Taswirar Titin
+697,ha,Hausa,Projection,Tsinkaya,,,facebook/nllb-200-distilled-600M,Tsarin Taswira
+698,ha,Hausa,Determine map projection,Ka ƙayyade yadda ake nuna taswirar taswira,,,facebook/nllb-200-distilled-600M,Ƙayyade tsarin taswira
+699,ha,Hausa,years',Shekaru da yawa ',,,facebook/nllb-200-distilled-600M,shekarun
+700,ha,Hausa,Remove Location,Ka cire wuri,,,facebook/nllb-200-distilled-600M,Cire Wurin
+704,ha,Hausa,DreamScape,DreamScape,,,facebook/nllb-200-distilled-600M,Taswirar Wurare (DreamScape)
+705,ha,Hausa,titles,titles,,,facebook/nllb-200-distilled-600M,take-take
+706,ha,Hausa,View Connection Occurrences,Duba abubuwan da suka faru na haɗin kai,,,facebook/nllb-200-distilled-600M,Duba Fitowar Alaƙoƙi
+707,ha,Hausa,View Occurrences,Duba abubuwan da suka faru,,,facebook/nllb-200-distilled-600M,Duba Fitowa
+709,ha,Hausa,Stamen watercolor (Default),Ruwa mai ruwan 'ya'yan itace (Default),,,facebook/nllb-200-distilled-600M,Stamen Zanen Ruwan Launi (Na Asali)
+710,ha,Hausa,Web Mercator (Default),Web Mercator (Ainihin),,,facebook/nllb-200-distilled-600M,Web Mercator (Na Asali)
+711,ha,Hausa,WMS 4326,WMS 4326,,,facebook/nllb-200-distilled-600M,WMS 4326
+712,ha,Hausa,Analyzing,Nazarin,,,facebook/nllb-200-distilled-600M,Ana Nazari
+713,ha,Hausa,Input,Input,,,facebook/nllb-200-distilled-600M,Shigarwa
+714,ha,Hausa,Iterations,Iterations,,,facebook/nllb-200-distilled-600M,Maimaitawa
+715,ha,Hausa,Options,Zaɓuɓɓuka,,,facebook/nllb-200-distilled-600M,Zaɓuɓɓuka
+719,ha,Hausa,Reload,Reload,,,facebook/nllb-200-distilled-600M,Sake lodawa
+720,ha,Hausa,t-SNE,t-SNE,,,facebook/nllb-200-distilled-600M,t-SNE
+721,ha,Hausa,No next document.,Babu takaddun gaba.,,,facebook/nllb-200-distilled-600M,Babu takarda ta gaba.
+722,ha,Hausa,No previous document.,Babu takardun da suka gabata.,,,facebook/nllb-200-distilled-600M,Babu takarda ta baya.
+723,ha,Hausa,In Docs,A cikin takardu,,,facebook/nllb-200-distilled-600M,A Cikin Takardu
+724,ha,Hausa,Reset,Sake saitawa,,,facebook/nllb-200-distilled-600M,Sake Saita
+725,ha,Hausa,tf-idf,tf-idf,,,facebook/nllb-200-distilled-600M,tf-idf
+727,ha,Hausa,Toggle term labels,Toggle labels,,,facebook/nllb-200-distilled-600M,Nuna/ɓoye lakabobin kalmomi
+728,ha,Hausa,Area chart,Shafin yanki na yanki,,,facebook/nllb-200-distilled-600M,Zanen yanki
+729,ha,Hausa,Columns chart,Shafin ginshiƙai na ginshiƙai,,,facebook/nllb-200-distilled-600M,Zanen ginshiƙai
+730,ha,Hausa,Line chart,Shafin layi na layi,,,facebook/nllb-200-distilled-600M,Zanen Layi
+731,ha,Hausa,Stacked bar chart,An tara jadawalin sanduna masu yawa,,,facebook/nllb-200-distilled-600M,Zanen Ginshiƙai Masu Hawa Juna
+732,ha,Hausa,Line and stacked bar chart,Layin da kuma layi na layi na layi,,,facebook/nllb-200-distilled-600M,Zane na Layi da Bar mai Taruwa
+733,ha,Hausa,Area,Yankin da ake kira Area.,,,facebook/nllb-200-distilled-600M,Yanki
+734,ha,Hausa,Columns,Ginshiƙai,,,facebook/nllb-200-distilled-600M,Ginshiƙai
+735,ha,Hausa,Line + Stacked Bar,Layin + Layin Layin + Layin Layin,,,facebook/nllb-200-distilled-600M,Layi + Bar mai Taruwa
+736,ha,Hausa,Corpus (Documents),Jiki (Documents),,,facebook/nllb-200-distilled-600M,Tarin rubutu (Takardu)
+737,ha,Hausa,Double-click to drilldown.,Danna sau biyu don saukewa.,,,facebook/nllb-200-distilled-600M,Danna sau biyu don shiga ciki.
+738,ha,Hausa,Display,Nuna,,,facebook/nllb-200-distilled-600M,Nuna
+739,ha,Hausa,Document,Takaddun  Document,,,facebook/nllb-200-distilled-600M,Takarda
+740,ha,Hausa,View the distribution of all current terms within this document.,Duba rarraba dukkan sharuɗɗan da ke gudana a cikin wannan takaddar.,,,facebook/nllb-200-distilled-600M,Duba rarraba duk kalmomin da ke cikin wannan takarda.
+741,ha,Hausa,Terms,Sharuɗɗa,,,facebook/nllb-200-distilled-600M,Kalmomi
+742,ha,Hausa,View the distribution of this term within all documents.,Duba rarraba wannan kalmar a cikin duk takardu.,,,facebook/nllb-200-distilled-600M,Duba rarraba wannan kalma a cikin duk takardun.
+743,ha,Hausa,Show Labels,Labaran Lab,,,facebook/nllb-200-distilled-600M,Nuna lakabobi
+744,ha,Hausa,Line,Layin layi,,,facebook/nllb-200-distilled-600M,Layi
+745,ha,Hausa,No Results,Babu Sakamakon,,,facebook/nllb-200-distilled-600M,Babu Sakamako
+747,ha,Hausa,Relative Frequencies,Relative Frequencies,,,facebook/nllb-200-distilled-600M,Yawan Fitowa bisa Kaso
+748,ha,Hausa,Reset,Sake saitawa,,,facebook/nllb-200-distilled-600M,Sake Saita
+749,ha,Hausa,Reset to initial view.,Sake saitawa zuwa kallon farko.,,,facebook/nllb-200-distilled-600M,Sake saita zuwa ga ganin farko.
+750,ha,Hausa,segment:,Sashin:,,,facebook/nllb-200-distilled-600M,sashi:
+751,ha,Hausa,Document Segments,Sashen Takardun shaida,,,facebook/nllb-200-distilled-600M,Sassan Takarda
+753,ha,Hausa,Click to toggle the visibility of this series.,Danna don canza ganuwar wannan jerin.,,,facebook/nllb-200-distilled-600M,Danna don canza bayyanar wannan jerin.
+754,ha,Hausa,from text,Daga rubutu,,,facebook/nllb-200-distilled-600M,daga rubutu
+755,ha,Hausa,Script Editor,Editan rubutun,,,facebook/nllb-200-distilled-600M,Mai Gyara Rubutun Umarni
+757,ha,Hausa,send,aika,,,facebook/nllb-200-distilled-600M,aika
+758,ha,Hausa,Veliza,Veliza,,,facebook/nllb-200-distilled-600M,Veliza
+764,ha,Hausa,Visible,Bayyanawa,,,facebook/nllb-200-distilled-600M,A Bayyane
+765,ha,Hausa,Charge Distance,Tsawon caji,,,facebook/nllb-200-distilled-600M,Nisan Caji
+766,ha,Hausa,Charge Strength,Ƙarfin caji,,,facebook/nllb-200-distilled-600M,Ƙarfin Caji
+767,ha,Hausa,Fetch Delay,Fetch Delay,,,facebook/nllb-200-distilled-600M,Jinkirin Kawowa
+769,ha,Hausa,Start,Farawa,,,facebook/nllb-200-distilled-600M,Fara
+770,ha,Hausa,Stop,Ka daina!,,,facebook/nllb-200-distilled-600M,Dakatar
+772,ha,Hausa,Wall of Words,Ginin Kalmomi,,,facebook/nllb-200-distilled-600M,Bangon Kalmomi
+773,ha,Hausa,Transition Speed,Saurin sauyawa na sauyawa,,,facebook/nllb-200-distilled-600M,Saurin Sauyawa
+775,ha,Hausa,Y Strength,Y Ƙarfi,,,facebook/nllb-200-distilled-600M,Ƙarfin Layin Y
+777,ha,Hausa,Export All,Dukkanin fitarwa,,,facebook/nllb-200-distilled-600M,Fitar da Duka
+781,ha,Hausa,Loading…,Loading...,,,facebook/nllb-200-distilled-600M,Ana Lodawa…
+782,ha,Hausa,scaling ({0}),Scaling ({0}),,,facebook/nllb-200-distilled-600M,ma’auni ({0})
+783,ha,Hausa,Categories,Categories,,,facebook/nllb-200-distilled-600M,Rukunoni
+784,ha,Hausa,Edit,Shirya,,,facebook/nllb-200-distilled-600M,Gyara
+785,ha,Hausa,Collocates:,Masu yin amfani da su:,,,facebook/nllb-200-distilled-600M,Kalmomin maƙwabta:
+786,ha,Hausa,Correlations:,Haɗin kai:,,,facebook/nllb-200-distilled-600M,Alaƙoƙi:
+787,ha,Hausa,Distribution:,Raba:,,,facebook/nllb-200-distilled-600M,Yaɗuwa:
+788,ha,Hausa,Items,Abubuwan da ke ciki,,,facebook/nllb-200-distilled-600M,Abubuwa
+789,ha,Hausa,Loading...,Loading...,,,facebook/nllb-200-distilled-600M,Ana lodawa...
+790,ha,Hausa,Phrases:,Fassara:,,,facebook/nllb-200-distilled-600M,Haɗaɗɗun kalmomi:
+791,ha,Hausa,Corpus Term Summary:,Karatun Bayani na Yarjejeniyar:,,,facebook/nllb-200-distilled-600M,Taƙaitawar kalma a tarin rubutu:
+792,ha,Hausa,Error,Kuskuren,,,facebook/nllb-200-distilled-600M,Kuskure
+794,ha,Hausa,Finished,An gama shi,,,facebook/nllb-200-distilled-600M,An kammala
+795,ha,Hausa,Launching…,Fitar da...,,,facebook/nllb-200-distilled-600M,Ana ƙaddamarwa…
+797,ha,Hausa,Progress,Ci gaba,,,facebook/nllb-200-distilled-600M,Ci gaba
+798,ha,Hausa,Working…,Aiki...,,,facebook/nllb-200-distilled-600M,Ana aiki…
+799,ha,Hausa,Text Language,Harshe na rubutu,,,facebook/nllb-200-distilled-600M,Harshen rubutu
+800,ha,Hausa,Processing,Tsarin aiki,,,facebook/nllb-200-distilled-600M,Sarrafawa
+801,ha,Hausa,Tibetan,Tibet,,,facebook/nllb-200-distilled-600M,Harshen Tibet	(Tibetan)
+804,ha,Hausa,Ancient Greek,Tsohon Girkanci,,,facebook/nllb-200-distilled-600M,Tsohon Girkanci (Ancient Greek)
+805,ha,Hausa,Latin,Latin,,,facebook/nllb-200-distilled-600M,Harshen Latin
+806,ha,Hausa,Terms,Sharuɗɗa,,,facebook/nllb-200-distilled-600M,Kalmomi
+808,ha,Hausa,Context,Mataki  Context,,,facebook/nllb-200-distilled-600M,Mahalli
+809,ha,Hausa,Distinct Terms,Sharuɗɗa masu banbanci,,,facebook/nllb-200-distilled-600M,Kalmomi Masu Bambanci
+810,ha,Hausa,Terms,Sharuɗɗa,,,facebook/nllb-200-distilled-600M,Kalmomi
+814,ha,Hausa,Top Terms,Babban Sharuɗɗan,,,facebook/nllb-200-distilled-600M,Kalmomi Mafi Fitowa
+815,ha,Hausa,omit from,Ka bar daga,,,facebook/nllb-200-distilled-600M,a cire daga
+816,ha,Hausa,omit from after,Ka bar daga bayan,,,facebook/nllb-200-distilled-600M,a cire daga bayan
+817,ha,Hausa,omit until,Ka bar har sai ka sauke,,,facebook/nllb-200-distilled-600M,a cire har zuwa
+818,ha,Hausa,omit until after,Ka bar har sai bayan,,,facebook/nllb-200-distilled-600M,a cire har bayan
+819,ha,Hausa,Text,Rubutun da aka rubuta,,,facebook/nllb-200-distilled-600M,Rubutu
+821,ha,Hausa,Unable to recognize a valid data type for this corpus: ,Ba za a iya gane wani nau'in bayanan da ya dace ba don wannan tarin:,,,facebook/nllb-200-distilled-600M,Ba a iya gane nau'in bayanai mai inganci na wannan tarin rubutu ba:
+822,ha,Hausa,No corpus ID or input specified.,Babu takamaiman ID ko shigar da aka ƙayyade.,,,facebook/nllb-200-distilled-600M,Babu ID na tarin rubutu ko shigarwa da aka ƙayyade.
+825,ha,Hausa,Iterations,Iterations,,,facebook/nllb-200-distilled-600M,Maimaitawa
+827,ha,Hausa,Loading documents…,Ana loda takardun...,,,facebook/nllb-200-distilled-600M,Ana loda takardu…
+828,ha,Hausa,Loading stopwords…,Loading stopwords...,,,facebook/nllb-200-distilled-600M,Ana Loda Kalmomin Tsallakewa…
+829,ha,Hausa,Topics,Batutuwa,,,facebook/nllb-200-distilled-600M,Jigogi
+831,ha,Hausa,Parsing documents…,Ana nazarin takardun bincike...,,,facebook/nllb-200-distilled-600M,Ana nazarin takardu...
+832,ha,Hausa,Terms/Doc,Terms/Doc,,,facebook/nllb-200-distilled-600M,Kalmomi/Takarda
+835,ha,Hausa,run {0} iterations,{0} sakewa suna gudana,,,facebook/nllb-200-distilled-600M,gudanar da maimaitawa sau {0}
+837,ha,Hausa,Performing topic modelling.,Yin aikin samfurin batun.,Doing the sample work of the subject.,0.4962109923362732,facebook/nllb-200-distilled-600M,Ana Gano Jigogi
+838,ha,Hausa,Running {0} iterations.,Gudun sake dubawa.,,,facebook/nllb-200-distilled-600M,Ana Gudanar da maimaitawa na {0}.
+839,ha,Hausa,Scores,Scores,,,facebook/nllb-200-distilled-600M,Maki
+841,ha,Hausa,Search,Bincike,,,facebook/nllb-200-distilled-600M,Nema
+843,ha,Hausa,Topics,Batutuwa,,,facebook/nllb-200-distilled-600M,Jigogi
+844,ha,Hausa,Topic,Jigo Topic,,,facebook/nllb-200-distilled-600M,Jigo
+846,ha,Hausa,({0} iterations done),({0} iterations done),,,facebook/nllb-200-distilled-600M,({0} an yi maimaitawa sau)
+847,ha,Hausa,rotate clockwise,Juya a cikin agogon agogon,,,facebook/nllb-200-distilled-600M,juya bisa hannun agogo
+849,ha,Hausa,Corpus,Corpus,,,facebook/nllb-200-distilled-600M,Tarin rubutu
+851,ha,Hausa,Corpus Title,Sunan jikin mutum,,,facebook/nllb-200-distilled-600M,Sunan Tarin Rubutu
+854,ha,Hausa,Average Words Per Sentence:,Matsakaicin Kalmomi a kowace jumla:,,,facebook/nllb-200-distilled-600M,Matsakaicin kalmomi a kowace jimla:
+855,ha,Hausa,Whitespace Only,Whitespace kawai,,,facebook/nllb-200-distilled-600M,Tazara kawai
+857,ha,Hausa,Help and options are available!,Akwai taimako da zaɓuɓɓuka a wurin!,,,facebook/nllb-200-distilled-600M,Taimako da zaɓuɓɓuka suna samuwa!
+858,ha,Hausa,Add,Ƙara Ƙ,,,facebook/nllb-200-distilled-600M,Ƙara
+859,ha,Hausa,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Soke
+860,ha,Hausa,Clear,A bayyane yake,,,facebook/nllb-200-distilled-600M,Goge
+862,ha,Hausa,Palette,Palette,,,facebook/nllb-200-distilled-600M,Tarin Launuka
+863,ha,Hausa,Palette Editor,Editan Fata mai launi,,,facebook/nllb-200-distilled-600M,Mai Gyara Tarin Launuka
+864,ha,Hausa,Remove,Ka cire,,,facebook/nllb-200-distilled-600M,Cire
+865,ha,Hausa,Save New Palette,Ajiye sabon Palette,,,facebook/nllb-200-distilled-600M,Adana Sabon Kayan Launi
+866,ha,Hausa,Failed to get document terms for Trends.,Ba a samu takardun takardun da ke nuna Trends ba.,,,facebook/nllb-200-distilled-600M,An kasa samun kalmomin takarda na Trends.
+867,ha,Hausa,Arabic,Larabci,,,facebook/nllb-200-distilled-600M,Larabci
+868,ha,Hausa,Auto-Detect (recommended),Auto-Detect (ana ba da shawarar),,,facebook/nllb-200-distilled-600M,Gano kai tsaye (an ba da shawara)
+874,ha,Hausa,Persian,Farisa,,,facebook/nllb-200-distilled-600M,Farisanci (Persian)
+875,ha,Hausa,French,Faransanci,,,facebook/nllb-200-distilled-600M,Faransanci (French)
+876,ha,Hausa,Gujarati,Gujarati,,,facebook/nllb-200-distilled-600M,Harshen Gujarati
+877,ha,Hausa,Hebrew,Ibrananci,,,facebook/nllb-200-distilled-600M,Ibrananci (Hebrew)
+878,ha,Hausa,Croatian,Croatian  Croatia,,,facebook/nllb-200-distilled-600M,Yaren Croatia
+879,ha,Hausa,Italian,Italiyanci Italian,,,facebook/nllb-200-distilled-600M,Italiyanci (Italian)
+880,ha,Hausa,Japanese,Japan,,,facebook/nllb-200-distilled-600M,Jafananci (Japan)
+881,ha,Hausa,Language Interface Options,Zaɓuɓɓukan Harshe na Harshe na Harshe,,,facebook/nllb-200-distilled-600M,Zaɓuɓɓukan Harshen Fuskar Aiki
+882,ha,Hausa,Romanian,Romanian,,,facebook/nllb-200-distilled-600M,Romaniyanci (Romanian)
+883,ha,Hausa,Slovenian,Slovenian,,,facebook/nllb-200-distilled-600M,Harshen Sulobeniya (Slovenian)
+884,ha,Hausa,Serbian,Serbian,,,facebook/nllb-200-distilled-600M,Harshen Sabiya (Serbian)
+886,ha,Hausa,Download,Download,,,facebook/nllb-200-distilled-600M,Sauke
+887,ha,Hausa,New Voyant Corpus,Sabuwar Voyant Corpus,,,facebook/nllb-200-distilled-600M,Sabon Tarin Rubutu na Voyant
+888,ha,Hausa,Download,Download,,,facebook/nllb-200-distilled-600M,Sauke
+890,ha,Hausa,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Soke
+893,ha,Hausa,Edit List,Shirya Jerin,,,facebook/nllb-200-distilled-600M,Gyara Jeri
+894,ha,Hausa,List:,Jerin:,,,facebook/nllb-200-distilled-600M,Jeri:
+895,ha,Hausa,New User-Defined List,Sabon Jerin Mai Amfani da Mai amfani,,,facebook/nllb-200-distilled-600M,Sabon Jerin da Mai Amfani Ya Ayyana
+896,ha,Hausa,None,Babu wani,,,facebook/nllb-200-distilled-600M,Babu
+897,ha,Hausa,Save,Ajiye,,,facebook/nllb-200-distilled-600M,Adana
+899,ha,Hausa,Created,An halicce shi,,,facebook/nllb-200-distilled-600M,An ƙirƙira
+900,ha,Hausa,No Text Provided,Babu Rubutun da aka Bayar,,,facebook/nllb-200-distilled-600M,Babu Rubutu da aka bayar
+901,ha,Hausa,Open,Open,,,facebook/nllb-200-distilled-600M,Buɗe
+902,ha,Hausa,Open an Existing Corpus,Bude wani Corpus da ya wanzu,,,facebook/nllb-200-distilled-600M,Bude Tarin Rubutu da Ake Da Shi
+903,ha,Hausa,Please provide text in the text box (or choose open or upload).,Da fatan za a ba da rubutu a cikin akwatin rubutu (ko zaɓi buɗe ko loda).,,,facebook/nllb-200-distilled-600M,Da fatan za ka ba da rubutu a cikin akwatin rubutu (ko zaɓi buɗe ko ɗauka).
+904,ha,Hausa,Please be sure to select a corpus.,Don Allah a tabbata ka zaɓi wani corpus.,,,facebook/nllb-200-distilled-600M,Don Allah ka tabbatar ka zaɓi wani corpus.
+905,ha,Hausa,Select an existing corpus,Zaɓi wani corpus mai wanzu,,,facebook/nllb-200-distilled-600M,Zaɓi tarin rubutun da yake akwai
+906,ha,Hausa,Upload,Upload,,,facebook/nllb-200-distilled-600M,Loda
+908,ha,Hausa,Choose a corpus,Zaɓi wani corpus,,,facebook/nllb-200-distilled-600M,Zaɓi tarin rubutu
+909,ha,Hausa,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Soke
+910,ha,Hausa,Remove this facet.,Ka cire wannan bangaren.,,,facebook/nllb-200-distilled-600M,Cire wannan fasalin.
+912,ha,Hausa,Select,Zaɓi,,,facebook/nllb-200-distilled-600M,Zaɓi
+913,ha,Hausa,Select Facet,Zaɓi Facet,,,facebook/nllb-200-distilled-600M,Zaɓi Fasali
+915,ha,Hausa,Add,Ƙara Ƙ,,,facebook/nllb-200-distilled-600M,Ƙara
+917,ha,Hausa,cancel,soke cancel,,,facebook/nllb-200-distilled-600M,soke
+918,ha,Hausa,Clear,A bayyane yake,,,facebook/nllb-200-distilled-600M,Goge
+920,ha,Hausa,Edit Magnet,Shirya Magnet,,,facebook/nllb-200-distilled-600M,Gyara Maganadisu
+922,ha,Hausa,labels,labels,,,facebook/nllb-200-distilled-600M,alamomi
+924,ha,Hausa,remove,cire,,,facebook/nllb-200-distilled-600M,cire
+925,ha,Hausa,Mandala,Mandala,,,facebook/nllb-200-distilled-600M,Mandala
+926,ha,Hausa,update,sabuntawa,,,facebook/nllb-200-distilled-600M,sabuntan
+927,ha,Hausa,minimum frequency,Mafi ƙarancin mita,,,facebook/nllb-200-distilled-600M,mafi ƙarancin yawan fitowa
+929,ha,Hausa,filter,"Kafin ka yi amfani da wannan hanyar, ka yi amfani da wannan hanyar don yin amfani da matattarar matattara.",,,facebook/nllb-200-distilled-600M,tacewa
+932,ha,Hausa,speed,saurin sa,,,facebook/nllb-200-distilled-600M,sauri
+934,ha,Hausa,TextualArc,"A cikin rubutun, akwai rubutun da aka rubuta.",,,facebook/nllb-200-distilled-600M,Bakan Rubutu (TextualArc)
+937,ha,Hausa,sound,Sautin sauti  sound sound,,,facebook/nllb-200-distilled-600M,sauti
+938,ha,Hausa,Toggles the sound.,Toggles da sauti.,,,facebook/nllb-200-distilled-600M,Yana kunna ko kashe sauti.
+939,ha,Hausa,speed,saurin sa,,,facebook/nllb-200-distilled-600M,sauri
+942,ha,Hausa,sound,Sautin sauti  sound sound,,,facebook/nllb-200-distilled-600M,sauti
+943,ha,Hausa,Toggles the sound.,Toggles da sauti.,,,facebook/nllb-200-distilled-600M,Yana kunna ko kashe sauti.
+945,ha,Hausa,Loading terms…,Sharuɗɗan loading...,,,facebook/nllb-200-distilled-600M,Ana loda kalmomi…
+946,ha,Hausa,MicroSearch,MicroSearch,,,facebook/nllb-200-distilled-600M,Ƙananan Bincike
+952,ha,Hausa,about a day ago,game da wata rana da ta gabata,,,facebook/nllb-200-distilled-600M,kimanin kwana ɗaya da ya wuce
+953,ha,Hausa,about {count} days ago,game da {count} kwanaki da suka wuce,,,facebook/nllb-200-distilled-600M,kimanin {count} kwanaki da suka wuce
+954,ha,Hausa,Failed attempt to create a Corpus.,Ƙoƙarin da aka yi na ƙirƙirar Corpus ya gaza.,,,facebook/nllb-200-distilled-600M,Ƙoƙarin da aka yi na ƙirƙirar Corpus ya gaza.
+955,ha,Hausa,has 1 document,Yana da takarda 1,,,facebook/nllb-200-distilled-600M,yana da takarda 1
+956,ha,Hausa,has {count} documents,yana da {count} takardun,,,facebook/nllb-200-distilled-600M,yana da takardu {count}
+957,ha,Hausa,about an hour ago,kimanin awa daya da suka wuce,,,facebook/nllb-200-distilled-600M,kimanin awa ɗaya da ta wuce
+958,ha,Hausa,about {count} hours ago,game da {count} hours ago,,,facebook/nllb-200-distilled-600M,kimanin awanni {count} da suka wuce
+959,ha,Hausa,is empty,yana da komai,,,facebook/nllb-200-distilled-600M,babu komai
+960,ha,Hausa,about a minute ago,kimanin minti daya da suka wuce,,,facebook/nllb-200-distilled-600M,kimanin minti ɗaya da ya wuce
+961,ha,Hausa,about {count} minutes ago,game da {count} minti da suka wuce,,,facebook/nllb-200-distilled-600M,kimanin mintuna {count} da suka wuce
+962,ha,Hausa,about a month ago,kimanin wata daya da suka wuce,,,facebook/nllb-200-distilled-600M,kimanin wata daya da ta wuce
+963,ha,Hausa,about {count} months ago,game da {count} watanni da suka wuce,,,facebook/nllb-200-distilled-600M,kimanin watanni {count} da suka wuce
+964,ha,Hausa,now,Yanzu,,,facebook/nllb-200-distilled-600M,yanzu
+965,ha,Hausa,about a second ago,game da wani na biyu da suka wuce,,,facebook/nllb-200-distilled-600M,kusan daƙiƙa ɗaya da ta wuce
+966,ha,Hausa,{count} seconds ago,{count} seconds ago,,,facebook/nllb-200-distilled-600M,daƙiƙoƙi {count} da suka wuce
+967,ha,Hausa,This corpus,Wannan jikin ya kasance mai girma.,,,facebook/nllb-200-distilled-600M,Wannan tarin rubutu
+969,ha,Hausa,about a year ago,kimanin shekara guda da ta gabata,,,facebook/nllb-200-distilled-600M,kusan shekara ɗaya da ta wuce
+970,ha,Hausa,about {count} years ago,game da {count} shekaru da suka wuce,,,facebook/nllb-200-distilled-600M,kimanin shekaru {count} da suka wuce
+971,ha,Hausa,Clear,A bayyane yake,,,facebook/nllb-200-distilled-600M,Goge
+973,ha,Hausa,Find Term,Nemo Kalmar,,,facebook/nllb-200-distilled-600M,Nemo kalma
+976,ha,Hausa,Hide Term,Hide Term,,,facebook/nllb-200-distilled-600M,Ɓoye Kalma
+977,ha,Hausa,Options,Zaɓuɓɓuka,,,facebook/nllb-200-distilled-600M,Zaɓuɓɓuka
+978,ha,Hausa,Remove Term,Ka cire kalmar,,,facebook/nllb-200-distilled-600M,Cire kalma
+980,ha,Hausa,Show Term,Nuna Term,,,facebook/nllb-200-distilled-600M,Nuna kalma
+981,ha,Hausa,Bubblelines,Bubblelines,,,facebook/nllb-200-distilled-600M,Layukan kumfa
+983,ha,Hausa,Visualization,Bayyanar hoto,,,facebook/nllb-200-distilled-600M,Nunawa
+987,ha,Hausa,Export,Fitar da kayayyaki,,,facebook/nllb-200-distilled-600M,Fitar
+990,ha,Hausa,Authors,Masu rubutun suna da kyau.,The writers are good at writing.,0.4364493489265442,facebook/nllb-200-distilled-600M,Marubuta
+991,ha,Hausa,Keywords,Mahimman kalmomi,,,facebook/nllb-200-distilled-600M,Kalmomin maɓalli
+992,ha,Hausa,Languages,Harsuna,,,facebook/nllb-200-distilled-600M,Harsuna
+993,ha,Hausa,Publication Dates,Ranar Bugawa,,,facebook/nllb-200-distilled-600M,Ranakun Bugawa
+995,ha,Hausa,Publication Locations,Wuraren da aka buga,,,facebook/nllb-200-distilled-600M,Wuraren Bugawa
+1006,ha,Hausa,Max terms,Matsakaicin sharuddan,,,facebook/nllb-200-distilled-600M,Iyakar kalmomi
+1007,ha,Hausa,Options,Zaɓuɓɓuka,,,facebook/nllb-200-distilled-600M,Zaɓuɓɓuka
+1008,ha,Hausa,Scale,Scale,,,facebook/nllb-200-distilled-600M,Ma'auni
+1009,ha,Hausa,Cirrus,Cirrus,,,facebook/nllb-200-distilled-600M,Gajimaren Kalmomi
+1010,ha,Hausa,Show,Nuna,,,facebook/nllb-200-distilled-600M,Nuna
+1011,ha,Hausa,Terms,Sharuɗɗa,,,facebook/nllb-200-distilled-600M,Kalmomi
+1012,ha,Hausa,Cleaning,Tsabtace,,,facebook/nllb-200-distilled-600M,Tsaftacewa
+1013,ha,Hausa,Clear,A bayyane yake,,,facebook/nllb-200-distilled-600M,Goge
+1014,ha,Hausa,Context,Mataki  Context,,,facebook/nllb-200-distilled-600M,Mahalli
+1020,ha,Hausa,context,Yanayi na mahallin,,,facebook/nllb-200-distilled-600M,mahalli
+1021,ha,Hausa,corpus,Corpus,,,facebook/nllb-200-distilled-600M,tarin rubutu
+1022,ha,Hausa,Reset to corpus mode (contexts from all documents).,Sake saitawa zuwa yanayin corpus (matakan daga duk takardu).,,,facebook/nllb-200-distilled-600M,Sake saita zuwa yanayin tarin rubutu (mahallai daga duk takardu).
+1023,ha,Hausa,Document,Takaddun  Document,,,facebook/nllb-200-distilled-600M,Takarda
+1025,ha,Hausa,No matching results.,Babu sakamakon da ya dace.,,,facebook/nllb-200-distilled-600M,Babu sakamako da ya dace.
+1026,ha,Hausa,expand,Ƙaddamar da ƙaruwa expand expand,,,facebook/nllb-200-distilled-600M,faɗaɗa
+1028,ha,Hausa,Left,A hagu,,,facebook/nllb-200-distilled-600M,Hagu
+1030,ha,Hausa,This is a limited access corpus and this tool’s functionality is restricted.,Wannan wani tsari ne mai iyakanceccen damar shiga kuma an iyakance aikin wannan kayan aikin.,,,facebook/nllb-200-distilled-600M,"Wannan tarin rubutu ne da aka taƙaita damar shiga cikinsa, kuma aikin wannan kayan aiki yana da iyaka."
+1031,ha,Hausa,Position,Matsayi,,,facebook/nllb-200-distilled-600M,Matsayi
+1032,ha,Hausa,The position of the keyword within the document.,Matsayin maɓallin kewayawa a cikin takaddar.,,,facebook/nllb-200-distilled-600M,Matsayin kalmar maɓalli a cikin takardar.
+1033,ha,Hausa,Right,Dama,,,facebook/nllb-200-distilled-600M,Dama
+1034,ha,Hausa,Context to the right of the keyword.,Yanayi a hannun dama na kalmar maɓalli.,,,facebook/nllb-200-distilled-600M,Mahalli a daman kalmar maɓalli.
+1037,ha,Hausa,context,Yanayi na mahallin,,,facebook/nllb-200-distilled-600M,mahalli
+1039,ha,Hausa,Count (context),Count (mataki),,,facebook/nllb-200-distilled-600M,Adadi (mahalli)
+1042,ha,Hausa,No matching results.,Babu sakamakon da ya dace.,,,facebook/nllb-200-distilled-600M,Babu sakamako da ya dace.
+1044,ha,Hausa,{count},{count},,,facebook/nllb-200-distilled-600M,{count}
+1049,ha,Hausa,Collocates,Collocates,,,facebook/nllb-200-distilled-600M,Kalmomin da ke Tare
+1050,ha,Hausa,limited (non-consumptive),iyakance (ba mai amfani ba),,,facebook/nllb-200-distilled-600M,mai iyaka (nazari kawai)
+1051,ha,Hausa,none,Babu wani,,,facebook/nllb-200-distilled-600M,babu
+1056,ha,Hausa,access code,Lambar shiga ta hanyar shiga code,,,facebook/nllb-200-distilled-600M,lambar shiga
+1057,ha,Hausa,admin code,Lambar admin code,,,facebook/nllb-200-distilled-600M,lambar mai gudanarwa
+1059,ha,Hausa,incompatible (likely error): ,ba daidai ba (kuskuren kuskuren):,,,facebook/nllb-200-distilled-600M,ba su dace ba (wataƙila kuskure ne):
+1060,ha,Hausa,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Soke
+1061,ha,Hausa,Type in one or more URLs on separate lines or paste in a full text.,Ka rubuta ɗaya ko fiye URLs a kan layi daban-daban ko manna a cikin cikakken rubutu.,,,facebook/nllb-200-distilled-600M,"Rubuta URL ɗaya ko fiye a layuka daban-daban, ko liƙa cikakken rubutu"
+1062,ha,Hausa,Error,Kuskuren,,,facebook/nllb-200-distilled-600M,Kuskure
+1066,ha,Hausa,Options,Zaɓuɓɓuka,,,facebook/nllb-200-distilled-600M,Zaɓuɓɓuka
+1067,ha,Hausa,Options,Zaɓuɓɓuka,,,facebook/nllb-200-distilled-600M,Zaɓuɓɓuka
+1069,ha,Hausa,Input Format,Tsarin shigarwa na Input,,,facebook/nllb-200-distilled-600M,Tsarin Shigarwa
+1070,ha,Hausa,Auto-Detect (recommended),Auto-Detect (ana ba da shawarar),,,facebook/nllb-200-distilled-600M,Gano kai tsaye (an ba da shawara)
+1073,ha,Hausa,Comma-separated numbers only.,Lambobin da aka raba su da koma kawai.,,,facebook/nllb-200-distilled-600M,"Lambobi kawai, a raba su da waƙafi."
+1077,ha,Hausa,Reveal,Bayyanawa,,,facebook/nllb-200-distilled-600M,Nuna
+1078,ha,Hausa,Are you sure you wish to continue?,Shin kun tabbata kuna son ci gaba?,,,facebook/nllb-200-distilled-600M,Shin kana da tabbacin cewa kana son ci gaba?
+1079,ha,Hausa,Author,Mawallafi,,,facebook/nllb-200-distilled-600M,Marubuci
+1080,ha,Hausa,Content,Abun ciki,,,facebook/nllb-200-distilled-600M,Abin da ke ciki
+1082,ha,Hausa,Documents,Takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su.,,,facebook/nllb-200-distilled-600M,Takardu
+1083,ha,Hausa,from entire columns,daga dukan ginshiƙai,,,facebook/nllb-200-distilled-600M,daga ginshiƙai gaba ɗaya
+1085,ha,Hausa,from entire table,Daga dukan tebur,,,facebook/nllb-200-distilled-600M,daga tebur gaba ɗaya
+1087,ha,Hausa,No Headers Row,Babu jerin sunayen shugabanni,,,facebook/nllb-200-distilled-600M,Babu Layin Kanu
+1089,ha,Hausa,Tables,Tables,,,facebook/nllb-200-distilled-600M,Teburai
+1092,ha,Hausa,Add Texts,Ƙara Rubutu,,,facebook/nllb-200-distilled-600M,Ƙara Rubutu
+1093,ha,Hausa,Tokenization,Tokenization,,,facebook/nllb-200-distilled-600M,Rarraba kalmomi
+1094,ha,Hausa,Automatic (highly recommended),Aikin kai tsaye (ana ba da shawarar sosai),,,facebook/nllb-200-distilled-600M,Ta atomatik (ana ba da shawarar sosai)
+1095,ha,Hausa,Tokenization,Tokenization,,,facebook/nllb-200-distilled-600M,Rarraba kalmomi
+1096,ha,Hausa,Simple Word Boundaries,Ƙananan iyakokin kalmomi,,,facebook/nllb-200-distilled-600M,Iyakokin Kalma Masu Sauƙi
+1097,ha,Hausa,unrecognized (possible error): ,ba a gane ba (motsaliyar kuskure):,,,facebook/nllb-200-distilled-600M,ba a gane shi ba (watakila kuskure ne)
+1098,ha,Hausa,Uploading corpus…,Ana aikawa da kayan aikin...,,,facebook/nllb-200-distilled-600M,Ana loda tarin rubutu…
+1099,ha,Hausa,XML,XML,,,facebook/nllb-200-distilled-600M,XML
+1101,ha,Hausa,Author,Mawallafi,,,facebook/nllb-200-distilled-600M,Marubuci
+1102,ha,Hausa,Content,Abun ciki,,,facebook/nllb-200-distilled-600M,Abin da ke ciki
+1103,ha,Hausa,Documents,Takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su.,,,facebook/nllb-200-distilled-600M,Takardu
+1104,ha,Hausa,Group by,Ƙungiya ta hanyar,,,facebook/nllb-200-distilled-600M,Haɗa bisa
+1107,ha,Hausa,Corpus View,Bayyanar jikin mutum,,,facebook/nllb-200-distilled-600M,Shafin Tarin Rubutu
+1108,ha,Hausa,No matching results.,Babu sakamakon da ya dace.,,,facebook/nllb-200-distilled-600M,Babu sakamako da ya dace.
+1110,ha,Hausa,Matching terms: {count},Yanayin da ya dace: {count},,,facebook/nllb-200-distilled-600M,Kalmomi masu dacewa: {count}
+1115,ha,Hausa,Skew,Skew,,,facebook/nllb-200-distilled-600M,Karkata
+1118,ha,Hausa,Terms,Sharuɗɗa,,,facebook/nllb-200-distilled-600M,Rukunoni
+1122,ha,Hausa,Custom View,Bayyanar al'ada na al'ada,Bayyanar al'ada and al'ada,0.10406602174043655,facebook/nllb-200-distilled-600M,Shafi na Musamman
+1123,ha,Hausa,Add,Ƙara Ƙ,,,facebook/nllb-200-distilled-600M,Ƙara
+1126,ha,Hausa,Author,Mawallafi,,,facebook/nllb-200-distilled-600M,Marubuci
+1128,ha,Hausa,No matching results.,Babu sakamakon da ya dace.,,,facebook/nllb-200-distilled-600M,Babu sakamako da ya dace.
+1129,ha,Hausa,Error,Kuskuren,,,facebook/nllb-200-distilled-600M,Kuskure
+1132,ha,Hausa,Keep,Ka ci gaba da ci gaba da kasancewa da kyau.,,,facebook/nllb-200-distilled-600M,Riƙe
+1136,ha,Hausa,Language,Harshe,,,facebook/nllb-200-distilled-600M,Harshe
+1137,ha,Hausa,Matching documents: {count},Takardun da suka dace: {count},,,facebook/nllb-200-distilled-600M,Takardu masu dacewa: {count}
+1140,ha,Hausa,New Corpus,Sabon Corpus na New Corpus,,,facebook/nllb-200-distilled-600M,Sabon Tarin Rubutu
+1142,ha,Hausa,Remove,Ka cire,,,facebook/nllb-200-distilled-600M,Cire
+1146,ha,Hausa,Reorder,Sake sakewa,,,facebook/nllb-200-distilled-600M,Sake tsara
+1152,ha,Hausa,Documents,Takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su.,,,facebook/nllb-200-distilled-600M,Takardu
+1153,ha,Hausa,Words,Kalmomin da aka yi amfani da su a cikin wannan labarin sun kasance kalmomi.,,,facebook/nllb-200-distilled-600M,Kalmomi
+1155,ha,Hausa,Ratio,Ratio,,,facebook/nllb-200-distilled-600M,Kaso
+1156,ha,Hausa,Add Row,Row Add Add,,,facebook/nllb-200-distilled-600M,Ƙara Layi
+1157,ha,Hausa,<i>advanced query</i>,<i>advanced query</i>,,,facebook/nllb-200-distilled-600M,<i>bincike mai zurfi</i>
+1158,ha,Hausa,author,marubucin,,,facebook/nllb-200-distilled-600M,marubuci
+1159,ha,Hausa,Count,Count,,,facebook/nllb-200-distilled-600M,Adadi
+1161,ha,Hausa,type query here,rubuta tambaya a nan,,,facebook/nllb-200-distilled-600M,rubuta abin nema a nan
+1162,ha,Hausa,No matching results.,Babu sakamakon da ya dace.,,,facebook/nllb-200-distilled-600M,Babu sakamako da ya dace.
+1163,ha,Hausa,New Corpus,Sabon Corpus na New Corpus,,,facebook/nllb-200-distilled-600M,Sabon Tarin Rubutu
+1165,ha,Hausa,Field,Ƙasa ta filin,,,facebook/nllb-200-distilled-600M,Wurin Nema
+1166,ha,Hausa,loading corpus,loading corpus,,,facebook/nllb-200-distilled-600M,ana loda tarin rubutu
+1168,ha,Hausa,Operator,Mai aiki,,,facebook/nllb-200-distilled-600M,Mahaɗi
+1170,ha,Hausa,publisher,mai wallafa,,,facebook/nllb-200-distilled-600M,mai bugawa
+1171,ha,Hausa,publication location,wurin da aka buga littafin,,,facebook/nllb-200-distilled-600M,wurin bugawa
+1172,ha,Hausa,Query,Tambaya mai tambaya,,,facebook/nllb-200-distilled-600M,Abin Nema
+1174,ha,Hausa,text (default),(tsayayyen) rubutu,,,facebook/nllb-200-distilled-600M,rubutu (na asali)
+1175,ha,Hausa,Documents Finder,Mai nemo takardu,,,facebook/nllb-200-distilled-600M,Mai Neman Takardu
+1176,ha,Hausa,title,title,,,facebook/nllb-200-distilled-600M,take
+1180,ha,Hausa,Matching terms: {count},Yanayin da ya dace: {count},,,facebook/nllb-200-distilled-600M,Kalmomi masu dacewa: {count}
+1184,ha,Hausa,Significance,Ma'ana,,,facebook/nllb-200-distilled-600M,Mahimmanci
+1190,ha,Hausa,Clear,A bayyane yake,,,facebook/nllb-200-distilled-600M,Goge
+1191,ha,Hausa,Context,Mataki  Context,,,facebook/nllb-200-distilled-600M,Mahalli
+1192,ha,Hausa,Find Term,Nemo Kalmar,,,facebook/nllb-200-distilled-600M,Nemo kalma
+1193,ha,Hausa,Hide Term,Hide Term,,,facebook/nllb-200-distilled-600M,Ɓoye Kalma
+1195,ha,Hausa,Options,Zaɓuɓɓuka,,,facebook/nllb-200-distilled-600M,Zaɓuɓɓuka
+1196,ha,Hausa,Remove Term,Ka cire kalmar,,,facebook/nllb-200-distilled-600M,Cire kalma
+1197,ha,Hausa,Settings,Saituna,,,facebook/nllb-200-distilled-600M,Saituna
+1198,ha,Hausa,Show Term,Nuna Term,,,facebook/nllb-200-distilled-600M,Nuna kalma
+1199,ha,Hausa,Speed,Saurin sa.,,,facebook/nllb-200-distilled-600M,Sauri
+1200,ha,Hausa,Start,Farawa,,,facebook/nllb-200-distilled-600M,Fara
+1201,ha,Hausa,Turn,Juya,,,facebook/nllb-200-distilled-600M,Juya
+1202,ha,Hausa,Knots,Kungiyoyi,,,facebook/nllb-200-distilled-600M,Ƙulle-ƙulle
+1203,ha,Hausa,Visualization,Bayyanar hoto,,,facebook/nllb-200-distilled-600M,Nunawa
+1205,ha,Hausa,Use Current Version,"A halin yanzu, ana amfani da shi a cikin version",,,facebook/nllb-200-distilled-600M,Yi Amfani da Sigar Yanzu
+1206,ha,Hausa,Error,Kuskuren,,,facebook/nllb-200-distilled-600M,Kuskure
+1209,ha,Hausa,Use Old Version,Yi amfani da Tsohon Fassarar,,,facebook/nllb-200-distilled-600M,Yi amfani da tsohuwar siga
+1210,ha,Hausa,No Such Tool,Babu irin wannan kayan aiki,,,facebook/nllb-200-distilled-600M,Babu Irin Wannan Kayan Aiki
+1212,ha,Hausa,Error,Kuskuren,,,facebook/nllb-200-distilled-600M,Kuskure
+1213,ha,Hausa,Information,Bayanai,,,facebook/nllb-200-distilled-600M,Bayani
+1214,ha,Hausa,Loading,Loading,,,facebook/nllb-200-distilled-600M,Ana lodawa
+1215,ha,Hausa,Count,Count,,,facebook/nllb-200-distilled-600M,Adadi
+1219,ha,Hausa,No matching results.,Babu sakamakon da ya dace.,,,facebook/nllb-200-distilled-600M,Babu sakamako da ya dace.
+1221,ha,Hausa,Length,Tsawon,,,facebook/nllb-200-distilled-600M,Tsawo
+1223,ha,Hausa,{count},{count},,,facebook/nllb-200-distilled-600M,{count}
+1226,ha,Hausa,prioritize longest phrases,Ka ba da fifiko ga mafi tsawo kalmomi,,,facebook/nllb-200-distilled-600M,ba da fifiko ga yankunan jimla mafi tsawo
+1228,ha,Hausa,none (keep all),babu wani (keep all),,,facebook/nllb-200-distilled-600M,babu (a riƙe duka)
+1231,ha,Hausa,Count,Count,,,facebook/nllb-200-distilled-600M,Adadi
+1237,ha,Hausa,This is a limited access corpus and this tool’s functionality is restricted.,Wannan wani tsari ne mai iyakanceccen damar shiga kuma an iyakance aikin wannan kayan aikin.,,,facebook/nllb-200-distilled-600M,"Wannan tarin rubutu ne da aka taƙaita damar shiga cikinsa, kuma aikin wannan kayan aiki yana da iyaka."
+1238,ha,Hausa,Reader,Mai karatu,,,facebook/nllb-200-distilled-600M,Mai karatu
+1240,ha,Hausa,Friction,Friction,,,facebook/nllb-200-distilled-600M,Gogayya
+1241,ha,Hausa,Loading entities…,Masu ɗaukar kaya...,,,facebook/nllb-200-distilled-600M,Ana loda sunaye…
+1242,ha,Hausa,Locations,Wuraren da ake ciki,,,facebook/nllb-200-distilled-600M,Wurare
+1243,ha,Hausa,Min. Edge Count,Min. Edge Count,,,facebook/nllb-200-distilled-600M,Mafi Karancin Adadin Alaka
+1246,ha,Hausa,Organizations,Ƙungiyoyi,,,facebook/nllb-200-distilled-600M,Ƙungiyoyi
+1247,ha,Hausa,People,Mutane,,,facebook/nllb-200-distilled-600M,Mutane
+1248,ha,Hausa,Reload,Reload,,,facebook/nllb-200-distilled-600M,Sake lodawa
+1249,ha,Hausa,Repulsion,Repulsion,,,facebook/nllb-200-distilled-600M,Turewa Juna
+1250,ha,Hausa,Stiffness,Taurin kai,,,facebook/nllb-200-distilled-600M,Tauri
+1251,ha,Hausa,RezoViz,RezoViz,,,facebook/nllb-200-distilled-600M,Zanen Alaƙoƙi (RezoViz)
+1252,ha,Hausa,Add Term,Add Term Add Term Add Term Add Term Add Term Add Term Add Term Add Term Add Term Add Term Add,,,facebook/nllb-200-distilled-600M,Ƙara Kalma
+1253,ha,Hausa,Analysis,Nazarin,,,facebook/nllb-200-distilled-600M,Nazari
+1254,ha,Hausa,Correspondence Analysis,Nazarin Bayanai na Bayanai,,,facebook/nllb-200-distilled-600M,Nazarin Dacewa
+1259,ha,Hausa,<b>{0}</b><br><b>Word Count</b><br>{1},2§{0}</b><br>5§Word Count</b><br>{1}§,,,facebook/nllb-200-distilled-600M,<b>{0}</b><br><b>Adadin Kalmomi</b><br>{1}
+1261,ha,Hausa,Documents,Takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su.,,,facebook/nllb-200-distilled-600M,Takardu
+1262,ha,Hausa,Fill,Cika,,,facebook/nllb-200-distilled-600M,Cika
+1267,ha,Hausa,Loading,Loading,,,facebook/nllb-200-distilled-600M,Ana lodawa
+1270,ha,Hausa,No term selected.,Babu wani lokaci da aka zaɓa.,,,facebook/nllb-200-distilled-600M,Ba a zaɓi kalma ba.
+1271,ha,Hausa,Terms,Sharuɗɗa,,,facebook/nllb-200-distilled-600M,Kalmomi
+1273,ha,Hausa,Principal Components Analysis,Babban Abubuwan Abu,,,facebook/nllb-200-distilled-600M,Nazarin Manyan Abubuwa (PCA)
+1276,ha,Hausa,Raw Frequencies,Abubuwan da ke faruwa a cikin Ruwa Frequencies,,,facebook/nllb-200-distilled-600M,Ainihin Yawan Fitowa
+1279,ha,Hausa,Remove,Ka cire,,,facebook/nllb-200-distilled-600M,Cire
+1280,ha,Hausa,Remove <b>{0}</b>,Ka cire shi daga cikin sakin layi na 1 - 1 - 2 - 2 - 2 - 2 -,,,facebook/nllb-200-distilled-600M,Cire <b>{0}</b>
+1281,ha,Hausa,Summary,Takaitaccen bayani,,,facebook/nllb-200-distilled-600M,Taƙaitawa
+1283,ha,Hausa,Terms,Sharuɗɗa,,,facebook/nllb-200-distilled-600M,Kalmomi
+1284,ha,Hausa,Terms,Sharuɗɗa,,,facebook/nllb-200-distilled-600M,Kalmomi
+1285,ha,Hausa,TF-IDF,TF-IDF,,,facebook/nllb-200-distilled-600M,TF-IDF
+1286,ha,Hausa,ScatterPlot,ScatterPlot,,,facebook/nllb-200-distilled-600M,Zanen Warwatsi
+1287,ha,Hausa,<b>{0}</b><br><b>Raw Frequency</b><br>{1}<br><b>Relative Frequency</b><br>{2},3§{0}</b><br>6§Raw Frequency</b>§8{1}9<b>Relative Frequency</b>12{2},,,facebook/nllb-200-distilled-600M,<b>{0}</b><br><b>Ainihin Yawan Fitowa</b><br>{1}<br><b>Yawan Fitowa bisa Kaso</b><br>{2}
+1288,ha,Hausa,X Axis,Axis X Axis,,,facebook/nllb-200-distilled-600M,Layin X
+1289,ha,Hausa,Y Axis,Y Axis,,,facebook/nllb-200-distilled-600M,Layin Y
+1292,ha,Hausa,Clear Terms,Sharuɗɗa masu kyau,,,facebook/nllb-200-distilled-600M,Cire Kalmomi
+1293,ha,Hausa,Documents,Takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su.,,,facebook/nllb-200-distilled-600M,Takardu
+1298,ha,Hausa,Raw Frequencies,Abubuwan da ke faruwa a cikin Ruwa Frequencies,,,facebook/nllb-200-distilled-600M,Ainihin Yawan Fitowa
+1299,ha,Hausa,Relative Frequencies,Relative Frequencies,,,facebook/nllb-200-distilled-600M,Yawan Fitowa bisa Kaso
+1301,ha,Hausa,StreamGraph,StreamGraph,,,facebook/nllb-200-distilled-600M,Zanen Kwarara
+1302,ha,Hausa,Authors,Masu rubutun suna da kyau.,The writers are good at writing.,0.4364493489265442,facebook/nllb-200-distilled-600M,Marubuta
+1303,ha,Hausa,Download ZIP Archive,Zazzage ZIP Archive Download,,,facebook/nllb-200-distilled-600M,Zazzage Fayil na ZIP
+1304,ha,Hausa,Full-text,Cikakken rubutu,,,facebook/nllb-200-distilled-600M,Cikakken rubutu
+1307,ha,Hausa,New Voyant Corpus,Sabuwar Voyant Corpus,,,facebook/nllb-200-distilled-600M,Sabon Tarin Rubutu na Voyant
+1309,ha,Hausa,Workset Builder,Workset Builder,,,facebook/nllb-200-distilled-600M,Mai Gina Tarin Takardu
+1312,ha,Hausa,<b>Distinctive words</b> (compared to the rest of the corpus): ,<b> Kalmomin bambanci</b> (idan aka kwatanta da sauran tarin):,,,facebook/nllb-200-distilled-600M,<b>Kalmomin da suka bambanta</b> (idan aka kwatanta da sauran tarin rubutu):
+1317,ha,Hausa,Highest: ,Mafi girma:,,,facebook/nllb-200-distilled-600M,Mafi girma:
+1318,ha,Hausa,items,Abubuwan da ke cikin wannan labarin,,,facebook/nllb-200-distilled-600M,abubuwa
+1320,ha,Hausa,Lowest: ,Mafi ƙarancin:,,,facebook/nllb-200-distilled-600M,Mafi ƙanƙanta:
+1322,ha,Hausa,"<a href=""#"" onclick=""return false"">Next {0} of {1} remaining</a>",Next {0} na {1} sauran </a>,,,facebook/nllb-200-distilled-600M,"<a href=""#"" onclick=""return false"">Na gaba {0} daga {1} da suka rage</a>"
+1323,ha,Hausa,Most <b>frequent words</b> in the corpus: ,Yawancin kalmomi da aka saba amfani da su a cikin tarin:,,,facebook/nllb-200-distilled-600M,Kalmomi <b>mafi fitowa</b> a cikin tarin rubutu:
+1324,ha,Hausa,number of words in this document,Yawan kalmomi a cikin wannan takarda,,,facebook/nllb-200-distilled-600M,yawan kalmomi a cikin wannan takarda
+1325,ha,Hausa,All…,Dukkan...,,,facebook/nllb-200-distilled-600M,Duka…
+1326,ha,Hausa,Shortest: ,Mafi gajeren lokaci:,,,facebook/nllb-200-distilled-600M,Mafi gajarta:
+1327,ha,Hausa,Summary,Takaitaccen bayani,,,facebook/nllb-200-distilled-600M,Taƙaitawa
+1328,ha,Hausa,Completing transition.,Cikakken sauyi.,,,facebook/nllb-200-distilled-600M,Ana kammala Sauyawa.
+1329,ha,Hausa,Display Panel,Gidan nunawa na panel,,,facebook/nllb-200-distilled-600M,Allon Nuni
+1331,ha,Hausa,Speed,Saurin sa.,,,facebook/nllb-200-distilled-600M,Sauri
+1332,ha,Hausa,Word Display,Nuna Kalmar Kalma,,,facebook/nllb-200-distilled-600M,Nunin Kalmomi
+1335,ha,Hausa,Linear,Linear,,,facebook/nllb-200-distilled-600M,Na Layi
+1336,ha,Hausa,Logarithmic,Logarithmic,,,facebook/nllb-200-distilled-600M,Logarithmic
+1337,ha,Hausa,Remove <b>{0}</b>,Ka cire shi daga cikin sakin layi na 1 - 1 - 2 - 2 - 2 - 2 -,,,facebook/nllb-200-distilled-600M,Cire <b>{0}</b>
+1338,ha,Hausa,Reset,Sake saitawa,,,facebook/nllb-200-distilled-600M,Sake Saita
+1340,ha,Hausa,Segments,Segments,,,facebook/nllb-200-distilled-600M,Sassan
+1342,ha,Hausa,Speed,Saurin sa.,,,facebook/nllb-200-distilled-600M,Sauri
+1343,ha,Hausa,Term not found.,Ba a samo kalmar ba.,,,facebook/nllb-200-distilled-600M,Ba a sami kalmar ba.
+1345,ha,Hausa,TermsRadio,TermsRadio,,,facebook/nllb-200-distilled-600M,Rediyon Kalmomi
+1347,ha,Hausa,Visible,Bayyanawa,,,facebook/nllb-200-distilled-600M,A Bayyane
+1349,ha,Hausa,Y-axis Scale,Y-axis Scale,,,facebook/nllb-200-distilled-600M,Ma'aunin Layin
+1350,ha,Hausa,Topic Contexts,Batun Contexts,,,facebook/nllb-200-distilled-600M,Mahallin Jigogi
+1351,ha,Hausa,reset,Sake saitawa,,,facebook/nllb-200-distilled-600M,Sake saita
+1352,ha,Hausa,Topic Contexts,Batun Contexts,,,facebook/nllb-200-distilled-600M,Mahallin Jigogi
+1353,ha,Hausa,Documents,Takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su.,,,facebook/nllb-200-distilled-600M,Takardu
+1357,ha,Hausa,Options,Zaɓuɓɓuka,,,facebook/nllb-200-distilled-600M,Zaɓuɓɓuka
+1359,ha,Hausa,Raw Frequencies,Abubuwan da ke faruwa a cikin Ruwa Frequencies,,,facebook/nllb-200-distilled-600M,Ainihin Yawan Fitowa
+1362,ha,Hausa,Scale,Scale,,,facebook/nllb-200-distilled-600M,Ma'auni
+1363,ha,Hausa,Document Segments,Sashen Takardun shaida,,,facebook/nllb-200-distilled-600M,Sassan Takarda
+1364,ha,Hausa,Segments,Segments,,,facebook/nllb-200-distilled-600M,Sassan
+1366,ha,Hausa,Privacy,Sirrin sirri,,,facebook/nllb-200-distilled-600M,Sirri
+1369,ha,Hausa,Voyant Tools,Kayan aikin Voyant,,,facebook/nllb-200-distilled-600M,Voyant Tools
+1370,ha,Hausa,Voyant Tools is a web-based reading and analysis environment for digital texts.,Voyant Tools wani dandamali ne na karantawa da nazarin yanar gizo don rubutun dijital.,,,facebook/nllb-200-distilled-600M,Voyant Tools yanayi ne na karatu da bincike a yanar gizo don rubutun dijital.
+1371,ha,Hausa,Start Over,Farawa a kan fara,,,facebook/nllb-200-distilled-600M,Fara Daga Farko
+1372,ha,Hausa,Are you sure you want to start over (and leave the current corpus)?,Shin kun tabbata kuna son sake farawa (kuma ku bar tsarin da kuke ciki)?,,,facebook/nllb-200-distilled-600M,Shin kun tabbata kuna son sake farawa daga farko (kuma ku bar tarin rubutun da kuke ciki a yanzu)?
+1373,ha,Hausa,Click to start over from the corpus creation screen.,Danna don fara farawa daga allon ƙirƙirar corpus.,,,facebook/nllb-200-distilled-600M,Danna don farawa daga farko daga allon ƙirƙirar tarin rubutu.
+1376,ha,Hausa,Error,Kuskuren,,,facebook/nllb-200-distilled-600M,Kuskure
+1377,ha,Hausa,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Soke
+1378,ha,Hausa,Download,Download,,,facebook/nllb-200-distilled-600M,Sauke
+1379,ha,Hausa,Export,Fitar da kayayyaki,,,facebook/nllb-200-distilled-600M,Fitar
+1380,ha,Hausa,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Soke
+1381,ha,Hausa,Confirm,Tabbatar da tabbatarwa,,,facebook/nllb-200-distilled-600M,Tabbatar
+1382,ha,Hausa,Export,Fitar da kayayyaki,,,facebook/nllb-200-distilled-600M,Fitar
+1386,ha,Hausa,Export Data,Bayanan fitarwa na fitarwa,,,facebook/nllb-200-distilled-600M,Fitar da Bayanai
+1388,ha,Hausa,Export Error,Kuskuren fitarwa,,,facebook/nllb-200-distilled-600M,Kuskuren Fitarwa
+1389,ha,Hausa,Export Current Data,Bayanai na fitarwa na yanzu,,,facebook/nllb-200-distilled-600M,Fitar da Bayanai na Yanzu
+1394,ha,Hausa,export a PNG image of this visualization,A PNG image na wannan visualization fitarwa,,,facebook/nllb-200-distilled-600M,fitar da hoton PNG na wannan zayyanar gani*
+1396,ha,Hausa,Export PNG,Fitar da PNG zuwa waje,,,facebook/nllb-200-distilled-600M,Fitar da PNG
+1399,ha,Hausa,Export SVG,Fitar da SVG,,,facebook/nllb-200-distilled-600M,Fitar da SVG
+1400,ha,Hausa,Export,Fitar da kayayyaki,,,facebook/nllb-200-distilled-600M,Fitar
+1403,ha,Hausa,Embed HTML Snippet,Shigar da HTML Snippet,,,facebook/nllb-200-distilled-600M,Saka Guntun HTML
+1404,ha,Hausa,Export View (Tools and Data),Duba fitarwa (Kayan aiki da Bayanai),,,facebook/nllb-200-distilled-600M,Fitar Kallo (Kayan Aiki da Bayanai)
+1406,ha,Hausa,a URL for this view (tools and data),URL don wannan ra'ayi (kayan aiki da bayanai),,,facebook/nllb-200-distilled-600M,URL don wannan kallo (kayan aiki da bayanai)
+1410,ha,Hausa,Open this tool in a new window,Bude wannan kayan aiki a cikin sabon taga,,,facebook/nllb-200-distilled-600M,Buɗe wannan kayan aiki a sabon taga
+1411,ha,Hausa,More help…,Ƙarin taimako...,,,facebook/nllb-200-distilled-600M,Ƙarin taimako...
+1412,ha,Hausa,Options,Zaɓuɓɓuka,,,facebook/nllb-200-distilled-600M,Zaɓuɓɓuka
+1414,ha,Hausa,Reset,Sake saitawa,,,facebook/nllb-200-distilled-600M,Sake Saita
+1415,ha,Hausa,"Export a URL, an embeddable tool, data or a bibliographic reference.","Fitar da URL, kayan aiki mai sakawa, bayanai ko kuma bayanin rubutu.",,,facebook/nllb-200-distilled-600M,"Fitar da URL, kayan aikin da za a iya sakawa a wani shafi, bayanai ko manazarta."
+1416,ha,Hausa,Error,Kuskuren,,,facebook/nllb-200-distilled-600M,Kuskure
+1417,ha,Hausa,The server error reponse:,A cikin uwar garken kuskure amsa:,,,facebook/nllb-200-distilled-600M,Amsar kuskuren uwar garke:
+1418,ha,Hausa,"Sorry, that doesn’t seem to be a valid access code.","Yi haƙuri, wannan ba alama ce ta lambar shiga mai inganci ba.",,,facebook/nllb-200-distilled-600M,"Yi haƙuri, da alama wannan ba lambar shiga mai inganci ba ce."
+1419,ha,Hausa,Fetching your corpus,Samun jikinka,,,facebook/nllb-200-distilled-600M,Ana ɗaukar tarin rubutunku
+1420,ha,Hausa,Tools by Scale,Kayan aiki ta hanyar Scale,,,facebook/nllb-200-distilled-600M,Kayan aiki bisa Mataki
+1421,ha,Hausa,Corpus Tools,Kayan aiki na Corpus Tools,,,facebook/nllb-200-distilled-600M,Kayan Aikin Tarin Rubutu
+1422,ha,Hausa,Document Tools,Kayan aiki na Takaddun shaida,,,facebook/nllb-200-distilled-600M,Kayan aiki na Takarda
+1423,ha,Hausa,Tools by Type,Kayan aiki ta hanyar nau'in,,,facebook/nllb-200-distilled-600M,Kayan Aiki bisa Nau'i
+1424,ha,Hausa,Grid Tools,Kayan aikin Grid,,,facebook/nllb-200-distilled-600M,Kayayyakin Grid
+1426,ha,Hausa,Visualization Tools,Kayan aikin gani,,,facebook/nllb-200-distilled-600M,Kayan Aikin Nunawa
+1427,ha,Hausa,Limited Access,Samun dama Limited Limited,,,facebook/nllb-200-distilled-600M,Samun Izini Mai Iyaka
+1429,ha,Hausa,Please provide an access code.,Da fatan za a ba da lambar shiga.,,,facebook/nllb-200-distilled-600M,Da fatan za a ba da lambar shiga.
+1430,ha,Hausa,access code,Lambar shiga ta hanyar shiga code,,,facebook/nllb-200-distilled-600M,lambar shiga
+1431,ha,Hausa,This corpus requires an access code.,Wannan tarin yana buƙatar lambar shiga.,,,facebook/nllb-200-distilled-600M,Wannan tarin rubutu yana buƙatar lambar shiga.
+1432,ha,Hausa,Access Code Required,Ana buƙatar lambar shiga,,,facebook/nllb-200-distilled-600M,Ana buƙatar lambar shiga
+1433,ha,Hausa,Validate,Tabbatar da inganci,,,facebook/nllb-200-distilled-600M,Tabbatar
+1434,ha,Hausa,"Sorry, an unexpected error occurred while trying to validate your access code.","Yi haƙuri, an sami kuskure ba zato ba tsammani yayin ƙoƙarin tabbatar da lambar shigarku.",,,facebook/nllb-200-distilled-600M,"Yi haƙuri, an samu kuskuren da ba a zata ba yayin ƙoƙarin tabbatar da lambar shigarka."
+1441,ha,Hausa,Corpus,Corpus,,,facebook/nllb-200-distilled-600M,Tarin rubutu
+1443,ha,Hausa,all,duk,,,facebook/nllb-200-distilled-600M,duka
+1444,ha,Hausa,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Soke
+1445,ha,Hausa,Documents,Takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su.,,,facebook/nllb-200-distilled-600M,Takardu
+1447,ha,Hausa,All,Dukkanin,,,facebook/nllb-200-distilled-600M,Duka
+1448,ha,Hausa,None,Babu wani,,,facebook/nllb-200-distilled-600M,Babu
+1449,ha,Hausa,File Format,Tsarin Fayil ɗin Fayil,,,facebook/nllb-200-distilled-600M,Tsarin Fayil
+1450,ha,Hausa,original,Ainihin asalinsa ne.,,,facebook/nllb-200-distilled-600M,na asali
+1451,ha,Hausa,plain text,rubutu mai sauki,,,facebook/nllb-200-distilled-600M,rubutu zalla
+1455,ha,Hausa,Voyant XML,XML mai gani mai gani,,,facebook/nllb-200-distilled-600M,Voyant XML
+1456,ha,Hausa,author,marubucin,,,facebook/nllb-200-distilled-600M,marubuci
+1457,ha,Hausa,exclude: ,Kawai cire:,,,facebook/nllb-200-distilled-600M,a ware:
+1458,ha,Hausa,include: ,Sun hada da:,,,facebook/nllb-200-distilled-600M,a haɗa:
+1459,ha,Hausa,Filenames,Sunayen Filin,,,facebook/nllb-200-distilled-600M,Sunayen fayiloli
+1460,ha,Hausa,date,Ranar kwanan wata,,,facebook/nllb-200-distilled-600M,kwanan wata
+1461,ha,Hausa,title,title,,,facebook/nllb-200-distilled-600M,take
+1462,ha,Hausa,Download Options,Zaɓuɓɓukan Zaɓuɓɓuka na Zaɓuɓɓuka na Zaɓuɓɓuka,,,facebook/nllb-200-distilled-600M,Zaɓuɓɓukan Saukewa
+1463,ha,Hausa,No values found.,Babu dabi'u da aka samu.,,,facebook/nllb-200-distilled-600M,Babu ƙimar da aka samu.
+1465,ha,Hausa,Search,Bincike,,,facebook/nllb-200-distilled-600M,Nema
+1466,ha,Hausa,apply globally,Yi amfani da duniya,,,facebook/nllb-200-distilled-600M,aiwatar a ko'ina
+1467,ha,Hausa,Arabic,Larabci,,,facebook/nllb-200-distilled-600M,Larabci
+1468,ha,Hausa,Auto-detect,Auto-detect,,,facebook/nllb-200-distilled-600M,Gano da kansa
+1469,ha,Hausa,Bulgarian,Bulgarian,,,facebook/nllb-200-distilled-600M,Bulgariyanci (Bulgarian)
+1470,ha,Hausa,Breton,Breton,,,facebook/nllb-200-distilled-600M,Buretananci (Breton)
+1471,ha,Hausa,Catalan,Catalan,,,facebook/nllb-200-distilled-600M,Kataloniyanci (Catalan)
+1472,ha,Hausa,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Soke
+1473,ha,Hausa,Kurdish,Kurdi,,,facebook/nllb-200-distilled-600M,Kurdanci (Kurdish)
+1474,ha,Hausa,Chinese,Sinanci,,,facebook/nllb-200-distilled-600M,Sinanci (Chinese)
+1477,ha,Hausa,Edit List,Shirya Jerin,,,facebook/nllb-200-distilled-600M,Gyara Jeri
+1479,ha,Hausa,Edit Stoplist,Shirya Stoplist,,,facebook/nllb-200-distilled-600M,Gyara jerin kalmomin ware
+1483,ha,Hausa,Basque,Basque,,,facebook/nllb-200-distilled-600M,Baskanci
+1484,ha,Hausa,Farsi,Farsi,,,facebook/nllb-200-distilled-600M,Farsanci (Farsi)
+1485,ha,Hausa,French,Faransanci,,,facebook/nllb-200-distilled-600M,Faransanci (French)
+1486,ha,Hausa,Irish,Irish,,,facebook/nllb-200-distilled-600M,Harshen Irish
+1487,ha,Hausa,Galician,Galician,,,facebook/nllb-200-distilled-600M,Galisiyanci
+1488,ha,Hausa,Hindi,Hindi,,,facebook/nllb-200-distilled-600M,Harshen Hindi
+1490,ha,Hausa,Hebrew,Ibrananci,,,facebook/nllb-200-distilled-600M,Ibrananci (Hebrew)
+1493,ha,Hausa,Italian,Italiyanci Italian,,,facebook/nllb-200-distilled-600M,Italiyanci (Italian)
+1494,ha,Hausa,Japanese,Japan,,,facebook/nllb-200-distilled-600M,Jafananci (Japan)
+1495,ha,Hausa,Stopwords:,Maganganun tsayawa:,,,facebook/nllb-200-distilled-600M,Kalmomin ware:
+1496,ha,Hausa,Lithuanian,Lithuanian,,,facebook/nllb-200-distilled-600M,Lituweniyanci (Lithuanian)
+1498,ha,Hausa,Multilingual,Harshen harshe da yawa,,,facebook/nllb-200-distilled-600M,Harsuna da yawa
+1499,ha,Hausa,New User-Defined List,Sabon Jerin Mai Amfani da Mai amfani,,,facebook/nllb-200-distilled-600M,Sabon Jerin da Mai Amfani Ya Ayyana
+1501,ha,Hausa,Norwegian,Harshen Norwegian,,,facebook/nllb-200-distilled-600M,Harshen Norway
+1503,ha,Hausa,Edit Stoplist Error,Shirya Kuskuren Stoplist,,,facebook/nllb-200-distilled-600M,Kuskuren gyara jerin kalmomin ware
+1504,ha,Hausa,None,Babu wani,,,facebook/nllb-200-distilled-600M,Babu
+1505,ha,Hausa,Save,Ajiye,,,facebook/nllb-200-distilled-600M,Adana
+1506,ha,Hausa,Portuguese,Yaren mutanen Portugal,,,facebook/nllb-200-distilled-600M,Harshen Potugis (Portuguese)
+1507,ha,Hausa,Romanian,Romanian,,,facebook/nllb-200-distilled-600M,Romaniyanci (Romanian)
+1512,ha,Hausa,"{count:number(""0,000"")}","{count:number(""0,000"")}",,,facebook/nllb-200-distilled-600M,"{count:number(""0,000"")}"
+559,ig,Igbo,Export to Spyral,Export to Spyral,,,facebook/nllb-200-distilled-600M,Ziga na Spyral
+560,ig,Igbo,a new Spyral Notebook from this tool and data,a ọhụrụ Spyral Notebook si ngwá ọrụ a na data,,,facebook/nllb-200-distilled-600M,Akwụkwọ ndetu Spyral ọhụrụ sitere na ngwaọrụ na data a
+564,ig,Igbo,Date,Date,,,facebook/nllb-200-distilled-600M,Ụbọchị
+565,ig,Igbo,Publisher,Onye nkwusa,,,facebook/nllb-200-distilled-600M,Onye mbipụta
+566,ig,Igbo,Place,Ebe,,,facebook/nllb-200-distilled-600M,Ebe
+567,ig,Igbo,Keyword,Keyword,,,facebook/nllb-200-distilled-600M,Isi Okwu
+568,ig,Igbo,Collection,Collection,,,facebook/nllb-200-distilled-600M,Nchịkọta
+569,ig,Igbo,Documents Order,Iwu nke Akwụkwọ Akụkọ,,,facebook/nllb-200-distilled-600M,Usoro Akwụkwọ
+570,ig,Igbo,automatic,automatic,,,facebook/nllb-200-distilled-600M,akpaghị aka
+571,ig,Igbo,title,aha aha title,,,facebook/nllb-200-distilled-600M,Aha
+572,ig,Igbo,author,Author,,,facebook/nllb-200-distilled-600M,onye dere
+573,ig,Igbo,publication date,ụbọchị mbipụta nke mbipụta,,,facebook/nllb-200-distilled-600M,ụbọchị mbipụta
+574,ig,Igbo,Publication Date,Ụbọchị Mgbasa Ozi,,,facebook/nllb-200-distilled-600M,Ụbọchị mbipụta
+575,ig,Igbo,Publisher,Onye nkwusa,,,facebook/nllb-200-distilled-600M,Onye mbipụta
+576,ig,Igbo,Location,Ebe a na-anọ eme ihe,,,facebook/nllb-200-distilled-600M,Ebe
+577,ig,Igbo,Keywords,Keywords,,,facebook/nllb-200-distilled-600M,Isiokwu
+578,ig,Igbo,Collection,Collection,,,facebook/nllb-200-distilled-600M,Nchịkọta
+579,ig,Igbo,User-Defined Metadata,Onye ọrụ-defined metadata,,,facebook/nllb-200-distilled-600M,Metadata nke onye ọrụ kọwara
+580,ig,Igbo,Additional Metadata,Mgbakwunye Metadata,,,facebook/nllb-200-distilled-600M,Metadata Mgbakwunye
+586,ig,Igbo,context,Ọ bụ ya mere o ji bụrụ na e nwere ihe ndị o kwuru gbasara ya.,,,facebook/nllb-200-distilled-600M,ọnọdụ
+591,ig,Igbo,relative frequency:,Relative frequency:,,,facebook/nllb-200-distilled-600M,ugboro ole:
+626,ig,Igbo,Error,Error,,,facebook/nllb-200-distilled-600M,Njehie
+639,ig,Igbo,Correlation (r),Correlation (r),,,facebook/nllb-200-distilled-600M,mmekọrịta (r)
+641,ig,Igbo,(No results.),(Enweghị nsonaazụ.),,,facebook/nllb-200-distilled-600M,(O nweghị ihe a chọtara.)
+643,ig,Igbo,minimum coverage (%{0}),Mkpa kacha nta (%{0}),,,facebook/nllb-200-distilled-600M,Mkpuchi kacha nta (%{0})
+644,ig,Igbo,Significance (p),Ihe dị mkpa (p),,,facebook/nllb-200-distilled-600M,Ihe dị mkpa (p)
+646,ig,Igbo,Term 1,Oge 1,,,facebook/nllb-200-distilled-600M,Okwu 1
+648,ig,Igbo,Term 2,Oge 2 Term 2,,,facebook/nllb-200-distilled-600M,Okwu 2
+650,ig,Igbo,Correlations,Correlations,,,facebook/nllb-200-distilled-600M,Mmekọrịta
+652,ig,Igbo,Add Filter,Add Filter,,,facebook/nllb-200-distilled-600M,Tinye Ihe Nyọcha
+654,ig,Igbo,Animate,Animate,,,facebook/nllb-200-distilled-600M,Mee ka ọ dị ndụ
+655,ig,Igbo,Animations,Animations,,,facebook/nllb-200-distilled-600M,Ntinyendụ
+656,ig,Igbo,Speed,Speed,,,facebook/nllb-200-distilled-600M,Ọsọ
+657,ig,Igbo,Annotate,Ihe edeturu,,,facebook/nllb-200-distilled-600M,Tinye ihe nkọwa
+663,ig,Igbo,authors',"ndị dere akwụkwọ""",,,facebook/nllb-200-distilled-600M,ndị dere akwụkwọ'
+664,ig,Igbo,Base Layer,Base Layer,,,facebook/nllb-200-distilled-600M,Ntọala Ndabere
+666,ig,Igbo,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Kagbuo
+667,ig,Igbo,Cities,Obodo ndị dị n'obodo ukwu,,,facebook/nllb-200-distilled-600M,Obodo
+668,ig,Igbo,maximum count,Count maximum count kacha elu,,,facebook/nllb-200-distilled-600M,ọnụọgụ kacha elu
+669,ig,Igbo,minimum occurrences,"Ọ dịkarịa ala, ọ dịkarịa ala, ọ dịkarịa ala.",,,facebook/nllb-200-distilled-600M,ọnụọgụ kacha nta
+670,ig,Igbo,minimum population,Obere ọnụ ọgụgụ ndị bi na ya,,,facebook/nllb-200-distilled-600M,ọnụọgụ mmadụ kacha nta
+671,ig,Igbo,Connections,Njikọ,,,facebook/nllb-200-distilled-600M,Njikọ
+672,ig,Igbo,maximum count,Count maximum count kacha elu,,,facebook/nllb-200-distilled-600M,ọnụọgụ kacha elu
+673,ig,Igbo,minimum occurrences,"Ọ dịkarịa ala, ọ dịkarịa ala, ọ dịkarịa ala.",,,facebook/nllb-200-distilled-600M,ọnụọgụ kacha nta
+674,ig,Igbo,Display,Ngosipụta,,,facebook/nllb-200-distilled-600M,Gosipụta
+676,ig,Igbo,Edit Annotation,Dezie Annotation,,,facebook/nllb-200-distilled-600M,Dezie Nkọwa
+678,ig,Igbo,Select Alternative Location,Họrọ Alternative Location,,,facebook/nllb-200-distilled-600M,Họrọ ebe ọzọ
+680,ig,Igbo,No locations found.,Enweghi ebe achoputara.,,,facebook/nllb-200-distilled-600M,Enweghi ebe achotara.
+684,ig,Igbo,Filter,Filter,,,facebook/nllb-200-distilled-600M,yochaa
+687,ig,Igbo,keywords',Keywords',,,facebook/nllb-200-distilled-600M,isi okwu
+688,ig,Igbo,Map,Map,,,facebook/nllb-200-distilled-600M,Maapụ
+691,ig,Igbo,milliseconds per animation,Milliseconds kwa animation,,,facebook/nllb-200-distilled-600M,milisekọnd n'otu ihe nkiri
+694,ig,Igbo,Occurrences,Ihe na-eme eme,,,facebook/nllb-200-distilled-600M,Ihe na-eme
+695,ig,Igbo,Open in Voyant,Open na Voyant,,,facebook/nllb-200-distilled-600M,Mepee na Voyant
+696,ig,Igbo,Open Street Map,Open Street Map,,,facebook/nllb-200-distilled-600M,Mepee maapụ Okporo ụzọ
+697,ig,Igbo,Projection,Projection,,,facebook/nllb-200-distilled-600M,Ngosipụta
+698,ig,Igbo,Determine map projection,Chọpụta ihe na-eme ka map na-atụgharị,,,facebook/nllb-200-distilled-600M,Chọpụta usoro nhazi maapụ
+699,ig,Igbo,years',"Afọ ole na ole gara aga, '",,,facebook/nllb-200-distilled-600M,afọ'
+700,ig,Igbo,Remove Location,Wepụ Ebe A Na-edebe Ihe,,,facebook/nllb-200-distilled-600M,Wepụ Ebe
+705,ig,Igbo,titles,aha,,,facebook/nllb-200-distilled-600M,aha
+706,ig,Igbo,View Connection Occurrences,Njikọ na-eme View,,,facebook/nllb-200-distilled-600M,Lee Ihe Nchọpụta Njikọ
+707,ig,Igbo,View Occurrences,View Occurrences,,,facebook/nllb-200-distilled-600M,Nelee ihe omume
+709,ig,Igbo,Stamen watercolor (Default),Stamen watercolor (Default),,,facebook/nllb-200-distilled-600M,Ụdị watercolor nke Stamen (Ndabara)
+710,ig,Igbo,Web Mercator (Default),Web Mercator (Default),,,facebook/nllb-200-distilled-600M,Web Mercator (Ndabara)
+712,ig,Igbo,Analyzing,Nyochaa,,,facebook/nllb-200-distilled-600M,Nyochaa
+713,ig,Igbo,Input,Input,,,facebook/nllb-200-distilled-600M,Ntinye
+715,ig,Igbo,Options,Nhọrọ,,,facebook/nllb-200-distilled-600M,Nhọrọ
+716,ig,Igbo,Output,Mmepụta,,,facebook/nllb-200-distilled-600M,Mmepụta
+718,ig,Igbo,Plotting,Plotting,,,facebook/nllb-200-distilled-600M,Ịgbazi ihe na igwe
+719,ig,Igbo,Reload,Reload,,,facebook/nllb-200-distilled-600M,Bidogharịa
+721,ig,Igbo,No next document.,Enweghị akwụkwọ ọzọ.,,,facebook/nllb-200-distilled-600M,Enweghị akwụkwọ ọzọ.
+722,ig,Igbo,No previous document.,Enweghị akwụkwọ ọ bụla gara aga.,,,facebook/nllb-200-distilled-600M,Enweghị akwụkwọ gara aga.
+723,ig,Igbo,In Docs,Na Docs,,,facebook/nllb-200-distilled-600M,N'ime Akwụkwọ
+724,ig,Igbo,Reset,Tọgharịa Reset,,,facebook/nllb-200-distilled-600M,Megharịa
+725,ig,Igbo,tf-idf,tf-idf,,,facebook/nllb-200-distilled-600M,tf-idf
+726,ig,Igbo,Chart display options,Chart ngosi nhọrọ nhọrọ,,,facebook/nllb-200-distilled-600M,Nhọrọ ngosipụta eserese
+727,ig,Igbo,Toggle term labels,Toggle term labels,,,facebook/nllb-200-distilled-600M,Gbanwee akara okwu
+728,ig,Igbo,Area chart,Area chart,,,facebook/nllb-200-distilled-600M,Eserese mpaghara
+729,ig,Igbo,Columns chart,Ogidi chaatị kọlụm,,,facebook/nllb-200-distilled-600M,Ogidi chaatị kọlụm
+730,ig,Igbo,Line chart,Chaatị nke Line,,,facebook/nllb-200-distilled-600M,Chaatị ahịrị
+731,ig,Igbo,Stacked bar chart,Nchịkọta ogwe osisi na-agbakọta ọnụ,,,facebook/nllb-200-distilled-600M,Ogwè Mpàkọta
+732,ig,Igbo,Line and stacked bar chart,Line na stacked bar chart,,,facebook/nllb-200-distilled-600M,Chaati ahịrị na nke ntọkwa
+733,ig,Igbo,Area,Ebe a na-eme njem n'ebe ahụ bụ Area,,,facebook/nllb-200-distilled-600M,Mpaghara
+734,ig,Igbo,Columns,Ogidi ndị ahụ,,,facebook/nllb-200-distilled-600M,Kọlụm
+735,ig,Igbo,Line + Stacked Bar,Line + Stacked Bar,,,facebook/nllb-200-distilled-600M,Ahịrị + Baa akpọrọ n'usoro
+736,ig,Igbo,Corpus (Documents),Corpus (Documents),,,facebook/nllb-200-distilled-600M,Kọpus (Akwụkwọ)
+737,ig,Igbo,Double-click to drilldown.,Pịa okpukpu abụọ iji kpochapụ.,,,facebook/nllb-200-distilled-600M,Pịa ugboro abụọ ka ọgbada.
+738,ig,Igbo,Display,Ngosipụta,,,facebook/nllb-200-distilled-600M,Gosipụta
+739,ig,Igbo,Document,Document,,,facebook/nllb-200-distilled-600M,Akwụkwọ
+740,ig,Igbo,View the distribution of all current terms within this document.,Lee nkesa nke okwu niile dị ugbu a n'ime akwụkwọ a.,,,facebook/nllb-200-distilled-600M,Lee nkesa okwu niile dị ugbu a n'ime  dọkụmentị a.
+741,ig,Igbo,Terms,Usoro,,,facebook/nllb-200-distilled-600M,Okwu
+742,ig,Igbo,View the distribution of this term within all documents.,Lee nkesa nke okwu a n'ime akwụkwọ niile.,,,facebook/nllb-200-distilled-600M,Lee nkesa nke okwu a n'ime akwụkwọ niile.
+743,ig,Igbo,Show Labels,Labels Gosi labelụ,,,facebook/nllb-200-distilled-600M,Gosi ihearịma
+744,ig,Igbo,Line,Line,,,facebook/nllb-200-distilled-600M,Ahịrị
+745,ig,Igbo,No Results,Enweghị nsonaazụ,,,facebook/nllb-200-distilled-600M,Odígị ihe fútárá
+746,ig,Igbo,Raw Frequencies,Raw Frequencies,,,facebook/nllb-200-distilled-600M,Ọnụ ọgụgụ ka odi
+747,ig,Igbo,Relative Frequencies,Relative Frequencies,,,facebook/nllb-200-distilled-600M,ugboro ole ihe nwere ike ime
+748,ig,Igbo,Reset,Tọgharịa Reset,,,facebook/nllb-200-distilled-600M,Megharịa
+749,ig,Igbo,Reset to initial view.,Tọgharịa na mbụ echiche.,,,facebook/nllb-200-distilled-600M,Malite ọzọ na ngosi mbụ.
+750,ig,Igbo,segment:,Nkebi:,,,facebook/nllb-200-distilled-600M,Nkebi
+751,ig,Igbo,Document Segments,Akụkụ Akwụkwọ Nsọ nke Akwụkwọ,,,facebook/nllb-200-distilled-600M,Nkebi Akwụkwọ
+752,ig,Igbo,Stacked Bar,Stacked Bar,,,facebook/nllb-200-distilled-600M,Ogwè Mpàkọta
+753,ig,Igbo,Click to toggle the visibility of this series.,Pịa iji gbanwee ọhụụ nke usoro a.,,,facebook/nllb-200-distilled-600M,Pịa iji gbanwee ngosipụta nke usoro a.
+768,ig,Igbo,Scaling,Scaling,,,facebook/nllb-200-distilled-600M,Ịgbasa
+769,ig,Igbo,Start,Start,,,facebook/nllb-200-distilled-600M,Malite
+771,ig,Igbo,Terms,Usoro,,,facebook/nllb-200-distilled-600M,Okwu
+777,ig,Igbo,Export All,Export All,,,facebook/nllb-200-distilled-600M,Zipu Ha niile
+781,ig,Igbo,Loading…,Loading...,,,facebook/nllb-200-distilled-600M,Ḿbànyé/Ńdọ́nyé…
+782,ig,Igbo,scaling ({0}),scaling ({0}),,,facebook/nllb-200-distilled-600M,ịgbasawanye ({0})
+792,ig,Igbo,Error,Error,,,facebook/nllb-200-distilled-600M,Njehie
+799,ig,Igbo,Text Language,Text Language,,,facebook/nllb-200-distilled-600M,Asụsụ ederede
+800,ig,Igbo,Processing,Nhazi,,,facebook/nllb-200-distilled-600M,Na-eme nhazi
+806,ig,Igbo,Terms,Usoro,,,facebook/nllb-200-distilled-600M,Okwu
+808,ig,Igbo,Context,Context,,,facebook/nllb-200-distilled-600M,odịnanya
+809,ig,Igbo,Distinct Terms,Okwu Ndị Dị Iche Iche,,,facebook/nllb-200-distilled-600M,Okwu Dị Iche
+810,ig,Igbo,Terms,Usoro,,,facebook/nllb-200-distilled-600M,Okwu
+811,ig,Igbo,Scaling,Scaling,,,facebook/nllb-200-distilled-600M,Ịgbasa
+812,ig,Igbo,Strategy,Strategy,,,facebook/nllb-200-distilled-600M,Atụmatụ
+813,ig,Igbo,TermsBerry,TermsBerry,,,facebook/nllb-200-distilled-600M,Ngwa Ọrụ Terms Berry
+814,ig,Igbo,Top Terms,Top Terms,,,facebook/nllb-200-distilled-600M,Mkpụrụ Okwu ndị Kasị Elu
+815,ig,Igbo,omit from,wepụ site na,,,facebook/nllb-200-distilled-600M,hapụ site na
+816,ig,Igbo,omit from after,wepụ ihe site na mgbe e mesịrị,,,facebook/nllb-200-distilled-600M,wepụ site na mgbe e mesịrị
+817,ig,Igbo,omit until,wepụ ruo mgbe ị na-eme,,,facebook/nllb-200-distilled-600M,hapụ ruo mgbe
+818,ig,Igbo,omit until after,wepụ ruo mgbe mgbe,,,facebook/nllb-200-distilled-600M,hapụ ruo mgbe e mesịrị
+819,ig,Igbo,Text,Text,,,facebook/nllb-200-distilled-600M,Okwu
+841,ig,Igbo,Search,Search,,,facebook/nllb-200-distilled-600M,Chọọ
+847,ig,Igbo,rotate clockwise,na-agbagharị na clockwise,,,facebook/nllb-200-distilled-600M,tụgharị n’akụkụ aka nri
+849,ig,Igbo,Corpus,Corpus,,,facebook/nllb-200-distilled-600M,Otutu okwu edere ede
+850,ig,Igbo,Corpus Subititle,Corpus Subtitle,,,facebook/nllb-200-distilled-600M,Akụkụ Nkọwa Corpus
+851,ig,Igbo,Corpus Title,Isiokwu Corpus,,,facebook/nllb-200-distilled-600M,Isiokwu Corpus
+852,ig,Igbo,Words/Sentence,Okwu/okwu,,,facebook/nllb-200-distilled-600M,Okwu/Ahịrịokwu
+853,ig,Igbo,An estimate of the average number of words per sentence.,Ihe atụ nke ọnụ ọgụgụ okwu ndị a na-atụle kwa ahịrịokwu.,,,facebook/nllb-200-distilled-600M,Ntụle ọnụọgụ mkpụrụokwu dị n'etiti n'ahịrịokwu ọ bụla
+854,ig,Igbo,Average Words Per Sentence:,Nkezi okwu kwa ahịrịokwu:,,,facebook/nllb-200-distilled-600M,Nkezi okwu kwa ahịrịokwu:
+855,ig,Igbo,Whitespace Only,Naanị Whitespace,,,facebook/nllb-200-distilled-600M,Naanị Whitespace
+858,ig,Igbo,Add,Add,,,facebook/nllb-200-distilled-600M,Tinye
+859,ig,Igbo,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Kagbuo
+860,ig,Igbo,Clear,Clear,,,facebook/nllb-200-distilled-600M,Hichapụ
+861,ig,Igbo,Edit List,Dezie ndepụta,,,facebook/nllb-200-distilled-600M,Dezie Ndepụta
+862,ig,Igbo,Palette,Palette,,,facebook/nllb-200-distilled-600M,Ụdị agba
+863,ig,Igbo,Palette Editor,Palette Editor,,,facebook/nllb-200-distilled-600M,Nhazi Palette
+864,ig,Igbo,Remove,Wepụ,,,facebook/nllb-200-distilled-600M,Wepụ
+865,ig,Igbo,Save New Palette,Zọpụta New Palette,,,facebook/nllb-200-distilled-600M,Chekwaa Paletị Ọhụrụ
+866,ig,Igbo,Failed to get document terms for Trends.,Enweghi ike ịchọta usoro ederede maka Trends.,,,facebook/nllb-200-distilled-600M,Enweghị ike inweta okwu akwụkwọ a na Trends.
+868,ig,Igbo,Auto-Detect (recommended),Auto-Detect (na-atụ aro),,,facebook/nllb-200-distilled-600M,Nchọpụta n'onwe ya (ndụmọdụ)
+887,ig,Igbo,New Voyant Corpus,New Voyant Corpus,,,facebook/nllb-200-distilled-600M,Kọpus Vọyant Ọhụrụ
+888,ig,Igbo,Download,Download,,,facebook/nllb-200-distilled-600M,Budata
+889,ig,Igbo,Font family,Font family,,,facebook/nllb-200-distilled-600M,Ụdị fonti
+890,ig,Igbo,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Kagbuo
+891,ig,Igbo,Edit List,Dezie ndepụta,,,facebook/nllb-200-distilled-600M,Dezie Ndepụta
+892,ig,Igbo,"This is the list, one term per line.","Nke a bụ ndepụta ahụ, otu okwu kwa ahịrị.",,,facebook/nllb-200-distilled-600M,"Nke a bụ ndepụta, otu okwu n’ahịrị."
+893,ig,Igbo,Edit List,Dezie ndepụta,,,facebook/nllb-200-distilled-600M,Dezie Ndepụta
+894,ig,Igbo,List:,Ndepụta:,,,facebook/nllb-200-distilled-600M,Ndepụta:
+895,ig,Igbo,New User-Defined List,New User-Defined List,,,facebook/nllb-200-distilled-600M,Ndepụta Emebere Onye Ọrụ Ọhụrụ
+896,ig,Igbo,None,Ọ dịghị onye,,,facebook/nllb-200-distilled-600M,Ọnweghị
+897,ig,Igbo,Save,Save,,,facebook/nllb-200-distilled-600M,Chèkwáá
+898,ig,Igbo,White List:,White List:,,,facebook/nllb-200-distilled-600M,Ndepụta Ọcha:
+900,ig,Igbo,No Text Provided,Enweghị ederede nyere,,,facebook/nllb-200-distilled-600M,Enweghị ederede e nyere
+901,ig,Igbo,Open,Open,,,facebook/nllb-200-distilled-600M,Mepee
+902,ig,Igbo,Open an Existing Corpus,Mepee Corpus Dị adị,,,facebook/nllb-200-distilled-600M,Mepee Corpus dị adị
+903,ig,Igbo,Please provide text in the text box (or choose open or upload).,Biko nye ederede na igbe ederede (ma ọ bụ họrọ mepee ma ọ bụ bulite).,,,facebook/nllb-200-distilled-600M,Biko nye ederede na igbe ederede (ma ọ bụ họrọ mepee ma ọ bụ bulite).
+904,ig,Igbo,Please be sure to select a corpus.,Biko jide n'aka na ịhọrọ corpus.,,,facebook/nllb-200-distilled-600M,Biko hu na ịhọrọ korpus.
+905,ig,Igbo,Select an existing corpus,Họrọ corpus dị ugbu a,,,facebook/nllb-200-distilled-600M,Họrọ corpus dị adị
+906,ig,Igbo,Upload,Upload,,,facebook/nllb-200-distilled-600M,Bulite
+907,ig,Igbo,Upload one or more documents from your computer,Bulite otu ma ọ bụ karịa akwụkwọ site na kọmputa gị,,,facebook/nllb-200-distilled-600M,Bulite otu  akwukwo ma ọ bụ karịa site na kọmputa gị
+908,ig,Igbo,Choose a corpus,Họrọ corpus,,,facebook/nllb-200-distilled-600M,Họrọ korpus
+913,ig,Igbo,Select Facet,Họrọ Facet,,,facebook/nllb-200-distilled-600M,Họrọ Akụkụ
+915,ig,Igbo,Add,Add,,,facebook/nllb-200-distilled-600M,Tinye
+917,ig,Igbo,cancel,cancel,,,facebook/nllb-200-distilled-600M,Kagbuo
+918,ig,Igbo,Clear,Clear,,,facebook/nllb-200-distilled-600M,Hichapụ
+920,ig,Igbo,Edit Magnet,Dezie Magnet,,,facebook/nllb-200-distilled-600M,Dezie Magnet
+922,ig,Igbo,labels,label labels,,,facebook/nllb-200-distilled-600M,Akara aha
+924,ig,Igbo,remove,wepụ,,,facebook/nllb-200-distilled-600M,wepụ
+926,ig,Igbo,update,update,,,facebook/nllb-200-distilled-600M,melite
+942,ig,Igbo,sound,sound,,,facebook/nllb-200-distilled-600M,ụda
+943,ig,Igbo,Toggles the sound.,Toggles ụda ahụ.,,,facebook/nllb-200-distilled-600M,Gbanuo ma o bu gbapee ụda.
+945,ig,Igbo,Loading terms…,Loading terms...,,,facebook/nllb-200-distilled-600M,A na-ebubata okwu…
+947,ig,Igbo,Comparison,Ntụle,,,facebook/nllb-200-distilled-600M,Ntụnyere
+951,ig,Igbo,No matching results.,Enweghị nsonaazụ kwekọrọ.,,,facebook/nllb-200-distilled-600M,Enweghị nsonaazụ kwekọrọ.
+959,ig,Igbo,is empty,is empty  bụ ihe efu,,,facebook/nllb-200-distilled-600M,Odịghị ihe ọ bụla dina ya
+964,ig,Igbo,now,now,,,facebook/nllb-200-distilled-600M,ugbu a
+971,ig,Igbo,Clear,Clear,,,facebook/nllb-200-distilled-600M,Hichapụ
+974,ig,Igbo,Granularity,Granularity,,,facebook/nllb-200-distilled-600M,nkọwa zuru ezu
+982,ig,Igbo,Total,Total,,,facebook/nllb-200-distilled-600M,Ḿkpọ́kọ́tá
+983,ig,Igbo,Visualization,Visualization,,,facebook/nllb-200-distilled-600M,Ngosipụta
+1004,ig,Igbo,Catalogue,Catalogue,,,facebook/nllb-200-distilled-600M,katalcgụ
+1006,ig,Igbo,Max terms,Max okwu,,,facebook/nllb-200-distilled-600M,Okwu kacha ọtụtụ
+1007,ig,Igbo,Options,Nhọrọ,,,facebook/nllb-200-distilled-600M,Nhọrọ
+1008,ig,Igbo,Scale,Scale,,,facebook/nllb-200-distilled-600M,Ntọala
+1009,ig,Igbo,Cirrus,Cirrus,,,facebook/nllb-200-distilled-600M,Cirrus
+1010,ig,Igbo,Show,Gosi,,,facebook/nllb-200-distilled-600M,Gosi
+1011,ig,Igbo,Terms,Usoro,,,facebook/nllb-200-distilled-600M,Okwu
+1012,ig,Igbo,Cleaning,Ịsacha,,,facebook/nllb-200-distilled-600M,Nhicha
+1013,ig,Igbo,Clear,Clear,,,facebook/nllb-200-distilled-600M,Hichapụ
+1014,ig,Igbo,Context,Context,,,facebook/nllb-200-distilled-600M,Ọdịnaya
+1016,ig,Igbo,Release to remove this term,Hapụ iji wepụ okwu a,,,facebook/nllb-200-distilled-600M,wepụta iji wepụ okwu a
+1017,ig,Igbo,Links,Links,,,facebook/nllb-200-distilled-600M,Njikọ
+1019,ig,Igbo,Scatter,Chụsasịa,,,facebook/nllb-200-distilled-600M,Gbasa
+1020,ig,Igbo,context,Ọ bụ ya mere o ji bụrụ na e nwere ihe ndị o kwuru gbasara ya.,,,facebook/nllb-200-distilled-600M,ọnọdụ
+1021,ig,Igbo,corpus,corpus,,,facebook/nllb-200-distilled-600M,akụkụ ederede
+1022,ig,Igbo,Reset to corpus mode (contexts from all documents).,Tọgharịa na ọnọdụ corpus (ihe ndị gbara gburugburu site na akwụkwọ niile).,,,facebook/nllb-200-distilled-600M,Weghachi n’ụdị korpus (ọnọdụ site na akwụkwọ niile).
+1023,ig,Igbo,Document,Document,,,facebook/nllb-200-distilled-600M,Akwụkwọ
+1024,ig,Igbo,The document of the occurrence.,Akwụkwọ nke ihe merenụ.,,,facebook/nllb-200-distilled-600M,Akwụkwọ nke ihe merenụ.
+1025,ig,Igbo,No matching results.,Enweghị nsonaazụ kwekọrọ.,,,facebook/nllb-200-distilled-600M,Enweghị nsonaazụ kwekọrọ.
+1026,ig,Igbo,expand,expand expand gbasaa,,,facebook/nllb-200-distilled-600M,Dọtịa
+1028,ig,Igbo,Left,Left,,,facebook/nllb-200-distilled-600M,Aka Ekpe
+1029,ig,Igbo,Context to the left of the keyword.,Ihe gbara ya gburugburu n'aka ekpe nke isiokwu ahụ.,,,facebook/nllb-200-distilled-600M,Ihe gbara ya gburugburu n'aka ekpe nke isiokwu ahụ.
+1030,ig,Igbo,This is a limited access corpus and this tool’s functionality is restricted.,Nke a bụ a mmachi ohere corpus na ngwá ọrụ a functionality bụ mmachi.,,,facebook/nllb-200-distilled-600M,Ihe a bụ korpus nwere njedemede ma ngwá ọrụ a nwekwara njedemede
+1031,ig,Igbo,Position,Ọnọdụ,,,facebook/nllb-200-distilled-600M,Ọnọdụ
+1032,ig,Igbo,The position of the keyword within the document.,Ebe okwu bụ isi dị n'ime akwụkwọ ahụ.,,,facebook/nllb-200-distilled-600M,Ọnọdụ okwu igodo n’ime akwụkwọ.
+1033,ig,Igbo,Right,Right,,,facebook/nllb-200-distilled-600M,N'aka nri
+1034,ig,Igbo,Context to the right of the keyword.,Ihe gbara ya gburugburu n'aka nri nke isiokwu ahụ.,,,facebook/nllb-200-distilled-600M,Ihe gbara ya gburugburu n'aka nri nke isiokwu ahụ.
+1035,ig,Igbo,The keyword for the context.,Okwu bụ isi maka ihe gbara ya gburugburu.,,,facebook/nllb-200-distilled-600M,Okwu igodo maka ọnọdụ.
+1036,ig,Igbo,Contexts,Contexts,,,facebook/nllb-200-distilled-600M,Ọdịnaya
+1037,ig,Igbo,context,Ọ bụ ya mere o ji bụrụ na e nwere ihe ndị o kwuru gbasara ya.,,,facebook/nllb-200-distilled-600M,ọnọdụ
+1038,ig,Igbo,Collocate,Collocate,,,facebook/nllb-200-distilled-600M,Njikọta
+1039,ig,Igbo,Count (context),Count (context),,,facebook/nllb-200-distilled-600M,Ọgụgụ (ọnọdụ)
+1040,ig,Igbo,The number of times this collocate occurs near the keyword term in the corpus.,Ọnụ ọgụgụ nke ugboro a na-eme ihe a na-eme n'akụkụ okwu isiokwu na corpus.,,,facebook/nllb-200-distilled-600M,Ugboro ole okwu a na-esonyere okwu dapụtara n'akụkụ  okwu isi nke nchịkọta ederede.
+1041,ig,Igbo,This is the collocate (context) term that occurs near the keyword term.,Nke a bụ okwu nke na-eme n'akụkụ okwu isiokwu.,,,facebook/nllb-200-distilled-600M,Nke a bụ okwu (ọnọdụ) na-esonyere  okwu nke na-adapụta na-akụkụ
+1042,ig,Igbo,No matching results.,Enweghị nsonaazụ kwekọrọ.,,,facebook/nllb-200-distilled-600M,Enweghị nsonaazụ kwekọrọ.
+1045,ig,Igbo,Term,Okwu,,,facebook/nllb-200-distilled-600M,Okwu
+1046,ig,Igbo,Count (keyword),Count (keyword),,,facebook/nllb-200-distilled-600M,Ọnụ Ọgụgụ (isi okwu)
+1047,ig,Igbo,The number of times the keyword term occurs in the corpus.,Ọnụ ọgụgụ ugboro ole okwu isiokwu pụtara na corpus.,,,facebook/nllb-200-distilled-600M,Ugboro ole okwu mkpọlite isiokwu dapụtara na nchịkọta ederede
+1048,ig,Igbo,This is the keyword term around which collocate (context) terms are counted.,Nke a bụ okwu okwu dị mkpa nke a na-agụta okwu ndị gbara gburugburu.,,,facebook/nllb-200-distilled-600M,Nke a bụ okwu isiokwu nke okwu ndi na-esokọta (ọnọdụ) dabeere
+1049,ig,Igbo,Collocates,Ndị na-anọchite anya ya,,,facebook/nllb-200-distilled-600M,na-agbakọta
+1050,ig,Igbo,limited (non-consumptive),limited (abụghị oriri),,,facebook/nllb-200-distilled-600M,nwere oke (Nke a naghị eji emepụta ihe ọzọ)
+1051,ig,Igbo,none,Ọ dịghị onye,,,facebook/nllb-200-distilled-600M,Ọnweghị
+1052,ig,Igbo,other access,Access ọzọ,,,facebook/nllb-200-distilled-600M,nnweta ọzọ
+1054,ig,Igbo,Access Management,Access Management,,,facebook/nllb-200-distilled-600M,Nlekọta Nweta
+1056,ig,Igbo,access code,Koodu ohere ịnweta,,,facebook/nllb-200-distilled-600M,koodu nnweta
+1057,ig,Igbo,admin code,koodu nchịkwa admin,,,facebook/nllb-200-distilled-600M,kodu admin
+1059,ig,Igbo,incompatible (likely error): ,incompatible (ekwe omume njehie):,,,facebook/nllb-200-distilled-600M,ha adabaghi (ike kwa o bulu njehie):
+1060,ig,Igbo,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Kagbuo
+1061,ig,Igbo,Type in one or more URLs on separate lines or paste in a full text.,Pịnye otu ma ọ bụ karịa URL na ahịrị dị iche iche ma ọ bụ mado ya na ederede zuru ezu.,,,facebook/nllb-200-distilled-600M,Pịnye otu URL ma ọ bụ karịa na ahịrị dị iche iche ma ọ bụ mado ederede zuru ezu.
+1062,ig,Igbo,Error,Error,,,facebook/nllb-200-distilled-600M,Njehie
+1065,ig,Igbo,File Types Warning,Ụdị faịlụ Ịdọ Aka ná Ntị,,,facebook/nllb-200-distilled-600M,Ụdị faịlụ Ịdọ Aka ná Ntị
+1066,ig,Igbo,Options,Nhọrọ,,,facebook/nllb-200-distilled-600M,Nhọrọ
+1067,ig,Igbo,Options,Nhọrọ,,,facebook/nllb-200-distilled-600M,Nhọrọ
+1069,ig,Igbo,Input Format,Ntinye Format Input,,,facebook/nllb-200-distilled-600M,Usoro Ntinye
+1070,ig,Igbo,Auto-Detect (recommended),Auto-Detect (na-atụ aro),,,facebook/nllb-200-distilled-600M,Nchọpụta n'onwe ya (a na-atu aro)
+1073,ig,Igbo,Comma-separated numbers only.,Ọ bụ naanị nọmba ndị e ji kọmpat kewaa.,,,facebook/nllb-200-distilled-600M,Nọmba ndị e kewapụrụ site na comma naanị.
+1077,ig,Igbo,Reveal,Kpugheere m ya.,,,facebook/nllb-200-distilled-600M,Kpugheere m ya.
+1078,ig,Igbo,Are you sure you wish to continue?,Ì ji n'aka na ị chọrọ ịnọgide na - eme otú ahụ ?,,,facebook/nllb-200-distilled-600M,Ị ji n'aka na ịchọrọ ịga n'ihu?
+1079,ig,Igbo,Author,Author,,,facebook/nllb-200-distilled-600M,Onye dere
+1080,ig,Igbo,Content,Ọdịnaya,,,facebook/nllb-200-distilled-600M,Ọdịnaya
+1082,ig,Igbo,Documents,Documents,,,facebook/nllb-200-distilled-600M,Dọkụmentị
+1083,ig,Igbo,from entire columns,site na ogidi dum,,,facebook/nllb-200-distilled-600M,site na kọlụm niile
+1085,ig,Igbo,from entire table,si tebụl dum,,,facebook/nllb-200-distilled-600M,site na tebul niile
+1087,ig,Igbo,No Headers Row,Enweghị isi okwu n'ahịrị,,,facebook/nllb-200-distilled-600M,Enweghị isi okwu n'ahịrị
+1089,ig,Igbo,Tables,Tebụl,,,facebook/nllb-200-distilled-600M,Tebul
+1091,ig,Igbo,Title,Isiokwu,,,facebook/nllb-200-distilled-600M,Isiokwu
+1092,ig,Igbo,Add Texts,Tinye ederede,,,facebook/nllb-200-distilled-600M,Tinye ederede
+1093,ig,Igbo,Tokenization,Tokenization,,,facebook/nllb-200-distilled-600M,Ịgbasị mkpụrụokwu
+1094,ig,Igbo,Automatic (highly recommended),Automatic (na-atụ aro ya nke ukwuu),,,facebook/nllb-200-distilled-600M,Akpaghị aka (akwadoro ya nke ukwuu)
+1095,ig,Igbo,Tokenization,Tokenization,,,facebook/nllb-200-distilled-600M,Ịgbasị mkpụrụokwu
+1096,ig,Igbo,Simple Word Boundaries,Okwu dị mfe dị iche iche dị iche iche.,,,facebook/nllb-200-distilled-600M,Ókè mkpụrụokwu dị mfe
+1097,ig,Igbo,unrecognized (possible error): ,unrecognized (ekwe omume njehie):,,,facebook/nllb-200-distilled-600M,amaghị (nwere ike ịbụ njehie):
+1098,ig,Igbo,Uploading corpus…,Uploading corpus...,,,facebook/nllb-200-distilled-600M,Na-ebubata korpus…
+1101,ig,Igbo,Author,Author,,,facebook/nllb-200-distilled-600M,Onye dere
+1102,ig,Igbo,Content,Ọdịnaya,,,facebook/nllb-200-distilled-600M,Ọdịnaya
+1103,ig,Igbo,Documents,Documents,,,facebook/nllb-200-distilled-600M,Dọkụmentị
+1104,ig,Igbo,Group by,Group by,,,facebook/nllb-200-distilled-600M,Chịkọta site na
+1105,ig,Igbo,Title,Isiokwu,,,facebook/nllb-200-distilled-600M,Aha
+1107,ig,Igbo,Corpus View,Corpus View,,,facebook/nllb-200-distilled-600M,Nlele Korpus
+1108,ig,Igbo,No matching results.,Enweghị nsonaazụ kwekọrọ.,,,facebook/nllb-200-distilled-600M,Enweghị nsonaazụ kwekọrọ.
+1110,ig,Igbo,Matching terms: {count},Usoro kwekọrọ ekwekọ: {count},,,facebook/nllb-200-distilled-600M,Okwu dakọtara: {count}
+1112,ig,Igbo,The relative frequency (per million) of this term in the entire corpus.,Ọ bụ ugboro ole a na-eji okwu a eme ihe (kwa nde) n'ime ihe niile dị n'ime ya.,,,facebook/nllb-200-distilled-600M,Riletiv Frikwensi (n'ime otu nde) nke okwu a n'ime korpus ahụ dum.
+1113,ig,Igbo,Peakedness,Ọ bụ n'ebe kasị elu ka ọ dị.,,,facebook/nllb-200-distilled-600M,N'elu elu
+1115,ig,Igbo,Skew,Skew,,,facebook/nllb-200-distilled-600M,Nhazi
+1117,ig,Igbo,The term in the corpus.,Okwu ahụ dị n'ime corpus.,,,facebook/nllb-200-distilled-600M,Okwu dị n'ime korpus
+1118,ig,Igbo,Terms,Usoro,,,facebook/nllb-200-distilled-600M,Okwu
+1122,ig,Igbo,Custom View,Echiche Omenala Omenala,,,facebook/nllb-200-distilled-600M,Nlele i haziri onwe gi
+1123,ig,Igbo,Add,Add,,,facebook/nllb-200-distilled-600M,Tinye
+1124,ig,Igbo,Click here to add new documents to this corpus.,Pịa ebe a iji tinye akwụkwọ ọhụrụ na corpus a.,,,facebook/nllb-200-distilled-600M,Pịa ebe a iji tinye akwụkwọ ọhụrụ na koopusu a.
+1126,ig,Igbo,Author,Author,,,facebook/nllb-200-distilled-600M,Onye dere
+1127,ig,Igbo,Title,Isiokwu,,,facebook/nllb-200-distilled-600M,Aha
+1128,ig,Igbo,No matching results.,Enweghị nsonaazụ kwekọrọ.,,,facebook/nllb-200-distilled-600M,Enweghị nsonaazụ kwekọrọ.
+1129,ig,Igbo,Error,Error,,,facebook/nllb-200-distilled-600M,Njehie
+1132,ig,Igbo,Keep,"N'ihi ya, anyị kwesịrị ịna-echeta na anyị na-eme ihe niile anyị nwere ike ime.",,,facebook/nllb-200-distilled-600M,Debe
+1133,ig,Igbo,Create a <i>new</i> corpus that only keeps the {0:plural('selected document')}?,Mepụta ihe ọhụrụ nke na-echekwa naanị {0:plural('selected document')}?,,,facebook/nllb-200-distilled-600M,Wulite corpus <i>ọhụrụ</i>korpus nke ga-edebe naanị {0:plural('selected document')}?
+1134,ig,Igbo,Create a <i>new</i> corpus that only keeps the {0:plural('selected document')}?,Mepụta ihe ọhụrụ nke na-echekwa naanị {0:plural('selected document')}?,,,facebook/nllb-200-distilled-600M,Wulite korpus <i>ọhụrụ</i> nke ga-edebe naanị {0:plural('selected document')}?
+1136,ig,Igbo,Language,Asụsụ  Language,,,facebook/nllb-200-distilled-600M,Asụsụ
+1137,ig,Igbo,Matching documents: {count},Ihe odide kwekọrọ ekwekọ: {count},,,facebook/nllb-200-distilled-600M,Akwụkwọ ndị dakọtara: {count}
+1138,ig,Igbo,Modify,Gbanwee,,,facebook/nllb-200-distilled-600M,Gbanwee
+1140,ig,Igbo,New Corpus,New Corpus New,,,facebook/nllb-200-distilled-600M,Kọpus ọhụrụ
+1142,ig,Igbo,Remove,Wepụ,,,facebook/nllb-200-distilled-600M,Wepụ
+1146,ig,Igbo,Reorder,Ntụgharị nke usoro ahụ,,,facebook/nllb-200-distilled-600M,Hazigharịa
+1147,ig,Igbo,Create a <i>new</i> corpus based on the order shown?,Mepụta ihe ọhụrụ nke dabeere na usoro egosiri?,,,facebook/nllb-200-distilled-600M,Mepụta corpus <i> ọhụrụ</i> dabere n'usoro egosiri?
+1152,ig,Igbo,Documents,Documents,,,facebook/nllb-200-distilled-600M,Dọkụmentị
+1153,ig,Igbo,Words,Okwu,,,facebook/nllb-200-distilled-600M,Okwu
+1154,ig,Igbo,Types,Types,,,facebook/nllb-200-distilled-600M,Ụdị
+1155,ig,Igbo,Ratio,Ọnụ ọgụgụ,,,facebook/nllb-200-distilled-600M,oke
+1156,ig,Igbo,Add Row,Row Add Add Row Add,,,facebook/nllb-200-distilled-600M,Tinye Ahịrị
+1157,ig,Igbo,<i>advanced query</i>,<i>advanced query</i>,,,facebook/nllb-200-distilled-600M,<i>ajụjụ mgbatị</i>
+1158,ig,Igbo,author,Author,,,facebook/nllb-200-distilled-600M,onye dere
+1159,ig,Igbo,Count,Count,,,facebook/nllb-200-distilled-600M,Ọgụgụ
+1161,ig,Igbo,type query here,pịnye ajụjụ ebe a,,,facebook/nllb-200-distilled-600M,dee ajụjụ ebe a
+1162,ig,Igbo,No matching results.,Enweghị nsonaazụ kwekọrọ.,,,facebook/nllb-200-distilled-600M,Enweghị nsonaazụ kwekọrọ.
+1163,ig,Igbo,New Corpus,New Corpus New,,,facebook/nllb-200-distilled-600M,Kọpus ọhụrụ
+1165,ig,Igbo,Field,Ubi nke Ubi,,,facebook/nllb-200-distilled-600M,Ebe ọrụ
+1166,ig,Igbo,loading corpus,loading corpus,,,facebook/nllb-200-distilled-600M,a na-ebubata korpus
+1168,ig,Igbo,Operator,Onye ọrụ ahụ,,,facebook/nllb-200-distilled-600M,Onye ọrụ
+1169,ig,Igbo,publication date,ụbọchị mbipụta nke mbipụta,,,facebook/nllb-200-distilled-600M,ụbọchị mbipụta
+1170,ig,Igbo,publisher,onye nkwusa,,,facebook/nllb-200-distilled-600M,onye mbipụta
+1171,ig,Igbo,publication location,ebe obibi nke mbipụta,,,facebook/nllb-200-distilled-600M,Ebe e bipụtara ya
+1172,ig,Igbo,Query,Ajụjụ,,,facebook/nllb-200-distilled-600M,Ajụjụ
+1174,ig,Igbo,text (default),(ndabara) text,,,facebook/nllb-200-distilled-600M,okwu (ndabara)
+1175,ig,Igbo,Documents Finder,Ihe nchọgharị akwụkwọ Finder,,,facebook/nllb-200-distilled-600M,Ihe nchọgharị akwụkwọ
+1176,ig,Igbo,title,aha aha title,,,facebook/nllb-200-distilled-600M,aha
+1178,ig,Igbo,No matching results.,Enweghị nsonaazụ kwekọrọ.,,,facebook/nllb-200-distilled-600M,Enweghị nsonaazụ kwekọrọ.
+1180,ig,Igbo,Matching terms: {count},Usoro kwekọrọ ekwekọ: {count},,,facebook/nllb-200-distilled-600M,Okwu dakọtara: {count}
+1184,ig,Igbo,Significance,Ihe dị mkpa,,,facebook/nllb-200-distilled-600M,Ihe dị mkpa
+1186,ig,Igbo,Document Terms,Okwu Document,,,facebook/nllb-200-distilled-600M,Okwu Akwụkwọ
+1188,ig,Igbo,Z-Score,Z-Score,,,facebook/nllb-200-distilled-600M,Z-Score
+1190,ig,Igbo,Clear,Clear,,,facebook/nllb-200-distilled-600M,Hichapụ
+1191,ig,Igbo,Context,Context,,,facebook/nllb-200-distilled-600M,Ọdịnaya
+1192,ig,Igbo,Find Term,Chọta Okwu,,,facebook/nllb-200-distilled-600M,Chọta Okwu
+1193,ig,Igbo,Hide Term,Hide Term,,,facebook/nllb-200-distilled-600M,Zoo Okwu
+1195,ig,Igbo,Options,Nhọrọ,,,facebook/nllb-200-distilled-600M,Nhọrọ
+1196,ig,Igbo,Remove Term,Wepụ Okwu,,,facebook/nllb-200-distilled-600M,Wepụ Okwu
+1197,ig,Igbo,Settings,Ntọala,,,facebook/nllb-200-distilled-600M,Ntoala
+1198,ig,Igbo,Show Term,Gosi okwu Show Term,,,facebook/nllb-200-distilled-600M,Gosi Okwu
+1199,ig,Igbo,Speed,Speed,,,facebook/nllb-200-distilled-600M,Ọsọ
+1200,ig,Igbo,Start,Start,,,facebook/nllb-200-distilled-600M,Malite
+1201,ig,Igbo,Turn,Gbanwee,,,facebook/nllb-200-distilled-600M,Zụgharịa
+1202,ig,Igbo,Knots,Nkọwa nke Nkọwa,,,facebook/nllb-200-distilled-600M,nọts
+1203,ig,Igbo,Visualization,Visualization,,,facebook/nllb-200-distilled-600M,Ngosipụta
+1205,ig,Igbo,Use Current Version,Jiri Version Ugbu a,,,facebook/nllb-200-distilled-600M,Jiri Ụdị Ugbu a
+1206,ig,Igbo,Error,Error,,,facebook/nllb-200-distilled-600M,Njehie
+1209,ig,Igbo,Use Old Version,Jiri Old Version,,,facebook/nllb-200-distilled-600M,Jiri Ụdị Ochie
+1210,ig,Igbo,No Such Tool,Enweghị ngwá ọrụ dị otú ahụ,,,facebook/nllb-200-distilled-600M,Enweghị ngwá ọrụ dị otú ahụ
+1212,ig,Igbo,Error,Error,,,facebook/nllb-200-distilled-600M,Njehie
+1213,ig,Igbo,Information,Ozi,,,facebook/nllb-200-distilled-600M,Ozi
+1214,ig,Igbo,Loading,Loading,,,facebook/nllb-200-distilled-600M,Na-ebubata
+1215,ig,Igbo,Count,Count,,,facebook/nllb-200-distilled-600M,Ọgụgụ
+1216,ig,Igbo,Relative,Relative,,,facebook/nllb-200-distilled-600M,Nke metụtara
+1217,ig,Igbo,Term,Okwu,,,facebook/nllb-200-distilled-600M,Okwu
+1218,ig,Igbo,Trend,Trend,,,facebook/nllb-200-distilled-600M,Ụzọ Mgbawe
+1219,ig,Igbo,No matching results.,Enweghị nsonaazụ kwekọrọ.,,,facebook/nllb-200-distilled-600M,Enweghị nsonaazụ kwekọrọ.
+1221,ig,Igbo,Length,Ogologo,,,facebook/nllb-200-distilled-600M,Ogologo
+1224,ig,Igbo,Overlap,"N'ezie, ọ bụ overlap.",,,facebook/nllb-200-distilled-600M,Nkwakọrịta
+1226,ig,Igbo,prioritize longest phrases,hazie ahịrịokwu ndị toro ogologo,,,facebook/nllb-200-distilled-600M,bute ụzọ ahịrịokwu ndị toro ogologo
+1228,ig,Igbo,none (keep all),ọ dịghị onye (keep all),,,facebook/nllb-200-distilled-600M,ọ dịghị (debe ha niile)
+1230,ig,Igbo,Term,Okwu,,,facebook/nllb-200-distilled-600M,Okwu
+1231,ig,Igbo,Count,Count,,,facebook/nllb-200-distilled-600M,Ọgụ
+1234,ig,Igbo,Phrases,Phrases,,,facebook/nllb-200-distilled-600M,Ahịrịokwu
+1235,ig,Igbo,document frequency:,ugboro ole akwụkwọ:,,,facebook/nllb-200-distilled-600M,ugboro ole akwụkwọ:
+1237,ig,Igbo,This is a limited access corpus and this tool’s functionality is restricted.,Nke a bụ a mmachi ohere corpus na ngwá ọrụ a functionality bụ mmachi.,,,facebook/nllb-200-distilled-600M,Nke a bụ Kọpus na  ngwá ọru amachibidoro
+1238,ig,Igbo,Reader,Onye na-agụ akwụkwọ,,,facebook/nllb-200-distilled-600M,Onye na-agụ akwụkwọ
+1239,ig,Igbo,Categories,Categories,,,facebook/nllb-200-distilled-600M,Udi
+1240,ig,Igbo,Friction,Ọgba aghara,,,facebook/nllb-200-distilled-600M,Ọgba aghara
+1241,ig,Igbo,Loading entities…,Loading entities...,,,facebook/nllb-200-distilled-600M,A na-ebubata ihe…
+1242,ig,Igbo,Locations,Ebe ndị e mere ya,,,facebook/nllb-200-distilled-600M,Ebe
+1246,ig,Igbo,Organizations,Organizations,,,facebook/nllb-200-distilled-600M,Ụlọ ọrụ
+1247,ig,Igbo,People,Ndị mmadụ,,,facebook/nllb-200-distilled-600M,Ndị mmadụ
+1248,ig,Igbo,Reload,Reload,,,facebook/nllb-200-distilled-600M,Bidogharịa
+1250,ig,Igbo,Stiffness,Mgbagwoju anya,,,facebook/nllb-200-distilled-600M,Ịsị ike
+1252,ig,Igbo,Add Term,Tinye Okwu Add Term,,,facebook/nllb-200-distilled-600M,Tinye Okwu
+1253,ig,Igbo,Analysis,Analysis,,,facebook/nllb-200-distilled-600M,Nyocha
+1254,ig,Igbo,Correspondence Analysis,Nnyocha Nkọwapụta,,,facebook/nllb-200-distilled-600M,Nyocha Mmekọrịta
+1257,ig,Igbo,Dimension,Ọdịdị nke akụkụ,,,facebook/nllb-200-distilled-600M,akụkụ
+1258,ig,Igbo,Dimensions,Dimensions,,,facebook/nllb-200-distilled-600M,Akụkụ
+1259,ig,Igbo,<b>{0}</b><br><b>Word Count</b><br>{1},2§{0}§</b><br><b>Word Count</b><br>{1}§,,,facebook/nllb-200-distilled-600M,<b>{0}</b><br><b>Ọgụgụ Okwu</b><br>{1}
+1260,ig,Igbo,Document Similarity,Nkọwapụta yiri nke ahụ,,,facebook/nllb-200-distilled-600M,Akwụkwọ myirita
+1261,ig,Igbo,Documents,Documents,,,facebook/nllb-200-distilled-600M,Akwukwo
+1262,ig,Igbo,Fill,Jupụta,,,facebook/nllb-200-distilled-600M,Jupụta
+1263,ig,Igbo,Frequencies,Frequencies,,,facebook/nllb-200-distilled-600M,Ọnụ ọgụgụ
+1266,ig,Igbo,Labels,Labels,,,facebook/nllb-200-distilled-600M,Akara
+1267,ig,Igbo,Loading,Loading,,,facebook/nllb-200-distilled-600M,O na-ebupata
+1268,ig,Igbo,Nearby,Nearby,,,facebook/nllb-200-distilled-600M,N'ebe dị nso
+1269,ig,Igbo,Nearby <b>{0}</b>,Nearby <b>{0}</b>,,,facebook/nllb-200-distilled-600M,N'ebe dị nso <b>{0}</b>
+1270,ig,Igbo,No term selected.,Enweghị okwu ahọpụtara.,,,facebook/nllb-200-distilled-600M,Enweghị okwu ahọpụtara.
+1271,ig,Igbo,Terms,Usoro,,,facebook/nllb-200-distilled-600M,Okwu
+1275,ig,Igbo,Raw,Raw,,,facebook/nllb-200-distilled-600M,ka odi
+1276,ig,Igbo,Raw Frequencies,Raw Frequencies,,,facebook/nllb-200-distilled-600M,Ọnụ ọgụgụ ka odi
+1278,ig,Igbo,Relative,Relative,,,facebook/nllb-200-distilled-600M,Nke metụtara
+1279,ig,Igbo,Remove,Wepụ,,,facebook/nllb-200-distilled-600M,Wepụ
+1280,ig,Igbo,Remove <b>{0}</b>,Wepụ <b>{0}</b>,,,facebook/nllb-200-distilled-600M,Wepụ <b>{0}</b>
+1281,ig,Igbo,Summary,Nchịkọta,,,facebook/nllb-200-distilled-600M,Nchịkọta
+1282,ig,Igbo,Term,Okwu,,,facebook/nllb-200-distilled-600M,Okwu
+1283,ig,Igbo,Terms,Usoro,,,facebook/nllb-200-distilled-600M,Okwu
+1284,ig,Igbo,Terms,Usoro,,,facebook/nllb-200-distilled-600M,Okwu
+1291,ig,Igbo,Scatter,Chụsasịa,,,facebook/nllb-200-distilled-600M,Chụsaa
+1292,ig,Igbo,Clear Terms,Okwu doro anya,,,facebook/nllb-200-distilled-600M,Hichapụ Okwu
+1293,ig,Igbo,Documents,Documents,,,facebook/nllb-200-distilled-600M,Akwukwo
+1294,ig,Igbo,Document Segments,Akụkụ Akwụkwọ Nsọ nke Akwụkwọ,,,facebook/nllb-200-distilled-600M,Akuku Akwukwo
+1295,ig,Igbo,Frequencies,Frequencies,,,facebook/nllb-200-distilled-600M,Ọnụ ọgụgụ
+1298,ig,Igbo,Raw Frequencies,Raw Frequencies,,,facebook/nllb-200-distilled-600M,Ọnụ ọgụgụ ka odi
+1300,ig,Igbo,Segments,Segments,,,facebook/nllb-200-distilled-600M,Akụkụ ndia
+1302,ig,Igbo,Authors,Ndị edemede,,,facebook/nllb-200-distilled-600M,Ndị dere akwụkwọ
+1303,ig,Igbo,Download ZIP Archive,Download ZIP Archive,,,facebook/nllb-200-distilled-600M,Budata ZIP Archive
+1304,ig,Igbo,Full-text,Full-text,,,facebook/nllb-200-distilled-600M,Akwụkwọ zuru ezu
+1306,ig,Igbo,Publishers,Ndị nkwusa,,,facebook/nllb-200-distilled-600M,Ndị mbipụta
+1307,ig,Igbo,New Voyant Corpus,New Voyant Corpus,,,facebook/nllb-200-distilled-600M,Kọpus Vọyant Ọhụrụ
+1312,ig,Igbo,<b>Distinctive words</b> (compared to the rest of the corpus): ,<b> Okwu ndị dị iche </b> (ma e jiri ya tụnyere ihe ndị ọzọ dị n'ime akwụkwọ ahụ):,,,facebook/nllb-200-distilled-600M,<b>Okwu ndị dị iche</b> (ma e jiri ya tụnyere ihe ndị ọzọ dị n'ime korpus):
+1313,ig,Igbo,Vocabulary Density: ,Okwu ọnụ ọgụgụ nke okwu:,,,facebook/nllb-200-distilled-600M,ọnụ ọgụgụ nke okwu:
+1314,ig,Igbo,Document Length: ,Ogologo akwụkwọ:,,,facebook/nllb-200-distilled-600M,Ogologo akwụkwọ:
+1317,ig,Igbo,Highest: ,Kasị elu:,,,facebook/nllb-200-distilled-600M,Kachasị elu:
+1318,ig,Igbo,items,ihe ndị dị na ya.,,,facebook/nllb-200-distilled-600M,ihe ndị dị na ya.
+1319,ig,Igbo,Longest: ,Ogologo oge:,,,facebook/nllb-200-distilled-600M,Ọ kacha ogologo:
+1320,ig,Igbo,Lowest: ,Ebe kasị ala:,,,facebook/nllb-200-distilled-600M,Ebe kasị ala:
+1321,ig,Igbo,More…,More...,,,facebook/nllb-200-distilled-600M,Ozó…
+1322,ig,Igbo,"<a href=""#"" onclick=""return false"">Next {0} of {1} remaining</a>","<a href=""#"" onclick=""return false"">Next {0} nke {1} nke fọdụrụnụ </a>",,,facebook/nllb-200-distilled-600M,"<a href=""#"" onclick=""return false"">{0} n'ime {1} nke fọdụrụ</a>"
+1323,ig,Igbo,Most <b>frequent words</b> in the corpus: ,Most <b>frequent words</b> in the corpus:,,,facebook/nllb-200-distilled-600M,Kachasị <b>okwu a na-ejikarị</b> na korpus:
+1324,ig,Igbo,number of words in this document,Ọnụ ọgụgụ okwu dị na akwụkwọ a,,,facebook/nllb-200-distilled-600M,ọnụ ọgụgụ okwu n’ ime akwụkwọ a
+1325,ig,Igbo,All…,All...,,,facebook/nllb-200-distilled-600M,Ha nile...
+1326,ig,Igbo,Shortest: ,Nke kachasị mkpụmkpụ:,,,facebook/nllb-200-distilled-600M,Nke kachasị mkpụmkpụ:
+1327,ig,Igbo,Summary,Nchịkọta,,,facebook/nllb-200-distilled-600M,Nchịkọta
+1331,ig,Igbo,Speed,Speed,,,facebook/nllb-200-distilled-600M,Ọsọ
+1337,ig,Igbo,Remove <b>{0}</b>,Wepụ <b>{0}</b>,,,facebook/nllb-200-distilled-600M,Wepụ <b>{0}</b>
+1338,ig,Igbo,Reset,Tọgharịa Reset,,,facebook/nllb-200-distilled-600M,Megharịa
+1340,ig,Igbo,Segments,Segments,,,facebook/nllb-200-distilled-600M,Akụkụ ndia
+1342,ig,Igbo,Speed,Speed,,,facebook/nllb-200-distilled-600M,Ọsọ
+1344,ig,Igbo,Terms,Usoro,,,facebook/nllb-200-distilled-600M,Okwu
+1346,ig,Igbo,Visualization,Visualization,,,facebook/nllb-200-distilled-600M,Ngosipụta
+1353,ig,Igbo,Documents,Documents,,,facebook/nllb-200-distilled-600M,Akwụkwọ
+1354,ig,Igbo,Frequencies,Frequencies,,,facebook/nllb-200-distilled-600M,Ọnụ ọgụgụ
+1357,ig,Igbo,Options,Nhọrọ,,,facebook/nllb-200-distilled-600M,Nhọrọ
+1358,ig,Igbo,Raw,Raw,,,facebook/nllb-200-distilled-600M,dị ka ọ dị
+1359,ig,Igbo,Raw Frequencies,Raw Frequencies,,,facebook/nllb-200-distilled-600M,Ọnụ ọgụgụ ka odi
+1360,ig,Igbo,Relative,Relative,,,facebook/nllb-200-distilled-600M,Nke metụtara
+1361,ig,Igbo,Relative Frequencies,Relative Frequencies,,,facebook/nllb-200-distilled-600M,ugboro ole ihe nwere ike ime
+1362,ig,Igbo,Scale,Scale,,,facebook/nllb-200-distilled-600M,Ọkwa
+1363,ig,Igbo,Document Segments,Akụkụ Akwụkwọ Nsọ nke Akwụkwọ,,,facebook/nllb-200-distilled-600M,Akụkụ Akwụkwọ
+1364,ig,Igbo,Segments,Segments,,,facebook/nllb-200-distilled-600M,Nkebi
+1365,ig,Igbo,Trends,Trends,,,facebook/nllb-200-distilled-600M,Ụdị
+1366,ig,Igbo,Privacy,Nzuzo  Privacy,,,facebook/nllb-200-distilled-600M,Ǹzúzó (Privacy)
+1368,ig,Igbo,"<a href=""http://docs.voyant-tools.org/"" target=""_blank"">Voyant Tools</a>","<a href=""http://docs.voyant-tools.org/"" target=""_blank"">Voyant Tools</a>",,,facebook/nllb-200-distilled-600M,"<a href=""http://docs.voyant-tools.org/"" target=""_blank"">Ngwọọrụ Voyant</a>"
+1369,ig,Igbo,Voyant Tools,Voyant Tools,,,facebook/nllb-200-distilled-600M,Ngwaọrụ Voyant
+1370,ig,Igbo,Voyant Tools is a web-based reading and analysis environment for digital texts.,Voyant Tools bụ ebe nrụọrụ weebụ na-agụ ma na-enyocha gburugburu ebe obibi maka ederede dijitalụ.,,,facebook/nllb-200-distilled-600M,Voyant Tools bụ ebe nrụọrụ weebụ na-agụ ma na-enyocha ederede dijitalụ.
+1371,ig,Igbo,Start Over,Malitegharịa ekwentị malitegharịa,,,facebook/nllb-200-distilled-600M,Malite ọzọ
+1372,ig,Igbo,Are you sure you want to start over (and leave the current corpus)?,Ì ji n'aka na ị chọrọ ịmalitegharịa (ma hapụ ihe ndị dị ugbu a)?,,,facebook/nllb-200-distilled-600M,Ì ji n'aka na ị chọrọ ịmalitegharịa (ma hapụ ihe ndị dị ugbu a)?
+1373,ig,Igbo,Click to start over from the corpus creation screen.,Pịa iji malitegharịa site na ihuenyo okike corpus.,,,facebook/nllb-200-distilled-600M,Pịa ka ịmaliteghachi site na ihuenyo imepụta korpus.
+1374,ig,Igbo,Voyant Tools,Voyant Tools,,,facebook/nllb-200-distilled-600M,Ngwaọrụ Voyant
+1376,ig,Igbo,Error,Error,,,facebook/nllb-200-distilled-600M,Njehie
+1377,ig,Igbo,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Kagbuo
+1378,ig,Igbo,Download,Download,,,facebook/nllb-200-distilled-600M,Budata
+1379,ig,Igbo,Export,Export,,,facebook/nllb-200-distilled-600M,mbupụ
+1380,ig,Igbo,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Kagbuo
+1381,ig,Igbo,Confirm,Kwado,,,facebook/nllb-200-distilled-600M,Kwado
+1382,ig,Igbo,Export,Export,,,facebook/nllb-200-distilled-600M,mbupụ
+1383,ig,Igbo,Export Bibliographic Reference,Akwụkwọ Nsọ Export Reference,,,facebook/nllb-200-distilled-600M,Zipụ Bibliogràfịkị Riferensi
+1386,ig,Igbo,Export Data,Data mbupụ data,,,facebook/nllb-200-distilled-600M,Zipu deta
+1388,ig,Igbo,Export Error,Njehie mbupụ,,,facebook/nllb-200-distilled-600M,Zipu Njehie
+1389,ig,Igbo,Export Current Data,Data Export Current Data,,,facebook/nllb-200-distilled-600M,Zipụ Deta Ugbu a
+1394,ig,Igbo,export a PNG image of this visualization,a PNG image nke a visualization export,,,facebook/nllb-200-distilled-600M,zipu onyonyo PNG nke ngosipụta a
+1396,ig,Igbo,Export PNG,PNG Export PNG,,,facebook/nllb-200-distilled-600M,Zipu PNG
+1397,ig,Igbo,export the SVG of this visualization,SVG nke visualization a bụ mbupụ,,,facebook/nllb-200-distilled-600M,zipu SVG nke nhazi ihe a na-egosi
+1399,ig,Igbo,Export SVG,Export SVG,,,facebook/nllb-200-distilled-600M,Mbupụ SVG
+1400,ig,Igbo,Export,Export,,,facebook/nllb-200-distilled-600M,mbupụ
+1403,ig,Igbo,Embed HTML Snippet,Tinye HTML Snippet,,,facebook/nllb-200-distilled-600M,Tinye HTML Snippet
+1404,ig,Igbo,Export View (Tools and Data),Nlele mbupụ (Ngwaọrụ na Data),,,facebook/nllb-200-distilled-600M,Nlele mbupụ (Ngwaọrụ na Data)
+1405,ig,Igbo,an HTML snippet for embedding this view in another web page,Ihe odide HTML maka itinye echiche a na ibe weebụ ọzọ,,,facebook/nllb-200-distilled-600M,Ihe odide HTML maka itinye echiche a na ibe weebụ ọzọ
+1406,ig,Igbo,a URL for this view (tools and data),URL maka echiche a (ngwaọrụ na data),,,facebook/nllb-200-distilled-600M,URL maka ngosi a (ngwaọrụ na data)
+1407,ig,Igbo,Export Visualization,"N'ihi ya, anyị ga-eji ya mee ihe n'ụzọ doro anya.",,,facebook/nllb-200-distilled-600M,Zipu ihe ngosiputa
+1408,ig,Igbo,Define options for this tool.,Kọwaa nhọrọ maka ngwá ọrụ a.,,,facebook/nllb-200-distilled-600M,Kọwaa nhọrọ maka ngwá ọrụ a.
+1410,ig,Igbo,Open this tool in a new window,Mepee ngwá ọrụ a na windo ọhụrụ,,,facebook/nllb-200-distilled-600M,Mepee ngwá ọrụ a na windo ọhụrụ
+1411,ig,Igbo,More help…,More help...,,,facebook/nllb-200-distilled-600M,Enyemaka ọzọ…
+1412,ig,Igbo,Options,Nhọrọ,,,facebook/nllb-200-distilled-600M,Nhọrọ
+1414,ig,Igbo,Reset,Tọgharịa Reset,,,facebook/nllb-200-distilled-600M,Megharịa
+1415,ig,Igbo,"Export a URL, an embeddable tool, data or a bibliographic reference.","Wepụ URL, ngwá ọrụ mgbakwunye, data ma ọ bụ akwụkwọ ọgụgụ.",,,facebook/nllb-200-distilled-600M,"Zipụ URL, ngwá ọrụ mgbakwunye, data ma ọ bụ riferensi."
+1416,ig,Igbo,Error,Error,,,facebook/nllb-200-distilled-600M,Njehie
+1421,ig,Igbo,Corpus Tools,Corpus Tools,,,facebook/nllb-200-distilled-600M,Ngwa ọrụ Kọ́pọ́ọ̀sụ
+1424,ig,Igbo,Grid Tools,Grid Tools,,,facebook/nllb-200-distilled-600M,Ngwa ọrụ Gridi
+1427,ig,Igbo,Limited Access,Access Limited Limited,,,facebook/nllb-200-distilled-600M,Amachibidoro ịbanye
+1433,ig,Igbo,Validate,Validate,,,facebook/nllb-200-distilled-600M,Nyocha na oziri ezi
+1441,ig,Igbo,Corpus,Corpus,,,facebook/nllb-200-distilled-600M,Kọrpus
+1442,ig,Igbo,Scale,Scale,,,facebook/nllb-200-distilled-600M,Nhazi
+1443,ig,Igbo,all,niile all,,,facebook/nllb-200-distilled-600M,níílé
+1444,ig,Igbo,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Kagbuo
+1445,ig,Igbo,Documents,Documents,,,facebook/nllb-200-distilled-600M,Dọkụmentị
+1447,ig,Igbo,All,All,,,facebook/nllb-200-distilled-600M,Ha níílé
+1448,ig,Igbo,None,Ọ dịghị onye,,,facebook/nllb-200-distilled-600M,Ọnweghị
+1456,ig,Igbo,author,Author,,,facebook/nllb-200-distilled-600M,onye dere
+1461,ig,Igbo,title,aha aha title,,,facebook/nllb-200-distilled-600M,aha
+1465,ig,Igbo,Search,Search,,,facebook/nllb-200-distilled-600M,Chọọ
+1466,ig,Igbo,apply globally,tinye n'ọrụ n'ụwa nile,It is used worldwide.,0.5783551335334778,facebook/nllb-200-distilled-600M,tinye ya n'ebe niile
+1468,ig,Igbo,Auto-detect,Auto-detect,,,facebook/nllb-200-distilled-600M,Nchọpụta akpaghị aka
+1472,ig,Igbo,Cancel,Cancel,,,facebook/nllb-200-distilled-600M,Kagbuo
+1477,ig,Igbo,Edit List,Dezie ndepụta,,,facebook/nllb-200-distilled-600M,Dezie ndepụta
+1478,ig,Igbo,"This is the stoplist, one term per line.","Nke a bụ ndepụta nke okwu, otu okwu kwa ahịrị.",,,facebook/nllb-200-distilled-600M,"Nke a bụ stoplist, otu okwu kwa-ahịrị."
+1479,ig,Igbo,Edit Stoplist,Dezie Stoplist,,,facebook/nllb-200-distilled-600M,Dezie Ndepụta Nkwụsị
+1495,ig,Igbo,Stopwords:,Stopwords:,,,facebook/nllb-200-distilled-600M,Okwu nkwụsị:
+1499,ig,Igbo,New User-Defined List,New User-Defined List,,,facebook/nllb-200-distilled-600M,Ndepụta Emebere Onye Ọrụ Ọhụrụ
+1503,ig,Igbo,Edit Stoplist Error,Dezie Stoplist Error,,,facebook/nllb-200-distilled-600M,Dezie Ndehie  Ndepụta Nkwụsị
+1504,ig,Igbo,None,Ọ dịghị onye,,,facebook/nllb-200-distilled-600M,Ọnweghị
+1505,ig,Igbo,Save,Save,,,facebook/nllb-200-distilled-600M,Chekwaa

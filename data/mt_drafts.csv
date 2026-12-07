@@ -1,0 +1,1201 @@
+string_id,locale,language,source,draft,back_translation,similarity,engine
+559,ebu,Embu,Export to Spyral,Export to Spyral,Export to Spyral,1.0,facebook/nllb-200-distilled-600M
+565,ebu,Embu,Publisher,Publisher,Publisher,1.0,facebook/nllb-200-distilled-600M
+568,ebu,Embu,Collection,Collection,The collection is a collection of stories.,0.6257398128509521,facebook/nllb-200-distilled-600M
+570,ebu,Embu,automatic,automatic,It's a very simple process that is automatic.,0.5769129395484924,facebook/nllb-200-distilled-600M
+571,ebu,Embu,title,title,title title title title,0.8141597509384155,facebook/nllb-200-distilled-600M
+572,ebu,Embu,author,author,author author,0.9470568895339966,facebook/nllb-200-distilled-600M
+579,ebu,Embu,User-Defined Metadata,User-Defined Metadata,User-Defined Metadata is used.,0.9024186134338379,facebook/nllb-200-distilled-600M
+602,ebu,Embu,Run all code blocks below.,Run all code blocks below.,Run all code blocks below.,1.0,facebook/nllb-200-distilled-600M
+603,ebu,Embu,Run all code blocks up to and including this one.,Run all code blocks up to and including this one.,Run all code blocks up to and including this one.,1.0,facebook/nllb-200-distilled-600M
+610,ebu,Embu,Javascript (default),Javascript (default),Javascript (default),1.0,facebook/nllb-200-distilled-600M
+612,ebu,Embu,Text,Text,The text is text.,0.7611933946609497,facebook/nllb-200-distilled-600M
+613,ebu,Embu,TSV (tab-separated values),TSV (tab-separated values),TSV (tab-separated values),1.0,facebook/nllb-200-distilled-600M
+618,ebu,Embu,Enable Editing?,Enable Editing?,Enable Editing?,1.0,facebook/nllb-200-distilled-600M
+621,ebu,Embu,This block is already at the top and cannot be moved higher.,This block is already at the top and cannot be moved higher.,This block is already at the top and cannot be moved higher.,1.0,facebook/nllb-200-distilled-600M
+637,ebu,Embu,Run all code blocks in this notebook,Run all code blocks in this notebook,Run all code blocks in this notebook,0.9999999403953552,facebook/nllb-200-distilled-600M
+655,ebu,Embu,Animations,Animations,Animations are included.,0.6702688336372375,facebook/nllb-200-distilled-600M
+656,ebu,Embu,Speed,Speed,Speed of the game  Speed of the game,0.5963417887687683,facebook/nllb-200-distilled-600M
+662,ebu,Embu,National Geographic World Map – ArcGIS,ArcGIS National Geographic World Map,ArcGIS National Geographic is a world map that is based on the ArcGIS National Geographic World Map.,0.8838989734649658,facebook/nllb-200-distilled-600M
+663,ebu,Embu,authors',authors',authors',1.0,facebook/nllb-200-distilled-600M
+672,ebu,Embu,maximum count,maximum count,The maximum count is the maximum count.,0.8687388896942139,facebook/nllb-200-distilled-600M
+676,ebu,Embu,Edit Annotation,Edit Annotation,Edit the annotation,0.7344262003898621,facebook/nllb-200-distilled-600M
+681,ebu,Embu,An error occurred while trying to load alternate locations.,A mistake occurred while trying to load alternate locations.,An error occurred while trying to load alternate locations.,1.0,facebook/nllb-200-distilled-600M
+686,ebu,Embu,Gall Peters (Equal Area),Gall Peters (Equal Area),Gall Peters (Equal Area),1.0,facebook/nllb-200-distilled-600M
+696,ebu,Embu,Open Street Map,Open Street Map,Open Street Map is open.,0.9053151607513428,facebook/nllb-200-distilled-600M
+710,ebu,Embu,Web Mercator (Default),Web Mercator (Default),Web Mercator (Default) is the default.,0.8623198866844177,facebook/nllb-200-distilled-600M
+712,ebu,Embu,Analyzing,Analyzing,Analyzing,0.9999999403953552,facebook/nllb-200-distilled-600M
+716,ebu,Embu,Output,Output,Output,1.0,facebook/nllb-200-distilled-600M
+717,ebu,Embu,Perplexity,Perplexity,Perplexity is a problem.,0.7843279242515564,facebook/nllb-200-distilled-600M
+723,ebu,Embu,In Docs,In Docs,In Docs,0.9999999403953552,facebook/nllb-200-distilled-600M
+758,ebu,Embu,Veliza,Veliza,Veliza,1.0,facebook/nllb-200-distilled-600M
+759,ebu,Embu,Type text and hit enter.,Type text and hit enter.,Type text and hit enter.,1.0,facebook/nllb-200-distilled-600M
+786,ebu,Embu,Correlations:,Correlations:,Correlations:,0.9999999403953552,facebook/nllb-200-distilled-600M
+787,ebu,Embu,Distribution:,Distribution:,Distribution:,1.0,facebook/nllb-200-distilled-600M
+795,ebu,Embu,Launching…,Launching...,Launching...,1.0,facebook/nllb-200-distilled-600M
+804,ebu,Embu,Ancient Greek,Ancient Greek,Ancient Greek Ancient Greek,0.9521085023880005,facebook/nllb-200-distilled-600M
+809,ebu,Embu,Distinct Terms,Distinct Terms,Distinct Terms and Conditions,0.8859069347381592,facebook/nllb-200-distilled-600M
+815,ebu,Embu,omit from,omit from,omit from,1.0,facebook/nllb-200-distilled-600M
+826,ebu,Embu,The number of iterations to run each time.,The number of iterations to run each time.,The number of iterations to run each time.,1.0,facebook/nllb-200-distilled-600M
+839,ebu,Embu,Scores,Scores,Scores are,0.9126969575881958,facebook/nllb-200-distilled-600M
+844,ebu,Embu,Topic,Topic,Topic Topic,0.9627036452293396,facebook/nllb-200-distilled-600M
+862,ebu,Embu,Palette,Palette,Palette is a palette.,0.7106794118881226,facebook/nllb-200-distilled-600M
+866,ebu,Embu,Failed to get document terms for Trends.,Failed to get document terms for Trends.,Failed to get document terms for Trends.,1.0,facebook/nllb-200-distilled-600M
+867,ebu,Embu,Arabic,Arabic,Arabic Arabic Arabic Arabic,0.750349760055542,facebook/nllb-200-distilled-600M
+874,ebu,Embu,Persian,Persian,Persian Persian,0.8962225914001465,facebook/nllb-200-distilled-600M
+875,ebu,Embu,French,French,French French French French,0.8026903867721558,facebook/nllb-200-distilled-600M
+890,ebu,Embu,Cancel,Cancel,Cancel Cancel,0.8651471734046936,facebook/nllb-200-distilled-600M
+900,ebu,Embu,No Text Provided,No Text Provided,No text provided,0.944675862789154,facebook/nllb-200-distilled-600M
+905,ebu,Embu,Select an existing corpus,Select an existing corpus,Select an existing corpus,1.0,facebook/nllb-200-distilled-600M
+913,ebu,Embu,Select Facet,Select Facet,Select Facet,1.0,facebook/nllb-200-distilled-600M
+916,ebu,Embu,Add a magnet (search term).,Add a magnet (search term).,Add a magnet (search term).,1.0,facebook/nllb-200-distilled-600M
+922,ebu,Embu,labels,labels,labels labels,0.900364875793457,facebook/nllb-200-distilled-600M
+955,ebu,Embu,has 1 document,has 1 document,has 1 document,1.0,facebook/nllb-200-distilled-600M
+957,ebu,Embu,about an hour ago,about an hour ago,About an hour ago,0.9956434965133667,facebook/nllb-200-distilled-600M
+974,ebu,Embu,Granularity,Granularity,Granularity is defined as the amount of granularity.,0.7275353074073792,facebook/nllb-200-distilled-600M
+976,ebu,Embu,Hide Term,Hide Term,Hide Term,1.0,facebook/nllb-200-distilled-600M
+981,ebu,Embu,Bubblelines,Bubblelines,Bubblelines are the ones that are the most important.,0.6901135444641113,facebook/nllb-200-distilled-600M
+985,ebu,Embu,Bubblelines Skin,Bubblelines Skin,Bubblelines Skin,1.0,facebook/nllb-200-distilled-600M
+991,ebu,Embu,Keywords,Keywords,Keywords are keywords.,0.8036061525344849,facebook/nllb-200-distilled-600M
+992,ebu,Embu,Languages,Languages,Languages,1.0,facebook/nllb-200-distilled-600M
+993,ebu,Embu,Publication Dates,Publication Dates,Dates of publication are listed below.,0.5524654388427734,facebook/nllb-200-distilled-600M
+1009,ebu,Embu,Cirrus,Cirrus,Cirrus is the name of the ancient Greek god Cirrus.,0.7761638164520264,facebook/nllb-200-distilled-600M
+1011,ebu,Embu,Terms,Terms,Terms and Conditions,0.7738012075424194,facebook/nllb-200-distilled-600M
+1019,ebu,Embu,Scatter,Scatter,Scatter is scattered.,0.7876074314117432,facebook/nllb-200-distilled-600M
+1023,ebu,Embu,Document,Document,The document is documented.,0.6640744209289551,facebook/nllb-200-distilled-600M
+1031,ebu,Embu,Position,Position,Position is position.,0.8276088237762451,facebook/nllb-200-distilled-600M
+1038,ebu,Embu,Collocate,Collocate,Collocate,1.0,facebook/nllb-200-distilled-600M
+1050,ebu,Embu,limited (non-consumptive),limited (non-consumption),(non-consumption) limited,0.9210879802703857,facebook/nllb-200-distilled-600M
+1084,ebu,Embu,from cells in each row,from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells from cells in each row from cells in each row from cells from cells in each row from cells from each row from cells in each row from cells from each row from cells from each row from cells from cells in each row from cells from,cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from,0.8924105167388916,facebook/nllb-200-distilled-600M
+1092,ebu,Embu,Add Texts,Add Texts,Add Texts,1.0,facebook/nllb-200-distilled-600M
+1113,ebu,Embu,Peakedness,Peakedness,Peakedness,1.0,facebook/nllb-200-distilled-600M
+1115,ebu,Embu,Skew,Skew,Skew is a skew.,0.5487644076347351,facebook/nllb-200-distilled-600M
+1118,ebu,Embu,Terms,Terms,Terms and Conditions,0.7738012075424194,facebook/nllb-200-distilled-600M
+1138,ebu,Embu,Modify,Modify,Modify,1.0,facebook/nllb-200-distilled-600M
+1140,ebu,Embu,New Corpus,New Corpus,The New Corpus is a new body.,0.8118351101875305,facebook/nllb-200-distilled-600M
+1153,ebu,Embu,Words,Words,Words,1.0,facebook/nllb-200-distilled-600M
+1154,ebu,Embu,Types,Types,Types,1.0,facebook/nllb-200-distilled-600M
+1155,ebu,Embu,Ratio,Ratio,The ratio is,0.4723852574825287,facebook/nllb-200-distilled-600M
+1166,ebu,Embu,loading corpus,loading corpus,loading corpus,1.0,facebook/nllb-200-distilled-600M
+1168,ebu,Embu,Operator,Operator,Operator,1.0,facebook/nllb-200-distilled-600M
+1198,ebu,Embu,Show Term,Show Term,Show Term,0.9999999403953552,facebook/nllb-200-distilled-600M
+1209,ebu,Embu,Use Old Version,Use Old Version,Use the old version,0.9187286496162415,facebook/nllb-200-distilled-600M
+1210,ebu,Embu,No Such Tool,No Such Tool,No Such Tool,1.0,facebook/nllb-200-distilled-600M
+1227,ebu,Embu,Choose an overlap filter:,Choose an overlap filter:,Choose a overlap filter:,0.9976514577865601,facebook/nllb-200-distilled-600M
+1230,ebu,Embu,Term,Term,Term Term Term,0.837346076965332,facebook/nllb-200-distilled-600M
+1231,ebu,Embu,Count,Count,Count,1.0,facebook/nllb-200-distilled-600M
+1234,ebu,Embu,Phrases,Phrases,Phrases,0.9999999403953552,facebook/nllb-200-distilled-600M
+1256,ebu,Embu,Clusters,Clusters,Clusters are clusters.,0.8337115049362183,facebook/nllb-200-distilled-600M
+1262,ebu,Embu,Fill,Fill,Fill the Fill,0.7847436666488647,facebook/nllb-200-distilled-600M
+1267,ebu,Embu,Loading,Loading,Loading,1.0,facebook/nllb-200-distilled-600M
+1278,ebu,Embu,Relative,Relative,Relative,0.9999999403953552,facebook/nllb-200-distilled-600M
+1289,ebu,Embu,Y Axis,Y Axis,Y Axis,1.0,facebook/nllb-200-distilled-600M
+1293,ebu,Embu,Documents,Documents,Documents,1.0,facebook/nllb-200-distilled-600M
+1301,ebu,Embu,StreamGraph,StreamGraph,StreamGraph is a streamgraph.,0.8490002155303955,facebook/nllb-200-distilled-600M
+1302,ebu,Embu,Authors,Authors,Authors,1.0,facebook/nllb-200-distilled-600M
+1307,ebu,Embu,New Voyant Corpus,New Voyant Corpus,The New Voyant Corpus is a new body.,0.8690087795257568,facebook/nllb-200-distilled-600M
+1313,ebu,Embu,Vocabulary Density: ,Vocabulary Density:,The Vocabulary Density is:,0.9394410848617554,facebook/nllb-200-distilled-600M
+1320,ebu,Embu,Lowest: ,Lowest:,The lowest:,0.9203748106956482,facebook/nllb-200-distilled-600M
+1323,ebu,Embu,Most <b>frequent words</b> in the corpus: ,Most <b>frequent words</b> in the corpus:,Most <b>frequent words </b> in the corpus:,0.9968466758728027,facebook/nllb-200-distilled-600M
+1331,ebu,Embu,Speed,Speed,Speed of the game  Speed of the game,0.5963417887687683,facebook/nllb-200-distilled-600M
+1344,ebu,Embu,Terms,Terms,Terms and Conditions,0.7738012075424194,facebook/nllb-200-distilled-600M
+1373,ebu,Embu,Click to start over from the corpus creation screen.,Click to start over from the corpus creation screen.,Click to start over from the corpus creation screen.,1.0,facebook/nllb-200-distilled-600M
+1378,ebu,Embu,Download,Download,Download the song.,0.7382136583328247,facebook/nllb-200-distilled-600M
+1386,ebu,Embu,Export Data,Export Data,Export data is used to export data.,0.8036278486251831,facebook/nllb-200-distilled-600M
+1389,ebu,Embu,Export Current Data,Export Current Data,Current data on exports is available.,0.7449445724487305,facebook/nllb-200-distilled-600M
+1390,ebu,Embu,export current data as HTML,export current data as HTML,Current data as HTML export,0.8901323080062866,facebook/nllb-200-distilled-600M
+1392,ebu,Embu,export current data as tab separated values (text),export current data as tab separated values (text),Current data as tab separated values (text) export,0.9285310506820679,facebook/nllb-200-distilled-600M
+1397,ebu,Embu,export the SVG of this visualization,the SVG of this visualization export,the SVG of this visualization export,0.8831746578216553,facebook/nllb-200-distilled-600M
+1400,ebu,Embu,Export,Export,Exporting is the process.,0.5642294883728027,facebook/nllb-200-distilled-600M
+1404,ebu,Embu,Export View (Tools and Data),Export View (Tools and Data),Export View (Tools and Data),1.0,facebook/nllb-200-distilled-600M
+1405,ebu,Embu,an HTML snippet for embedding this view in another web page,a HTML snippet for embedding this view in another web page,An HTML snippet for embedding this view into another web page,0.9943679571151733,facebook/nllb-200-distilled-600M
+1408,ebu,Embu,Define options for this tool.,Define options for this tool.,Define options for this tool.,1.0,facebook/nllb-200-distilled-600M
+1411,ebu,Embu,More help…,More help...,More help...,1.0,facebook/nllb-200-distilled-600M
+1429,ebu,Embu,Please provide an access code.,Please provide an access code.,Please provide an access code.,1.0,facebook/nllb-200-distilled-600M
+1444,ebu,Embu,Cancel,Cancel,Cancel Cancel,0.8651471734046936,facebook/nllb-200-distilled-600M
+1456,ebu,Embu,author,author,author author,0.9470569491386414,facebook/nllb-200-distilled-600M
+1462,ebu,Embu,Download Options,Download Options,Download options for the download.,0.8378560543060303,facebook/nllb-200-distilled-600M
+1477,ebu,Embu,Edit List,Edit List,Edit List,0.9999998807907104,facebook/nllb-200-distilled-600M
+1505,ebu,Embu,Save,Save,Save the Save,0.8721344470977783,facebook/nllb-200-distilled-600M
+1506,ebu,Embu,Portuguese,Portuguese,Portuguese,0.9999998807907104,facebook/nllb-200-distilled-600M
+1645,ebu,Embu,They all ran back from where the accident had happened.,They all ran back from where the accident had taken place.,They all ran back from where the accident had taken place.,0.9908080697059631,facebook/nllb-200-distilled-600M
+1697,ebu,Embu,"For the Springboks, it ended a five-match losing streak.","For the Springboks, it ended a five-match losing streak.","For the Springboks, it ended a five-game losing streak.",0.9878942966461182,facebook/nllb-200-distilled-600M
+1782,ebu,Embu,All I say to people is you treat us the way we treat you.,All I say to people is treat us the way we treat you.,All I tell people is treat us the way we treat you.,0.9461969137191772,facebook/nllb-200-distilled-600M
+2112,ebu,Embu,Police Officers swiftly returned the fire.,Police Officers quickly returned the fire.,Police officers quickly returned the fire.,0.9890874028205872,facebook/nllb-200-distilled-600M
+2132,ebu,Embu,This killing is very distasteful to me.,Killing is very disgusting to me.,Killing is very disgusting to me.,0.6220080852508545,facebook/nllb-200-distilled-600M
+2161,ebu,Embu,Gulak's killing unacceptable Akeredolu,Gulak's killing unacceptable Akeredolu,Gulak's killing is unacceptable Akeredolu,0.9109527468681335,facebook/nllb-200-distilled-600M
+2217,ebu,Embu,I am very happy for both Ndidi and Iheanacho.,I am very happy for both Ndidi and Iheanacho.,I am very happy for both Ndidi and Iheanacho.,1.0,facebook/nllb-200-distilled-600M
+2291,ebu,Embu,"How far what's up, should i be on my way?","How far is it, should I be on my way?","How far is it, should I be on my way?",0.8582528829574585,facebook/nllb-200-distilled-600M
+2371,ebu,Embu,s going to go worldwide.,going to go worldwide.,going to go worldwide.,0.966878354549408,facebook/nllb-200-distilled-600M
+2405,ebu,Embu,Serena sails past teenager Pigato in Parma WTA,Serena sails past teenager Pigato in Parma WTA,Serena sails past teenager Pigato in Parma WTA,1.0,facebook/nllb-200-distilled-600M
+2423,ebu,Embu,I am not one of the propagators of open grazing.,I am not one of the propagators of open grazing.,I am not one of the proponents of open grazing.,0.964655339717865,facebook/nllb-200-distilled-600M
+2434,ebu,Embu,They have a nomadic culture.,They have a nomadic culture.,They have a nomadic culture.,1.0,facebook/nllb-200-distilled-600M
+2451,ebu,Embu,"Kidnappers kill driver, abduct 13 in Nasarawa","Kidnappers kill driver, abduct 13 in Nasarawa","Kidnappers kill the driver, abduct 13 in Nasarawa",0.9922645092010498,facebook/nllb-200-distilled-600M
+2483,ebu,Embu,May 2021 at the House of Representatives and Tuesday 2nd,May 2021 in the House of Representatives and Tuesday 2nd,May 2021 in the House of Representatives and Tuesday 2nd,0.9824961423873901,facebook/nllb-200-distilled-600M
+2491,ebu,Embu,"Femi Gbajabiamila, the Hon.","Femi Gbajabiamila, the Hon.","Femi Gbajabiamila, the Hon.",1.0,facebook/nllb-200-distilled-600M
+2529,ebu,Embu,"On Twitter, netizens expressed their dismay at such a bill.","On Twitter, netizens expressed their dismay at such a bill.","On Twitter, netizens expressed their dismay at such a bill.",1.0,facebook/nllb-200-distilled-600M
+2572,ebu,Embu,Should not the house-maid be treated on par with the wife?,Aren't the housewife to be treated equally with the wife?,Should not the housewife be treated equally with the wife?,0.9027901887893677,facebook/nllb-200-distilled-600M
+2583,ebu,Embu,"At iDiva, Archana Jayakumar asks:","At iDiva, Archana Jayakumar asks:","At iDiva, Archana Jayakumar asks the following questions:",0.8901371955871582,facebook/nllb-200-distilled-600M
+2608,ebu,Embu,Waleed Mowafi (@WallyMow) added:,Waleed Mowafi (@WallyMow) added:,Waleed Mowafi (@WallyMow) added:,1.0,facebook/nllb-200-distilled-600M
+2642,ebu,Embu,He is terrified of them.,He is terrified of them.,He is terrified of them.,1.0,facebook/nllb-200-distilled-600M
+2647,ebu,Embu,Nebiyu Hailu one of the members of the group writes:,"Nebiyu Hailu, a member of the group, writes:","Nebiyu Hailu, a member of the group, writes:",0.9882193803787231,facebook/nllb-200-distilled-600M
+2685,ebu,Embu,40-50 cities are protesting at the same time; 2.,40-50 cities are protesting at the same time; 2.,40-50 cities are protesting at the same time; 2.,1.0,facebook/nllb-200-distilled-600M
+2698,ebu,Embu,Then they can re-enter the scene.,Then they can re-enter the scene.,Then they can re-enter the scene.,1.0,facebook/nllb-200-distilled-600M
+2706,ebu,Embu,Cry out loud: Can't you see?,Cry out loud: Can't you see?,Can't you see?,0.665244460105896,facebook/nllb-200-distilled-600M
+2708,ebu,Embu,The Maoist Left is probably behind this.,The Maoist Left is probably behind this.,The Maoist Left is probably behind this.,1.0,facebook/nllb-200-distilled-600M
+2714,ebu,Embu,"We are now in 2012, but history still keeps recurring.","Today we are in 2012, but history still keeps recurring.","Today we are in 2012, but history still keeps recurring.",0.9771953821182251,facebook/nllb-200-distilled-600M
+2731,ebu,Embu,Cartoon by Mana Neyestani.,Cartoon by Mana Neyestani.,Cartoon by Mana Neyestani.,1.0,facebook/nllb-200-distilled-600M
+2759,ebu,Embu,View Larger Map,View Larger Map,View Larger Map,1.0,facebook/nllb-200-distilled-600M
+2760,ebu,Embu,Some citizen media comments are sampled below:,A few citizen media comments are sampled below:,A few citizen media comments are sampled below:,0.9700957536697388,facebook/nllb-200-distilled-600M
+2775,ebu,Embu,Congrats!!,Congratulations!!,Congratulations to you!!,0.879031777381897,facebook/nllb-200-distilled-600M
+2778,ebu,Embu,Proscovia does not need too much advice.,Proscovia necesitá no mucho consejo.,Proscovia needed a lot of advice.,0.859596312046051,facebook/nllb-200-distilled-600M
+2785,ebu,Embu,"Tall, athletic, beautiful and confident.","Tall, athletic, beautiful and confident.","Tall, athletic, beautiful and confident.",1.0,facebook/nllb-200-distilled-600M
+2857,ebu,Embu,"(2) ABSA Biofuels 30,200 ha in Ethiopia.","(2) ABSA Biofuels 30,200 ha in Ethiopia.","(2) ABSA Biofuels 30,200 ha in Ethiopia.",1.0,facebook/nllb-200-distilled-600M
+2860,ebu,Embu,It has never been implemented.,It has never been implemented.,It has never been implemented.,1.0,facebook/nllb-200-distilled-600M
+2869,ebu,Embu,Keita's piece makes a lot of good points.,Keita's piece makes a lot of good points.,Keita's piece makes a lot of good points.,1.0,facebook/nllb-200-distilled-600M
+2896,ebu,Embu,May suspend a TV channel for a maximum period of 3 days,May suspend a TV channel for a maximum period of 3 days,May suspend a TV channel for a maximum period of 3 days,1.0,facebook/nllb-200-distilled-600M
+2901,ebu,Embu,Censorship motives,Censorship motives,Censorship motives,1.0,facebook/nllb-200-distilled-600M
+2923,ebu,Embu,A civil society is our people's savior,A civil society is the savior of our people,A civil society is the savior of our people.,0.9759702682495117,facebook/nllb-200-distilled-600M
+2969,ebu,Embu,I want to make a few points.,I want to make a few points.,I want to make a few points.,1.0,facebook/nllb-200-distilled-600M
+2983,ebu,Embu,I was too naive to believe him.,I was too naive to believe him.,I was too naive to believe him.,1.0,facebook/nllb-200-distilled-600M
+3043,ebu,Embu,Sayyid Ali Khamenei,Sayyid Ali Khamenei,Sayyid Ali Khamenei,1.0,facebook/nllb-200-distilled-600M
+3101,ebu,Embu,What is the nature of these messages?,What is the nature of these messages?,What is the nature of these messages?,1.0,facebook/nllb-200-distilled-600M
+3152,ebu,Embu,I would like to make a few points in this meeting.,I would like to make a few points in this meeting.,I would like to make a few points in this meeting.,1.0,facebook/nllb-200-distilled-600M
+3160,ebu,Embu,"Dear God, we are eagerly waiting for this opportunity.","Dear God, we are looking forward to this opportunity.","Dear God, we look forward to this opportunity.",0.9011365175247192,facebook/nllb-200-distilled-600M
+3217,ebu,Embu,Today you are in such a situation.,Today you are in such a situation.,Today you are in such a situation.,1.0,facebook/nllb-200-distilled-600M
+3288,ebu,Embu,Purify your audience and educate them.,Purify your audience and educate them.,Purify your audience and educate them.,1.0,facebook/nllb-200-distilled-600M
+3334,ebu,Embu,"In the Name of Allah, the Beneficent, the Merciful","In the name of Allah, the Beneficent, the Merciful","In the name of Allah, the Beneficent, the Merciful.",0.9856381416320801,facebook/nllb-200-distilled-600M
+3351,ebu,Embu,The 15th of Khordad was an important historical juncture.,The 15th of Khordad was an important historical junction.,The 15th of Khordad was an important historical junction.,0.9600093364715576,facebook/nllb-200-distilled-600M
+3442,ebu,Embu,Many parts of this country had been ignored.,Many parts of this country had been ignored.,Many parts of this country had been ignored.,1.0,facebook/nllb-200-distilled-600M
+3456,ebu,Embu,It is necessary to see these things.,It is necessary to see these things.,It is necessary to see these things.,1.0,facebook/nllb-200-distilled-600M
+3472,ebu,Embu,Imam's testament is available to us.,Imam's will is available to us.,The will of the Imam is available to us.,0.6901158094406128,facebook/nllb-200-distilled-600M
+3486,ebu,Embu,This is a very important point.,This is a very important point.,This is a very important point.,1.0,facebook/nllb-200-distilled-600M
+3546,ebu,Embu,The news that will interest you:,The news that will interest you:,The news that will interest you:,1.0,facebook/nllb-200-distilled-600M
+3555,ebu,Embu,Timothy Weah,Timothy Weah,Timothy Weah is a great writer.,0.755020797252655,facebook/nllb-200-distilled-600M
+3556,ebu,Embu,Can Timothy Weah perform excellently as people expected?,Can Timothy Weah perform excellently as people expect?,Can Timothy Weah perform excellently as people expect?,0.9954195618629456,facebook/nllb-200-distilled-600M
+3561,ebu,Embu,George Weah scored 55 coals when he played for PSG.,George Weah scored 55 coals when he played for PSG.,George Weah scored 55 coals when he played for PSG.,1.0,facebook/nllb-200-distilled-600M
+3568,ebu,Embu,One man has killed his children in Awada.,A man has killed his children in Awada.,A man has killed his children in Awada.,0.961880624294281,facebook/nllb-200-distilled-600M
+3597,ebu,Embu,Lupita Nyong'o,Lupita Nyong'o,Lupita Nyong'o is the first.,0.8260377049446106,facebook/nllb-200-distilled-600M
+3601,ebu,Embu,Andra Day,Andra Dag,Other days.,0.6656521558761597,facebook/nllb-200-distilled-600M
+3616,ebu,Embu,Salman Hayek came out in a yellow dress.,Salman Hayek came out in a yellow dress.,Salman Hayek came out in a yellow dress.,1.0,facebook/nllb-200-distilled-600M
+3617,ebu,Embu,Darrell Britt-Gibson,Darrell Britt-Gibson,Darrell Britt-Gibson is the first,0.8052816987037659,facebook/nllb-200-distilled-600M
+3623,ebu,Embu,Sally Hawkins,Sally Hawkins,Sally Hawkins is a young woman.,0.8110658526420593,facebook/nllb-200-distilled-600M
+3625,ebu,Embu,Saoirse Roman,Saoirse Roman,Saoirse Roman,1.0,facebook/nllb-200-distilled-600M
+3648,ebu,Embu,How the senators embezzle Nigeria money.,How the senators embezzle Nigeria money.,How the senators misuse Nigeria's money.,0.9157193899154663,facebook/nllb-200-distilled-600M
+3658,ebu,Embu,Buhari's speech annoyed the youths.,Buhari's speech annoyed the youth.,Buhari's speech annoyed the youth.,0.9710167646408081,facebook/nllb-200-distilled-600M
+3659,ebu,Embu,The president can not abuse Nigerians.,The president cannot abuse Nigerians.,The president cannot abuse Nigerians.,0.9935458302497864,facebook/nllb-200-distilled-600M
+3667,ebu,Embu,One person made a joke of a handicapped being used to work.,One person made a joke of a disabled being used to work.,One person made a joke about a disabled person being used to work.,0.9148747324943542,facebook/nllb-200-distilled-600M
+3722,ebu,Embu,Obasanjo's merging has started.,The merging of Obasanjo has started.,The merger of Obasanjo has begun.,0.9521698355674744,facebook/nllb-200-distilled-600M
+3723,ebu,Embu,2019 election: Keyamo is Buhari's spokesperson.,Election 2019: Keyamo is Buhari's spokesperson.,Election 2019: Keyamo is Buhari's spokesperson.,0.9723590612411499,facebook/nllb-200-distilled-600M
+3737,ebu,Embu,Those under treatment have arrested health workers.,About those under treatment have arrested health workers.,About those under treatment have arrested health workers.,0.9745541214942932,facebook/nllb-200-distilled-600M
+3749,ebu,Embu,They injured so many people.,They injured so many people.,They injured so many people.,1.0,facebook/nllb-200-distilled-600M
+3769,ebu,Embu,Chukwuemeka Ezeife and some Igbo elders,Chukwuemeka Ezeife and some Igbo elders,Chukwuemeka Ezeife and some Igbo elders,1.0,facebook/nllb-200-distilled-600M
+3799,ebu,Embu,The news that will interest you:,The news that will interest you:,The news that will interest you:,1.0,facebook/nllb-200-distilled-600M
+3802,ebu,Embu,Benue: Cattle herders have killed twenty people.,Benue: Ranchoers have killed twenty people.,Ranchoers have killed twenty people.,0.6897027492523193,facebook/nllb-200-distilled-600M
+3811,ebu,Embu,Wole Soyinka: Comport yourselves and allow an elder to rest.,Behave and allow an elder to rest.,Behave and allow an elder to rest.,0.627829372882843,facebook/nllb-200-distilled-600M
+3834,ebu,Embu,Switzerland has agreed to return Abacha's loot.,Switzerland has agreed to return Abacha's loot.,Switzerland has agreed to return Abacha's loot.,1.0,facebook/nllb-200-distilled-600M
+3883,ebu,Embu,These are some of the disadvantages of many exchange rates,Here are some of the disadvantages of many exchange rates,Here are some of the disadvantages of many exchange rates,0.9679507613182068,facebook/nllb-200-distilled-600M
+3897,ebu,Embu,Ekweremadu was again charged for peace in Nigeria.,Ekweremadu was again charged for peace in Nigeria.,Ekweremadu was again charged for peace in Nigeria.,1.0,facebook/nllb-200-distilled-600M
+3951,ebu,Embu,The must have grown and be talking.,They must have grown and are talking.,They must have grown up and are talking.,0.82706618309021,facebook/nllb-200-distilled-600M
+3956,ebu,Embu,This has caused change in many Igbo culture,This has caused change in many Igbo culture,This has caused a change in many Igbo cultures,0.9745588302612305,facebook/nllb-200-distilled-600M
+3966,ebu,Embu,Nnamdi Daniels is a performer,Nnamdi Daniels is a performer,Nnamdi Daniels is a performer,1.0,facebook/nllb-200-distilled-600M
+3992,ebu,Embu,Do you know that there is still evil forest till now?,Did you know that there is still evil forest till now?,Did you know that there is still an evil forest to this day?,0.9446134567260742,facebook/nllb-200-distilled-600M
+4018,ebu,Embu,Christianity is the highest belief in the Igbo land,Christianity is the highest belief in the Igbo land,Christianity is the highest belief in the Igbo land,1.0,facebook/nllb-200-distilled-600M
+4057,ebu,Embu,M23 Rebels Withdrawing from Positions in E. Congo,M23 Rebels Retiring from Positions in E. Congo,M23 Rebels Retiring from Positions in E. Congo,0.9043079018592834,facebook/nllb-200-distilled-600M
+4140,ebu,Embu,Malawi's Jacaranda School for Orphans Celebrates Christmas,Malawi's Jacaranda School for Orphans celebrates Christmas,Malawi's Jacaranda School for Orphans celebrates Christmas,0.9848679304122925,facebook/nllb-200-distilled-600M
+4187,ebu,Embu,Clayton said the rising authoritarianism feeds on itself.,Clayton said the rising authoritarianism feeds on itself.,Clayton said the rising authoritarianism feeds on itself.,1.0,facebook/nllb-200-distilled-600M
+4190,ebu,Embu,US not perfect,US not perfect,The US is not perfect,0.8947494029998779,facebook/nllb-200-distilled-600M
+4265,ebu,Embu,Kasim Abdurehim contributed to this report.,Kasim Abdurehim was a contributor to this report.,Kasim Abdurehim was a contributor to this report.,0.960964024066925,facebook/nllb-200-distilled-600M
+4602,ebu,Embu,Is Mulwanyamuli still in Mengo?,Is Mulwanyamuli still in Mengo?,Is Mulwanyamuli still in Mengo?,1.0,facebook/nllb-200-distilled-600M
+4604,ebu,Embu,When the Buganda demands summarize Uganda demands.,When the Buganda demands summarize Uganda demands.,When the Buganda demands summarize Uganda's demands.,0.9855262041091919,facebook/nllb-200-distilled-600M
+4619,ebu,Embu,Google recruited 1200 employees in the past three months.,"Google recruited 1,200 employees in the past three months.","Google recruited 1,200 employees in the past three months.",0.8100922107696533,facebook/nllb-200-distilled-600M
+4624,ebu,Embu,"Everyday 2,000 African children die from diarrhoea.","Everyday 2,000 African children die from diarrhea.","Every day 2,000 African children die from diarrhea.",0.9507943391799927,facebook/nllb-200-distilled-600M
+4814,ebu,Embu,The Common Market is a very big deal for Uganda Clays.,The Common Market is a very big deal for Uganda Clays.,The Common Market is a very big deal for Uganda Clays.,1.0,facebook/nllb-200-distilled-600M
+4933,ebu,Embu,I condemn the attack on the innocent civilians in Kampala.,I condemn the attack on the innocent civilians in Kampala.,I condemn the attack on the innocent civilians in Kampala.,1.0,facebook/nllb-200-distilled-600M
+5015,ebu,Embu,I fell out with Kabila and returned to Rwanda.,I fell out with Kabila and returned to Rwanda.,I fell out with Kabila and returned to Rwanda.,1.0,facebook/nllb-200-distilled-600M
+5020,ebu,Embu,DP Ruto finally shares event with President Uhuru,DP Ruto finally shares event with President Uhuru,DP Ruto finally shares the event with President Uhuru,0.9868557453155518,facebook/nllb-200-distilled-600M
+5042,ebu,Embu,"Age is just but a number, the saying goes.",The saying goes that age is just a number.,The saying goes that age is just a number.,0.9506813287734985,facebook/nllb-200-distilled-600M
+5127,ebu,Embu,It has 3000 students pursuing various courses.,It has 3000 students pursuing various courses.,It has 3000 students pursuing various courses.,1.0,facebook/nllb-200-distilled-600M
+5189,ebu,Embu,Homa Bay health workers: MCAs interfere with health services,Homa Bay health workers: MCAs interfere with health services,Homa Bay health workers: MCAs interfere with health services,1.0,facebook/nllb-200-distilled-600M
+5520,ebu,Embu,Extremist Rebels Launch Deadly Attack in Northeast Nigeria,Extremist Rebels Launch Deadly Attack in Northeast Nigeria,Extremist Rebels launched a deadly attack in Northeast Nigeria.,0.9522505402565002,facebook/nllb-200-distilled-600M
+5667,ebu,Embu,Rising authoritarianism,Rising authoritarianism,Rising authoritarianism is a growing problem.,0.8428657650947571,facebook/nllb-200-distilled-600M
+5682,ebu,Embu,A few bright spots,A few bright spots,A few bright spots,1.0,facebook/nllb-200-distilled-600M
+5725,ebu,Embu,Beijing Residents Brace for COVID-19 Lockdown,Beijing Residents Brace for COVID-19 Lockdown,Beijing Residents Brace for the COVID-19 Lockdown,0.9881152510643005,facebook/nllb-200-distilled-600M
+5772,ebu,Embu,Her lawyer called the charge absurd.,Avocates her called the charge absurd.,Advocates her called the charge absurd.,0.7889301776885986,facebook/nllb-200-distilled-600M
+5816,ebu,Embu,But analyst Ozel warns Ankara is in a vulnerable position.,Analyst Ozel warns Ankara is in a vulnerable position.,Analyst Ozel warns Ankara is in a vulnerable position.,0.9902315735816956,facebook/nllb-200-distilled-600M
+5819,ebu,Embu,"Executions, Detentions Hang Over Saudi Legal Reforms","Executions, Detentions Hang Over Saudi Legal Reforms","Executions, detentions hang over Saudi legal reforms",0.9184166193008423,facebook/nllb-200-distilled-600M
+5855,ebu,Embu,"""Everyone knows what happened to Khashoggi.""","""Everyone knows what happened to Khashoggi"".","""Everyone knows what happened to Khashoggi"".",0.996213436126709,facebook/nllb-200-distilled-600M
+5871,ebu,Embu,He says he has now disavowed extremism.,He says he has now disavowed extremism.,He says he has now disavowed extremism.,1.0,facebook/nllb-200-distilled-600M
+5971,ebu,Embu,What US Mayors Are Most Worried About After the Pandemic,What US Mayors Are Most Worried About After the Pandemic,What are US mayors most worried about after the pandemic?,0.7994805574417114,facebook/nllb-200-distilled-600M
+6020,ebu,Embu,Extremist Rebels Launch Deadly Attack in Northeast Nigeria,Extremist Rebels Launch Deadly Attack in Northeast Nigeria,Extremist Rebels launched a deadly attack in Northeast Nigeria.,0.9522505402565002,facebook/nllb-200-distilled-600M
+6165,ebu,Embu,"Still, radio presenter Assegid said he sees improvement.",Radio presenter Assegid said he sees improvement.,Radio presenter Assegid said he sees improvement.,0.9676486253738403,facebook/nllb-200-distilled-600M
+6186,ebu,Embu,He lost his mother when he was young.,He lost his mother when he was young.,He lost his mother when he was young.,1.0,facebook/nllb-200-distilled-600M
+6235,ebu,Embu,"Russia, China among worst","Russia, China among the worst","Russia, China among the worst",0.9887987375259399,facebook/nllb-200-distilled-600M
+6307,ebu,Embu,He said the militants then fought their way onto the base.,He said the militants then fought their way to the base.,He said the militants then fought their way to the base.,0.9930932521820068,facebook/nllb-200-distilled-600M
+6352,ebu,Embu,"At US Urging, Fiji Seizes Russian Oligarch's Yacht","At US Urging, Fiji Seizes Russian Oligarch's Yacht","At US Urging, Fiji seizes the Russian Oligarch's yacht",0.8837490081787109,facebook/nllb-200-distilled-600M
+6358,ebu,Embu,The European Union also sanctioned him.,European Union also sanctioned him.,The European Union also sanctioned him.,1.0,facebook/nllb-200-distilled-600M
+6365,ebu,Embu,The measures next step is the Senate.,The measures next step is the Senate.,The next step is the Senate.,0.9215603470802307,facebook/nllb-200-distilled-600M
+6366,ebu,Embu,(Some information in this report comes from Reuters.),(Save information in this report comes from Reuters.),(Save information in this report comes from Reuters.),0.8986995220184326,facebook/nllb-200-distilled-600M
+6457,ebu,Embu,Notorious' system,Notorious' system,Notorious' system,1.0,facebook/nllb-200-distilled-600M
+6489,ebu,Embu,"""A terrifying experience,"" he says.","""A terrifying experience"", he says.","""A terrifying experience"", he says.",0.9946602582931519,facebook/nllb-200-distilled-600M
+6558,ebu,Embu,No Nigerian is more Nigerian than any Nigerian,No Nigerian is more Nigerian than any Nigerian,No Nigerian is more Nigerian than any Nigerian,1.0,facebook/nllb-200-distilled-600M
+6574,ebu,Embu,What the actual hell!,What the hell is real!,What the hell is real!,0.7736020088195801,facebook/nllb-200-distilled-600M
+6593,ebu,Embu,I strongly disagree with Yvonne Okwara.,I strongly disagree with Yvonne Okwara.,I strongly disagree with Yvonne Okwara.,1.0,facebook/nllb-200-distilled-600M
+6594,ebu,Embu,Your statement is not objective.,Your statement is not objective.,Your statement is not objective.,1.0,facebook/nllb-200-distilled-600M
+6604,ebu,Embu,Kind of shallow and idiotic take from Okwara.,A kind of shallow and idiotic take from Okwara.,A kind of shallow and idiotic take from Okwara.,0.9840232729911804,facebook/nllb-200-distilled-600M
+6743,ebu,Embu,R Umaima Ahmed (Pakistan): a freelance journalist.,Uma Rima Ahmed (Pakistan): A freelance journalist.,Uma Rima Ahmed (Pakistan): A freelance journalist.,0.9559159874916077,facebook/nllb-200-distilled-600M
+6808,ebu,Embu,"Photo by Pernille Baerendtsen, used with permission.","Photo by Pernille Baerendtsen, used with permission.","Photo by Pernille Baerendtsen, used with permission.",1.0,facebook/nllb-200-distilled-600M
+6823,ebu,Embu,She was a public servant.,She was a civil servant.,She was a civil servant.,0.8410451412200928,facebook/nllb-200-distilled-600M
+6887,ebu,Embu,They are not The Story.,They are not The Story.,They're not The Story.,0.9917351603507996,facebook/nllb-200-distilled-600M
+6890,ebu,Embu,Can you?,Can you?,Can you?,1.0,facebook/nllb-200-distilled-600M
+6894,ebu,Embu,Tomorrow.,Mañana.,Tomorrow.,1.0,facebook/nllb-200-distilled-600M
+6918,ebu,Embu,Even as the virus continues to spread in the region.,Even as the virus continues to spread in the region.,Even as the virus continues to spread in the region.,1.0,facebook/nllb-200-distilled-600M
+6942,ebu,Embu,"The expert did not want to be named, fearing reprisal.","The expert did not want to be named, fearing reprisal.","The expert did not want to be named, fearing reprisal.",1.0,facebook/nllb-200-distilled-600M
+6978,ebu,Embu,The Matalane case,The Matalane case,The Matalane case,1.0,facebook/nllb-200-distilled-600M
+6981,ebu,Embu,Matalane?,Catalan?,Catalan?,0.6992124319076538,facebook/nllb-200-distilled-600M
+6990,ebu,Embu,"So far, over 3,800 people have signed it.","To date, over 3,800 people have signed it.","To date, more than 3,800 people have signed it.",0.9525643587112427,facebook/nllb-200-distilled-600M
+7032,ebu,Embu,Deaf people around here don’t have businesses.,Deaf people around here don't have businesses.,Deaf people around here don't have businesses.,0.987917959690094,facebook/nllb-200-distilled-600M
+7034,ebu,Embu,It does not matter.,It doesn't matter.,It doesn't matter.,0.9834015369415283,facebook/nllb-200-distilled-600M
+7096,ebu,Embu,"I’m here at the Oscars, Warren said.","I'm here at the Oscars, Warren said.","I'm here at the Oscars, Warren said.",0.9889758825302124,facebook/nllb-200-distilled-600M
+7339,ebu,Embu,The motion to impeach Mkhwebane was brought by the DA.,The motion to impeach Mkhwebane was brought by the DA.,The motion to impeach Mkhwebane was brought by the DA.,1.0,facebook/nllb-200-distilled-600M
+7343,ebu,Embu,We are opposed to the recommendations by the panel.,We are opposed to the recommendations of the panel.,We are opposed to the recommendations of the panel.,0.9923966526985168,facebook/nllb-200-distilled-600M
+7425,ebu,Embu,She is going to start to work on the 7th of June.,She will start working on the 7th of June.,She will start working on the 7th of June.,0.9313764572143555,facebook/nllb-200-distilled-600M
+7435,ebu,Embu,You are a community that is getting smaller and smaller.,You are a community that is getting smaller and smaller.,You are a community that is getting smaller and smaller.,1.0,facebook/nllb-200-distilled-600M
+7492,ebu,Embu,DA lays criminal charge against Dr Zweli Mkhize.,DA is laying criminal charge against Dr. Zweli Mkhize.,The DA is laying criminal charges against Dr. Zweli Mkhize.,0.9622219800949097,facebook/nllb-200-distilled-600M
+7519,ebu,Embu,"Reported by Andile Lungisa (@mrlungisa) on May 28, 2021","Reported by Andile Lungisa (@mrlungisa) on May 28, 2021","Reported by Andile Lungisa (@mrlungisa) on May 28, 2021",1.0,facebook/nllb-200-distilled-600M
+7601,ebu,Embu,Background to the arbitration,History of the arbitration,History of the arbitration process,0.831554651260376,facebook/nllb-200-distilled-600M
+7687,ebu,Embu,"Meanwhile, the Eastern Regional CID has taken over the case.","Meanwhile, the Eastern Regional CID has taken over the case.","Meanwhile, the Eastern Regional CID has taken over the case.",0.9999999403953552,facebook/nllb-200-distilled-600M
+7688,ebu,Embu,Accused persons granted Bail,Accused persons granted Bail,Accused persons granted bail,0.7360745072364807,facebook/nllb-200-distilled-600M
+7871,ebu,Embu,Government met the agitators to try and calm them down.,The government met the agitators to try and calm them down.,The government met the agitators to try to calm them down.,0.978863000869751,facebook/nllb-200-distilled-600M
+7935,ebu,Embu,"""I'm not saying that the Chief Justice is right or wrong.","""I am not saying that the Chief Justice is right or wrong.","""I'm not saying that the Chief Justice is right or wrong.",1.0,facebook/nllb-200-distilled-600M
+8001,ebu,Embu,Arteta must deliver next season,Arteta must deliver next season,Arteta must deliver next season,1.0,facebook/nllb-200-distilled-600M
+8011,ebu,Embu,De Gea won’t accept being No2,De Gea wont accept being No2,De Gea won't accept being No2,0.9864715933799744,facebook/nllb-200-distilled-600M
+8092,ebu,Embu,Othman for hours before releasing them.,Othman for hours before releasing them.,Othman for hours before releasing them.,1.0,facebook/nllb-200-distilled-600M
+8132,ebu,Embu,But there have been no orders for Aspenovax.,No orders for Aspenovax yet.,There are no orders for Aspenovax yet.,0.9116458892822266,facebook/nllb-200-distilled-600M
+8197,ebu,Embu,A few bright spots.,A few bright spots.,A few bright spots.,1.0,facebook/nllb-200-distilled-600M
+8298,ebu,Embu,He says he has now disavowed extremism.,He says he has now disavowed extremism.,He says he has now disavowed extremism.,1.0,facebook/nllb-200-distilled-600M
+8330,ebu,Embu,Knowing the local language is an important part of that.,Known the local language is an important part of that.,Known local language is an important part of that.,0.9308709502220154,facebook/nllb-200-distilled-600M
+8364,ebu,Embu,Stop your vicious deeds.,Stop your vicious deeds.,Stop your vicious deeds.,1.0,facebook/nllb-200-distilled-600M
+8415,ebu,Embu,"And I think that is what is so powerful about coffee shops.""","""And I think that's what's so powerful about coffee shops"".","""And I think that's what's so powerful about coffee shops"".",0.9791480302810669,facebook/nllb-200-distilled-600M
+8443,ebu,Embu,"World Bank, Nike Team Up for 'The Girl Effect' Initiative","World Bank, Nike Team Up for 'The Girl Effect' Initiative","The World Bank, Nike Team Up for the Girl Effect Initiative",0.9634802341461182,facebook/nllb-200-distilled-600M
+8501,ebu,Embu,Deteriorating situation amid global concern.,The deteriorating situation amid global concern.,The deteriorating situation amid global concern.,0.7874935865402222,facebook/nllb-200-distilled-600M
+8550,ebu,Embu,Any form of government criticism is a crime,Any form of government criticism is a crime,Any form of government criticism is a crime.,0.984607994556427,facebook/nllb-200-distilled-600M
+8709,ebu,Embu,"People of Guinea, have courage!","People of Guinea, have courage!","People of Guinea, have courage!",1.0,facebook/nllb-200-distilled-600M
+8745,ebu,Embu,Nigerian Evangelical preacher embroiled in rape accusations,Nigerian Evangelical preacher involved in rape accusations,A Nigerian Evangelical preacher involved in rape allegations,0.8986316919326782,facebook/nllb-200-distilled-600M
+8800,ebu,Embu,Witch-hunting still claims lives in rural India,Witch-hunting still claims lives in rural India,Witch-hunting still claims lives in rural India,1.0,facebook/nllb-200-distilled-600M
+8813,ebu,Embu,An irate mob attacked her and killed her husband and son.,A mob angry attacked her and killed her husband and son.,An angry mob attacked her and killed her husband and son.,0.9790212512016296,facebook/nllb-200-distilled-600M
+8851,ebu,Embu,She was accused of practicing witchcraft in 1995.,She was accused of practicing witchcraft in 1995.,She was accused of practicing witchcraft in 1995.,1.0,facebook/nllb-200-distilled-600M
+8855,ebu,Embu,"However, I have suffered because of this practice.","None, I have suffered because of this practice.","None, I have suffered because of this practice.",0.8795229196548462,facebook/nllb-200-distilled-600M
+8865,ebu,Embu,Caring for Myanmar’s orphaned elephants,s care for Myanmars orphaned elephants,Myanmar's care for orphaned elephants,0.8740317821502686,facebook/nllb-200-distilled-600M
+8923,ebu,Embu,Ganase agrees about the urgency of the matter.,Ganase agrees on the urgency of the matter.,Ganase agrees on the urgency of the matter.,0.997230052947998,facebook/nllb-200-distilled-600M
+8929,ebu,Embu,Visa page images by Jon Evans (CC BY 2.0).,Visa page images by Jon Evans (CC BY 2.0).,Visa page images by Jon Evans (CC BY 2.0).,1.0,facebook/nllb-200-distilled-600M
+8930,ebu,Embu,Image remix by Georgia Popplewell.,Image remix by Georgia Popplewell.,Image remix by Georgia Popplewell.,1.0,facebook/nllb-200-distilled-600M
+8953,ebu,Embu,"The elders say, you cannot be at your best when sad.","The elders say, you can't be at your best when sad.","The elders say, you can't be at your best when you're sad.",0.9674957990646362,facebook/nllb-200-distilled-600M
+9026,ebu,Embu,Sen Sen CEO Subhash Challa,Sen CEO Subhash Challa,The CEO of Subhash Challa Sen,0.8702436685562134,facebook/nllb-200-distilled-600M
+9052,ebu,Embu,Mrs. Kathy Warden and Mr. Eric Warden,Mrs. Kathy Warden and Mr. Eric Warden,Mrs. Kathy Warden and Mr. Eric Warden are here.,0.8694775104522705,facebook/nllb-200-distilled-600M
+9158,ebu,Embu,"Kylian Mbappe, Monaco to PSG, €135m","€135m Kylian Mbappe, Monaco to PSG","€135m Kylian Mbappe, Monaco to PSG",0.9736716151237488,facebook/nllb-200-distilled-600M
+9164,ebu,Embu,How long has he been unconscious?,How long has he been unconscious?,How long has he been unconscious?,1.0,facebook/nllb-200-distilled-600M
+9215,ebu,Embu,This experimentation has also occurred on TV.,This experimentation has also occurred on TV.,This experimentation has also occurred on TV.,1.0,facebook/nllb-200-distilled-600M
+9289,ebu,Embu,Jill Meagher was ... people identified with her.,Jill Meagher was... people identified with her.,Jill Meagher was... people identified with her.,0.9962851405143738,facebook/nllb-200-distilled-600M
+9299,ebu,Embu,Yamaha Motor Co.,Yamaha Motor Co.,Yamaha Motor Co. is a company.,0.9238512516021729,facebook/nllb-200-distilled-600M
+9501,ebu,Embu,I was very excited about the reaction.,I was very excited about the reaction.,I was very excited about the reaction.,1.0,facebook/nllb-200-distilled-600M
+559,ha,Hausa,Export to Spyral,Aikin fitarwa zuwa Spyral,,,facebook/nllb-200-distilled-600M
+565,ha,Hausa,Publisher,Mai wallafa,,,facebook/nllb-200-distilled-600M
+568,ha,Hausa,Collection,Tarin,,,facebook/nllb-200-distilled-600M
+570,ha,Hausa,automatic,automatic,,,facebook/nllb-200-distilled-600M
+571,ha,Hausa,title,title,,,facebook/nllb-200-distilled-600M
+572,ha,Hausa,author,marubucin,,,facebook/nllb-200-distilled-600M
+579,ha,Hausa,User-Defined Metadata,Mai amfani da aka bayyana metadata,,,facebook/nllb-200-distilled-600M
+602,ha,Hausa,Run all code blocks below.,Gudanar da duk katunan lambar da ke ƙasa.,,,facebook/nllb-200-distilled-600M
+603,ha,Hausa,Run all code blocks up to and including this one.,Gudanar da duk katunan lambar har zuwa da kuma ciki har da wannan.,,,facebook/nllb-200-distilled-600M
+610,ha,Hausa,Javascript (default),Javascript (tsayayye),,,facebook/nllb-200-distilled-600M
+612,ha,Hausa,Text,Rubutun da aka rubuta,,,facebook/nllb-200-distilled-600M
+613,ha,Hausa,TSV (tab-separated values),TSV (tab-separated values),,,facebook/nllb-200-distilled-600M
+618,ha,Hausa,Enable Editing?,Shin za a iya kunna Editing?,,,facebook/nllb-200-distilled-600M
+621,ha,Hausa,This block is already at the top and cannot be moved higher.,Wannan rukunin ya riga ya kasance a saman kuma ba za a iya motsa shi sama ba.,,,facebook/nllb-200-distilled-600M
+637,ha,Hausa,Run all code blocks in this notebook,Gudanar da duk katunan lambar a cikin wannan kwamfutar tafi-da-gidanka,,,facebook/nllb-200-distilled-600M
+655,ha,Hausa,Animations,Animations,,,facebook/nllb-200-distilled-600M
+656,ha,Hausa,Speed,Saurin sa.,,,facebook/nllb-200-distilled-600M
+662,ha,Hausa,National Geographic World Map – ArcGIS,Taswirar Duniya ta National Geographic  ArcGIS,,,facebook/nllb-200-distilled-600M
+663,ha,Hausa,authors','marubucin',,,facebook/nllb-200-distilled-600M
+672,ha,Hausa,maximum count,Ƙididdigar ƙidaya ta ƙarshe ta ƙarshe,,,facebook/nllb-200-distilled-600M
+676,ha,Hausa,Edit Annotation,Shirya Bayani,,,facebook/nllb-200-distilled-600M
+681,ha,Hausa,An error occurred while trying to load alternate locations.,An samu kuskure yayin ƙoƙarin loda wuraren maye gurbin.,,,facebook/nllb-200-distilled-600M
+686,ha,Hausa,Gall Peters (Equal Area),Gall Peters (Yankin Daidaitawa),,,facebook/nllb-200-distilled-600M
+696,ha,Hausa,Open Street Map,Open Street Map,,,facebook/nllb-200-distilled-600M
+710,ha,Hausa,Web Mercator (Default),Web Mercator (Ainihin),,,facebook/nllb-200-distilled-600M
+712,ha,Hausa,Analyzing,Nazarin,,,facebook/nllb-200-distilled-600M
+716,ha,Hausa,Output,Fitowa,,,facebook/nllb-200-distilled-600M
+717,ha,Hausa,Perplexity,Rashin fahimta,,,facebook/nllb-200-distilled-600M
+723,ha,Hausa,In Docs,A cikin takardu,,,facebook/nllb-200-distilled-600M
+758,ha,Hausa,Veliza,Veliza,,,facebook/nllb-200-distilled-600M
+759,ha,Hausa,Type text and hit enter.,Ka rubuta rubutu kuma ka danna shigar.,,,facebook/nllb-200-distilled-600M
+786,ha,Hausa,Correlations:,Haɗin kai:,,,facebook/nllb-200-distilled-600M
+787,ha,Hausa,Distribution:,Raba:,,,facebook/nllb-200-distilled-600M
+795,ha,Hausa,Launching…,Fitar da...,,,facebook/nllb-200-distilled-600M
+804,ha,Hausa,Ancient Greek,Tsohon Girkanci,,,facebook/nllb-200-distilled-600M
+809,ha,Hausa,Distinct Terms,Sharuɗɗa masu banbanci,,,facebook/nllb-200-distilled-600M
+815,ha,Hausa,omit from,Ka bar daga,,,facebook/nllb-200-distilled-600M
+826,ha,Hausa,The number of iterations to run each time.,Yawan maimaitawa da za a yi a kowane lokaci.,,,facebook/nllb-200-distilled-600M
+839,ha,Hausa,Scores,Scores,,,facebook/nllb-200-distilled-600M
+844,ha,Hausa,Topic,Jigo Topic,,,facebook/nllb-200-distilled-600M
+862,ha,Hausa,Palette,Palette,,,facebook/nllb-200-distilled-600M
+866,ha,Hausa,Failed to get document terms for Trends.,Ba a samu takardun takardun da ke nuna Trends ba.,,,facebook/nllb-200-distilled-600M
+867,ha,Hausa,Arabic,Larabci,,,facebook/nllb-200-distilled-600M
+874,ha,Hausa,Persian,Farisa,,,facebook/nllb-200-distilled-600M
+875,ha,Hausa,French,Faransanci,,,facebook/nllb-200-distilled-600M
+890,ha,Hausa,Cancel,Cancel,,,facebook/nllb-200-distilled-600M
+900,ha,Hausa,No Text Provided,Babu Rubutun da aka Bayar,,,facebook/nllb-200-distilled-600M
+905,ha,Hausa,Select an existing corpus,Zaɓi wani corpus mai wanzu,,,facebook/nllb-200-distilled-600M
+913,ha,Hausa,Select Facet,Zaɓi Facet,,,facebook/nllb-200-distilled-600M
+916,ha,Hausa,Add a magnet (search term).,Ƙara magnet (kalmar bincike).,,,facebook/nllb-200-distilled-600M
+922,ha,Hausa,labels,labels,,,facebook/nllb-200-distilled-600M
+955,ha,Hausa,has 1 document,Yana da takarda 1,,,facebook/nllb-200-distilled-600M
+957,ha,Hausa,about an hour ago,kimanin awa daya da suka wuce,,,facebook/nllb-200-distilled-600M
+974,ha,Hausa,Granularity,Granularity,,,facebook/nllb-200-distilled-600M
+976,ha,Hausa,Hide Term,Hide Term,,,facebook/nllb-200-distilled-600M
+981,ha,Hausa,Bubblelines,Bubblelines,,,facebook/nllb-200-distilled-600M
+985,ha,Hausa,Bubblelines Skin,Bubblelines Skin,,,facebook/nllb-200-distilled-600M
+991,ha,Hausa,Keywords,Mahimman kalmomi,,,facebook/nllb-200-distilled-600M
+992,ha,Hausa,Languages,Harsuna,,,facebook/nllb-200-distilled-600M
+993,ha,Hausa,Publication Dates,Ranar Bugawa,,,facebook/nllb-200-distilled-600M
+1009,ha,Hausa,Cirrus,Cirrus,,,facebook/nllb-200-distilled-600M
+1011,ha,Hausa,Terms,Sharuɗɗa,,,facebook/nllb-200-distilled-600M
+1019,ha,Hausa,Scatter,Scatter,,,facebook/nllb-200-distilled-600M
+1023,ha,Hausa,Document,Takaddun  Document,,,facebook/nllb-200-distilled-600M
+1031,ha,Hausa,Position,Matsayi,,,facebook/nllb-200-distilled-600M
+1038,ha,Hausa,Collocate,Collocate,,,facebook/nllb-200-distilled-600M
+1050,ha,Hausa,limited (non-consumptive),iyakance (ba mai amfani ba),,,facebook/nllb-200-distilled-600M
+1084,ha,Hausa,from cells in each row,daga sel a kowane layi daga sel a kowace jere,,,facebook/nllb-200-distilled-600M
+1092,ha,Hausa,Add Texts,Ƙara Rubutu,,,facebook/nllb-200-distilled-600M
+1113,ha,Hausa,Peakedness,Ƙarshen ƙwanƙwasawa,,,facebook/nllb-200-distilled-600M
+1115,ha,Hausa,Skew,Skew,,,facebook/nllb-200-distilled-600M
+1118,ha,Hausa,Terms,Sharuɗɗa,,,facebook/nllb-200-distilled-600M
+1138,ha,Hausa,Modify,Yi gyara,,,facebook/nllb-200-distilled-600M
+1140,ha,Hausa,New Corpus,Sabon Corpus na New Corpus,,,facebook/nllb-200-distilled-600M
+1153,ha,Hausa,Words,Kalmomin da aka yi amfani da su a cikin wannan labarin sun kasance kalmomi.,,,facebook/nllb-200-distilled-600M
+1154,ha,Hausa,Types,Nau'in,,,facebook/nllb-200-distilled-600M
+1155,ha,Hausa,Ratio,Ratio,,,facebook/nllb-200-distilled-600M
+1166,ha,Hausa,loading corpus,loading corpus,,,facebook/nllb-200-distilled-600M
+1168,ha,Hausa,Operator,Mai aiki,,,facebook/nllb-200-distilled-600M
+1198,ha,Hausa,Show Term,Nuna Term,,,facebook/nllb-200-distilled-600M
+1209,ha,Hausa,Use Old Version,Yi amfani da Tsohon Fassarar,,,facebook/nllb-200-distilled-600M
+1210,ha,Hausa,No Such Tool,Babu irin wannan kayan aiki,,,facebook/nllb-200-distilled-600M
+1227,ha,Hausa,Choose an overlap filter:,Zaɓi mai tacewar haɗuwa:,,,facebook/nllb-200-distilled-600M
+1230,ha,Hausa,Term,Term,,,facebook/nllb-200-distilled-600M
+1231,ha,Hausa,Count,Count,,,facebook/nllb-200-distilled-600M
+1234,ha,Hausa,Phrases,Fassara,,,facebook/nllb-200-distilled-600M
+1256,ha,Hausa,Clusters,Clusters,,,facebook/nllb-200-distilled-600M
+1262,ha,Hausa,Fill,Cika,,,facebook/nllb-200-distilled-600M
+1267,ha,Hausa,Loading,Loading,,,facebook/nllb-200-distilled-600M
+1278,ha,Hausa,Relative,Relative,,,facebook/nllb-200-distilled-600M
+1289,ha,Hausa,Y Axis,Y Axis,,,facebook/nllb-200-distilled-600M
+1293,ha,Hausa,Documents,Takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su a cikin takardun da aka yi amfani da su.,,,facebook/nllb-200-distilled-600M
+1301,ha,Hausa,StreamGraph,StreamGraph,,,facebook/nllb-200-distilled-600M
+1302,ha,Hausa,Authors,Masu rubutun suna da kyau.,The writers are good at writing.,0.4364493489265442,facebook/nllb-200-distilled-600M
+1307,ha,Hausa,New Voyant Corpus,Sabuwar Voyant Corpus,,,facebook/nllb-200-distilled-600M
+1313,ha,Hausa,Vocabulary Density: ,Yawan ƙamus:,,,facebook/nllb-200-distilled-600M
+1320,ha,Hausa,Lowest: ,Mafi ƙarancin:,,,facebook/nllb-200-distilled-600M
+1323,ha,Hausa,Most <b>frequent words</b> in the corpus: ,Yawancin kalmomi da aka saba amfani da su a cikin tarin:,,,facebook/nllb-200-distilled-600M
+1331,ha,Hausa,Speed,Saurin sa.,,,facebook/nllb-200-distilled-600M
+1344,ha,Hausa,Terms,Sharuɗɗa,,,facebook/nllb-200-distilled-600M
+1373,ha,Hausa,Click to start over from the corpus creation screen.,Danna don fara farawa daga allon ƙirƙirar corpus.,,,facebook/nllb-200-distilled-600M
+1378,ha,Hausa,Download,Download,,,facebook/nllb-200-distilled-600M
+1386,ha,Hausa,Export Data,Bayanan fitarwa na fitarwa,,,facebook/nllb-200-distilled-600M
+1389,ha,Hausa,Export Current Data,Bayanai na fitarwa na yanzu,,,facebook/nllb-200-distilled-600M
+1390,ha,Hausa,export current data as HTML,Yanzu data kasance data kasance a matsayin HTML fitarwa,,,facebook/nllb-200-distilled-600M
+1392,ha,Hausa,export current data as tab separated values (text),Bayanan yanzu kamar yadda tab raba dabi'u (text) fitarwa,,,facebook/nllb-200-distilled-600M
+1397,ha,Hausa,export the SVG of this visualization,SVG na wannan gani na fitarwa,,,facebook/nllb-200-distilled-600M
+1400,ha,Hausa,Export,Fitar da kayayyaki,,,facebook/nllb-200-distilled-600M
+1404,ha,Hausa,Export View (Tools and Data),Duba fitarwa (Kayan aiki da Bayanai),,,facebook/nllb-200-distilled-600M
+1405,ha,Hausa,an HTML snippet for embedding this view in another web page,Wani snippet na HTML don saka wannan ra'ayi a wani shafin yanar gizo,,,facebook/nllb-200-distilled-600M
+1408,ha,Hausa,Define options for this tool.,Ka ƙayyade zaɓuɓɓuka don wannan kayan aikin.,,,facebook/nllb-200-distilled-600M
+1411,ha,Hausa,More help…,Ƙarin taimako...,,,facebook/nllb-200-distilled-600M
+1429,ha,Hausa,Please provide an access code.,Da fatan za a ba da lambar shiga.,,,facebook/nllb-200-distilled-600M
+1444,ha,Hausa,Cancel,Cancel,,,facebook/nllb-200-distilled-600M
+1456,ha,Hausa,author,marubucin,,,facebook/nllb-200-distilled-600M
+1462,ha,Hausa,Download Options,Zaɓuɓɓukan Zaɓuɓɓuka na Zaɓuɓɓuka na Zaɓuɓɓuka,,,facebook/nllb-200-distilled-600M
+1477,ha,Hausa,Edit List,Shirya Jerin,,,facebook/nllb-200-distilled-600M
+1505,ha,Hausa,Save,Ajiye,,,facebook/nllb-200-distilled-600M
+1506,ha,Hausa,Portuguese,Yaren mutanen Portugal,,,facebook/nllb-200-distilled-600M
+1645,ha,Hausa,They all ran back from where the accident had happened.,Dukansu sun gudu daga inda hatsarin ya faru.,Both fled the scene of the accident.,0.631414532661438,facebook/nllb-200-distilled-600M
+1697,ha,Hausa,"For the Springboks, it ended a five-match losing streak.","Domin Springboks, ya kawo karshen jerin asarar wasanni biyar.","For the Springboks, they ended a five-game losing streak.",0.9741588830947876,facebook/nllb-200-distilled-600M
+1782,ha,Hausa,All I say to people is you treat us the way we treat you.,"Abin da na gaya wa mutane shi ne, ku bi da mu kamar yadda muke bi da ku.",What I tell people is to treat us as we treat you.,0.9165676832199097,facebook/nllb-200-distilled-600M
+2112,ha,Hausa,Police Officers swiftly returned the fire.,Jami'an 'yan sanda sun mayar da wutar da sauri.,Police officers quickly turned the fire on.,0.8313106298446655,facebook/nllb-200-distilled-600M
+2132,ha,Hausa,This killing is very distasteful to me.,Wannan kisan kai yana da matukar banƙyama a gare ni.,This murder is very disgusting to me.,0.8206628561019897,facebook/nllb-200-distilled-600M
+2161,ha,Hausa,Gulak's killing unacceptable Akeredolu,Gulak yana kashe abin da ba za a iya yarda da shi ba Akeredolu,Gulak is killing the unbelievable Akeredolu,0.8880329728126526,facebook/nllb-200-distilled-600M
+2217,ha,Hausa,I am very happy for both Ndidi and Iheanacho.,Ina farin ciki sosai ga Ndidi da Iheanacho.,I am very happy with Ndidi and Iheanacho.,0.9756031632423401,facebook/nllb-200-distilled-600M
+2291,ha,Hausa,"How far what's up, should i be on my way?","Yaya nisa abin da ke sama, ya kamata in kasance a kan hanyar?","How far up is the sky, should it be on the way?",0.6171292066574097,facebook/nllb-200-distilled-600M
+2371,ha,Hausa,s going to go worldwide.,Za a yi amfani da shi a duk faɗin duniya.,It is used worldwide.,0.4806784391403198,facebook/nllb-200-distilled-600M
+2405,ha,Hausa,Serena sails past teenager Pigato in Parma WTA,Serena ta yi tafiya a kan jirgin ruwa ta wuce Pigato a Parma WTA,Serena was traveling on a boat past Pigato at Parma WTA,0.8196107745170593,facebook/nllb-200-distilled-600M
+2423,ha,Hausa,I am not one of the propagators of open grazing.,Ba ni ɗaya daga cikin masu tallata ciyawa a buɗe ba.,Not one of the weed pickers is open.,0.4122066795825958,facebook/nllb-200-distilled-600M
+2434,ha,Hausa,They have a nomadic culture.,Suna da al'adun nomadic.,They have a nomadic tradition.,0.8876237869262695,facebook/nllb-200-distilled-600M
+2451,ha,Hausa,"Kidnappers kill driver, abduct 13 in Nasarawa","Masu garkuwa da mutane sun kashe direban, suka sace mutum 13 a Nasarawa","The guards killed the driver, kidnapped 13 Nazarenes and killed them.",0.6164908409118652,facebook/nllb-200-distilled-600M
+2483,ha,Hausa,May 2021 at the House of Representatives and Tuesday 2nd,Mayu 2021 a majalisar wakilai da Talata 2nd,2021 by the House of Representatives on Tuesday 2 May,0.8825652003288269,facebook/nllb-200-distilled-600M
+2491,ha,Hausa,"Femi Gbajabiamila, the Hon.","Femi Gbajabiamila, da Hon.","Femi Gbajabiamila, the Hon.",1.0,facebook/nllb-200-distilled-600M
+2529,ha,Hausa,"On Twitter, netizens expressed their dismay at such a bill.","A shafin Twitter, masu amfani da intanet sun nuna rashin jin daɗinsu game da irin wannan doka.","A Twitter account, users of the internet have expressed their disapproval of such a law.",0.699104905128479,facebook/nllb-200-distilled-600M
+2572,ha,Hausa,Should not the house-maid be treated on par with the wife?,Shin bai kamata a bi da uwargidan gidan daidai da matar ba?,Shouldn't the housewife be treated the same as the wife?,0.9013426303863525,facebook/nllb-200-distilled-600M
+2583,ha,Hausa,"At iDiva, Archana Jayakumar asks:","A iDiva, Archana Jayakumar ta tambayi:","In the iDiva, Archana Jayakumar asks:",0.9796291589736938,facebook/nllb-200-distilled-600M
+2608,ha,Hausa,Waleed Mowafi (@WallyMow) added:,Waleed Mowafi (@WallyMow) ya kara da cewa:,Waleed Mowafi (@WallyMow) added:,1.0,facebook/nllb-200-distilled-600M
+2642,ha,Hausa,He is terrified of them.,Yana jin tsoronsu.,Yana jin is a threat.,0.28189578652381897,facebook/nllb-200-distilled-600M
+2647,ha,Hausa,Nebiyu Hailu one of the members of the group writes:,"Nebiyu Hailu, ɗaya daga cikin mambobin ƙungiyar ya rubuta:","Nebiyu Hailu, one of the members of the group, wrote:",0.9800900816917419,facebook/nllb-200-distilled-600M
+2685,ha,Hausa,40-50 cities are protesting at the same time; 2.,Birane 40 zuwa 50 suna zanga-zanga a lokaci guda; 2.,40 to 50 birane are roaming at the same time; 2.,0.4893629848957062,facebook/nllb-200-distilled-600M
+2698,ha,Hausa,Then they can re-enter the scene.,Bayan haka za su iya sake shiga wurin.,After that they can enter the place again.,0.672386884689331,facebook/nllb-200-distilled-600M
+2706,ha,Hausa,Cry out loud: Can't you see?,Ka yi kuka da ƙarfi: Ba ka gani ba?,"He cried out: ""Can they not see?""",0.7204548120498657,facebook/nllb-200-distilled-600M
+2708,ha,Hausa,The Maoist Left is probably behind this.,Wataƙila hagu na Maoist ne ke bayan wannan.,Perhaps the left and Maoists are behind this.,0.8978222012519836,facebook/nllb-200-distilled-600M
+2714,ha,Hausa,"We are now in 2012, but history still keeps recurring.","Yanzu muna cikin 2012, amma tarihi har yanzu yana ci gaba da maimaitawa.","It's now 2012, but history still keeps repeating itself.",0.8509734272956848,facebook/nllb-200-distilled-600M
+2731,ha,Hausa,Cartoon by Mana Neyestani.,Hoton zane mai ban dariya na Mana Neyestani.,A comic strip by Mana Neyestani.,0.8018536567687988,facebook/nllb-200-distilled-600M
+2759,ha,Hausa,View Larger Map,Duba Taswirar Girma,See also Taswirar Size,0.4656665027141571,facebook/nllb-200-distilled-600M
+2760,ha,Hausa,Some citizen media comments are sampled below:,Wasu daga cikin maganganun da 'yan jarida suka yi a kafafen yada labarai sun kasance a ƙasa:,Some of the statements made by the media by the journalists were a national one:,0.42115068435668945,facebook/nllb-200-distilled-600M
+2775,ha,Hausa,Congrats!!,Barka da zuwa!!,Welcome to the world!!,0.48170900344848633,facebook/nllb-200-distilled-600M
+2778,ha,Hausa,Proscovia does not need too much advice.,Proscovia ba ya bukatar shawara mai yawa.,Proscovia does not need much advice.,0.9872334003448486,facebook/nllb-200-distilled-600M
+2785,ha,Hausa,"Tall, athletic, beautiful and confident.","Tsawon, mai wasanni, kyakkyawa da kuma amincewa da kai.","Tsawon, sports expert, handsome and confident.",0.6385728120803833,facebook/nllb-200-distilled-600M
+2857,ha,Hausa,"(2) ABSA Biofuels 30,200 ha in Ethiopia.","(2) ABSA Biofuels 30,200 ha a Habasha.","(2) ABSA Biofuels 30,200 ha in Ethiopia.",1.0,facebook/nllb-200-distilled-600M
+2860,ha,Hausa,It has never been implemented.,Ba a taɓa aiwatar da shi ba.,It was never implemented.,0.8847897052764893,facebook/nllb-200-distilled-600M
+2869,ha,Hausa,Keita's piece makes a lot of good points.,Kayan Keita ya nuna abubuwa masu kyau da yawa.,Kayan Keita has shown many good things.,0.6673516035079956,facebook/nllb-200-distilled-600M
+2896,ha,Hausa,May suspend a TV channel for a maximum period of 3 days,Zai iya dakatar da tashar talabijin na tsawon kwanaki uku,It can shut down the TV station for three days.,0.7206304669380188,facebook/nllb-200-distilled-600M
+2901,ha,Hausa,Censorship motives,Dalilin da ya sa ake yin tsarkakewa,The reason why they are being sanctioned again.,0.3361102342605591,facebook/nllb-200-distilled-600M
+2923,ha,Hausa,A civil society is our people's savior,Ƙungiyar farar hula ita ce mai ceton al'ummarmu.,The farar hula is the only way to save the nation.,0.38021448254585266,facebook/nllb-200-distilled-600M
+2969,ha,Hausa,I want to make a few points.,Ina so in faɗi wasu abubuwa.,I'm going to say a few things.,0.6756092309951782,facebook/nllb-200-distilled-600M
+2983,ha,Hausa,I was too naive to believe him.,Na kasance mai basira sosai don in gaskata shi.,I was very clever to not gaskata it.,0.44036874175071716,facebook/nllb-200-distilled-600M
+3043,ha,Hausa,Sayyid Ali Khamenei,Sayyid Ali Khamenei,Sayyid Ali Khamenei,1.0,facebook/nllb-200-distilled-600M
+3101,ha,Hausa,What is the nature of these messages?,Menene yanayin waɗannan saƙonnin?,What is the nature of these messages?,1.0,facebook/nllb-200-distilled-600M
+3152,ha,Hausa,I would like to make a few points in this meeting.,Ina so in yi magana game da wasu abubuwa a wannan taro.,I'm going to talk about some things at this meeting.,0.6611157655715942,facebook/nllb-200-distilled-600M
+3160,ha,Hausa,"Dear God, we are eagerly waiting for this opportunity.","Ya Allah, muna jiran wannan damar da farin ciki.","O God, we look forward to this opportunity with joy.",0.8020846247673035,facebook/nllb-200-distilled-600M
+3217,ha,Hausa,Today you are in such a situation.,A yau kana cikin irin wannan halin.,Today or in such a situation.,0.7349151968955994,facebook/nllb-200-distilled-600M
+3288,ha,Hausa,Purify your audience and educate them.,Ka tsarkake masu sauraronka kuma ka ilimantar da su.,I will purify and teach my audience.,0.7361123561859131,facebook/nllb-200-distilled-600M
+3334,ha,Hausa,"In the Name of Allah, the Beneficent, the Merciful","A cikin sunan Allah, Mai jinƙai, Mai jinƙai","In the name of Allah, the Merciful, the Merciful.",0.9273773431777954,facebook/nllb-200-distilled-600M
+3351,ha,Hausa,The 15th of Khordad was an important historical juncture.,Ranar 15 ga watan Khordad muhimmiyar lokaci ce ta tarihi.,The 15th day of the month of Khordad is a historic moment.,0.786787748336792,facebook/nllb-200-distilled-600M
+3442,ha,Hausa,Many parts of this country had been ignored.,An yi watsi da sassa da yawa na wannan ƙasar.,Many parts of this country have been neglected.,0.8697810173034668,facebook/nllb-200-distilled-600M
+3456,ha,Hausa,It is necessary to see these things.,Dole ne a ga waɗannan abubuwa.,He must have these things.,0.5652955174446106,facebook/nllb-200-distilled-600M
+3472,ha,Hausa,Imam's testament is available to us.,Muna da wasiƙar Imam.,We have a letter from Imam.,0.6001436710357666,facebook/nllb-200-distilled-600M
+3486,ha,Hausa,This is a very important point.,Wannan muhimmin batu ne.,This is an important point.,0.9790844321250916,facebook/nllb-200-distilled-600M
+3546,ha,Hausa,The news that will interest you:,Labaran da za su ba ka sha'awa:,Stories to be enjoyed:,0.32014405727386475,facebook/nllb-200-distilled-600M
+3555,ha,Hausa,Timothy Weah,Timothy Weah,Timothy Weah is a great writer.,0.755020797252655,facebook/nllb-200-distilled-600M
+3556,ha,Hausa,Can Timothy Weah perform excellently as people expected?,Shin Timothy Weah zai iya yin aiki mai kyau kamar yadda mutane suke tsammani?,Can Timothy Weah do a good job as people expect?,0.8622203469276428,facebook/nllb-200-distilled-600M
+3561,ha,Hausa,George Weah scored 55 coals when he played for PSG.,George Weah ya zira kwallo 55 a lokacin da yake wasa a PSG.,George Weah scored 55 goals during his time at PSG.,0.883253812789917,facebook/nllb-200-distilled-600M
+3568,ha,Hausa,One man has killed his children in Awada.,Wani mutum ya kashe 'ya'yansa a Awada.,Someone killed 'ya'ya'ya in Awada.,0.6630216240882874,facebook/nllb-200-distilled-600M
+3597,ha,Hausa,Lupita Nyong'o,Lupita Nyong'o ta yi amfani da ita a matsayin mai ba da shawara.,Lupita Nyong'o uses her as a counselor.,0.7222099304199219,facebook/nllb-200-distilled-600M
+3601,ha,Hausa,Andra Day,Ranar biyu ta zama ranar biyu.,Two days would be two days.,0.510654091835022,facebook/nllb-200-distilled-600M
+3616,ha,Hausa,Salman Hayek came out in a yellow dress.,Salman Hayek ya fito cikin rigar rawaya.,Salman Hayek has come out in a yellow rush.,0.7036451697349548,facebook/nllb-200-distilled-600M
+3617,ha,Hausa,Darrell Britt-Gibson,Darrell Britt-Gibson,Darrell Britt-Gibson is the first,0.8052816987037659,facebook/nllb-200-distilled-600M
+3623,ha,Hausa,Sally Hawkins,Sally Hawkins ta yi amfani da ita a matsayin mai ba da shawara.,Sally Hawkins uses her as a consultant.,0.7503756880760193,facebook/nllb-200-distilled-600M
+3625,ha,Hausa,Saoirse Roman,Saoirse Roman,Saoirse Roman,1.0,facebook/nllb-200-distilled-600M
+3648,ha,Hausa,How the senators embezzle Nigeria money.,Yadda 'yan majalisar dattawa ke amfani da kudaden Najeriya.,How the senators are using Nigeria's money.,0.9132736921310425,facebook/nllb-200-distilled-600M
+3658,ha,Hausa,Buhari's speech annoyed the youths.,Jawabin Buhari ya sa matasa suka yi fushi.,Buhari's response made the youth angry.,0.7428895831108093,facebook/nllb-200-distilled-600M
+3659,ha,Hausa,The president can not abuse Nigerians.,Shugaban kasa ba zai iya cin zarafin 'yan Najeriya ba.,The president cannot take advantage of Nigerians.,0.874739944934845,facebook/nllb-200-distilled-600M
+3667,ha,Hausa,One person made a joke of a handicapped being used to work.,Wani mutum ya yi wa wani ba'a game da wani mai nakasa da aka saba aiki.,A man made fun of a man with a disability who had seven years of work.,0.5806013941764832,facebook/nllb-200-distilled-600M
+3722,ha,Hausa,Obasanjo's merging has started.,An fara hada Obasanjo da juna.,An far from Obasanjo and his younger brother.,0.44147539138793945,facebook/nllb-200-distilled-600M
+3723,ha,Hausa,2019 election: Keyamo is Buhari's spokesperson.,Zaben 2019: Keyamo ita ce mai magana da yawun Buhari.,Zaben 2019: Keyamo is the current speaker of Buhari.,0.7719874382019043,facebook/nllb-200-distilled-600M
+3737,ha,Hausa,Those under treatment have arrested health workers.,Wadanda ke shan magani sun kama ma'aikatan kiwon lafiya.,The patient is treated as a health care professional.,0.35153287649154663,facebook/nllb-200-distilled-600M
+3749,ha,Hausa,They injured so many people.,Sun ji rauni sosai.,Sun was badly injured.,0.3939509987831116,facebook/nllb-200-distilled-600M
+3769,ha,Hausa,Chukwuemeka Ezeife and some Igbo elders,Chukwuemeka Ezeife da wasu dattawan Igbo,Chukwuemeka Ezeife and other Igbo elders,0.9916381239891052,facebook/nllb-200-distilled-600M
+3799,ha,Hausa,The news that will interest you:,Labaran da za su ba ka sha'awa:,Stories to be enjoyed:,0.32014405727386475,facebook/nllb-200-distilled-600M
+3802,ha,Hausa,Benue: Cattle herders have killed twenty people.,Benue: Masu kiwon shanu sun kashe mutane ashirin.,Benue: Five kiwonks have killed twenty people.,0.6890364289283752,facebook/nllb-200-distilled-600M
+3811,ha,Hausa,Wole Soyinka: Comport yourselves and allow an elder to rest.,Wole Soyinka: Ku yi zaman lafiya kuma ku bar dattijo ya huta.,Wole Soyinka: Peace be with you and rest in peace.,0.6998984813690186,facebook/nllb-200-distilled-600M
+3834,ha,Hausa,Switzerland has agreed to return Abacha's loot.,Switzerland ta amince ta mayar da kayan Abacha.,Switzerland has agreed to return Abacha's goods.,0.931989848613739,facebook/nllb-200-distilled-600M
+3883,ha,Hausa,These are some of the disadvantages of many exchange rates,Waɗannan su ne wasu daga cikin rashin amfani na yawan musayar kudi,These are just some of the disadvantages and high rates of currency exchange.,0.8587626218795776,facebook/nllb-200-distilled-600M
+3897,ha,Hausa,Ekweremadu was again charged for peace in Nigeria.,An sake tuhumar Ekweremadu da yin zaman lafiya a Najeriya.,An sake of Ekweremadu and peace in Nigeria.,0.6649329662322998,facebook/nllb-200-distilled-600M
+3951,ha,Hausa,The must have grown and be talking.,Dole ne su girma kuma su yi magana.,They must grow up and speak.,0.7605551481246948,facebook/nllb-200-distilled-600M
+3956,ha,Hausa,This has caused change in many Igbo culture,Wannan ya haifar da canji a al'adun Igbo da yawa,This has led to a change in many Igbo cultures,0.952027440071106,facebook/nllb-200-distilled-600M
+3966,ha,Hausa,Nnamdi Daniels is a performer,Nnamdi Daniels shi ne mai yin wasan kwaikwayo,Nnamdi Daniels is also an actress.,0.8674911856651306,facebook/nllb-200-distilled-600M
+3992,ha,Hausa,Do you know that there is still evil forest till now?,"Shin, kun san cewa har yanzu akwai daji mai banƙyama?",Did you know that there is still a vicious forest?,0.8642413020133972,facebook/nllb-200-distilled-600M
+4018,ha,Hausa,Christianity is the highest belief in the Igbo land,Kiristanci shine mafi girman imani a ƙasar Igbo,Christianity is the highest faith in the Igbo nation.,0.9189338684082031,facebook/nllb-200-distilled-600M
+4057,ha,Hausa,M23 Rebels Withdrawing from Positions in E. Congo,'Yan tawayen M23 suna janyewa daga wuraren da suke zaune a gabashin Congo.,M23 militants are withdrawing from their homes in eastern Congo.,0.7129378318786621,facebook/nllb-200-distilled-600M
+4140,ha,Hausa,Malawi's Jacaranda School for Orphans Celebrates Christmas,Makarantar Jacaranda ta Malawi don marayu ta yi bikin Kirsimeti,The Malawian Jacaranda High School is celebrating Christmas with its parents.,0.8144527077674866,facebook/nllb-200-distilled-600M
+4187,ha,Hausa,Clayton said the rising authoritarianism feeds on itself.,"Clayton ya ce, karuwar mulkin kama karya yana ciyar da kansa.",Clayton said the rise of dictatorship is self-sustaining.,0.7562122941017151,facebook/nllb-200-distilled-600M
+4190,ha,Hausa,US not perfect,Amurka ba cikakke ba,America is not perfect.,0.712078332901001,facebook/nllb-200-distilled-600M
+4265,ha,Hausa,Kasim Abdurehim contributed to this report.,Kasim Abdurehim ya ba da gudummawa ga wannan rahoton.,Kasim Abdurehim contributed to this report.,0.9999999403953552,facebook/nllb-200-distilled-600M
+4602,ha,Hausa,Is Mulwanyamuli still in Mengo?,Shin Mulwanyamuli har yanzu yana cikin Mengo?,Is Mulwanyamuli still in the Mengo?,0.9913589358329773,facebook/nllb-200-distilled-600M
+4604,ha,Hausa,When the Buganda demands summarize Uganda demands.,"Lokacin da bukatun Buganda suka zo, a takaice ya bayyana bukatun Uganda.","When the interests of Buganda come to an end, a summary describes the interests of Uganda.",0.7053987979888916,facebook/nllb-200-distilled-600M
+4619,ha,Hausa,Google recruited 1200 employees in the past three months.,Google ta dauki ma'aikata 1200 a cikin watanni uku da suka gabata.,"Google has hired 1,200 employees in the last three months.",0.7571992874145508,facebook/nllb-200-distilled-600M
+4624,ha,Hausa,"Everyday 2,000 African children die from diarrhoea.","Kowace rana yara 2,000 na Afirka suna mutuwa daga diarrhea.","Every day 2,000 children in Africa die from diarrhea.",0.9426853060722351,facebook/nllb-200-distilled-600M
+4814,ha,Hausa,The Common Market is a very big deal for Uganda Clays.,Kasuwar Kasuwanci babbar matsala ce ga Uganda Clays.,The business market is a major problem for Uganda Clays.,0.7944522500038147,facebook/nllb-200-distilled-600M
+4933,ha,Hausa,I condemn the attack on the innocent civilians in Kampala.,Na yi Allah wadai da harin da aka kai wa marasa laifi a Kampala.,May Allah bless the harvest that has been handed to innocent people in Kampala.,0.5453189611434937,facebook/nllb-200-distilled-600M
+5015,ha,Hausa,I fell out with Kabila and returned to Rwanda.,Na yi jayayya da Kabila kuma na koma Rwanda.,I have a dispute with Kabila and I have a dispute with Rwanda.,0.6266747117042542,facebook/nllb-200-distilled-600M
+5020,ha,Hausa,DP Ruto finally shares event with President Uhuru,A karshe DP Ruto ta raba taron da Shugaba Uhuru,"Finally, DP Ruto shared the meeting with Shugaba Uhuru.",0.837797999382019,facebook/nllb-200-distilled-600M
+5042,ha,Hausa,"Age is just but a number, the saying goes.","Shekaru kawai lamari ne, kamar yadda maganar take.","Years are just a matter of time, as the saying goes.",0.7133910655975342,facebook/nllb-200-distilled-600M
+5127,ha,Hausa,It has 3000 students pursuing various courses.,Tana da dalibai 3000 da ke bin darussa daban-daban.,It has 3000 students in different classes.,0.8957405686378479,facebook/nllb-200-distilled-600M
+5189,ha,Hausa,Homa Bay health workers: MCAs interfere with health services,Ma'aikatan kiwon lafiya na Homa Bay: MCAs suna tsoma baki da ayyukan kiwon lafiya,Healthcare workers in Homa Bay: MCAs interfere with healthcare services,0.9643281698226929,facebook/nllb-200-distilled-600M
+5520,ha,Hausa,Extremist Rebels Launch Deadly Attack in Northeast Nigeria,'Yan tawaye masu tawaye sun kaddamar da mummunan hari a arewa maso gabashin Najeriya.,The Yan'an rebels have set off a terrible day in northeastern Nigeria.,0.5290672779083252,facebook/nllb-200-distilled-600M
+5667,ha,Hausa,Rising authoritarianism,Rising authoritarianism,Rising authoritarianism is a growing problem.,0.8428657650947571,facebook/nllb-200-distilled-600M
+5682,ha,Hausa,A few bright spots,Wasu 'yan haske spots,Some of the bright spots.,0.8951985836029053,facebook/nllb-200-distilled-600M
+5725,ha,Hausa,Beijing Residents Brace for COVID-19 Lockdown,Masu zaman kansu na Beijing sun yi kokari don kulle COVID-19,The private sector and Beijing are working hard to contain COVID-19.,0.4654325842857361,facebook/nllb-200-distilled-600M
+5772,ha,Hausa,Her lawyer called the charge absurd.,Lauyanta ya kira zargin da ba shi da ma'ana.,Lauyanta called the allegations meaningless.,0.38108187913894653,facebook/nllb-200-distilled-600M
+5816,ha,Hausa,But analyst Ozel warns Ankara is in a vulnerable position.,Amma mai bincike Ozel ya yi gargadin cewa Ankara tana cikin yanayi mai rauni.,But researcher Ozel warned that Ankara was in a vulnerable situation.,0.9167159199714661,facebook/nllb-200-distilled-600M
+5819,ha,Hausa,"Executions, Detentions Hang Over Saudi Legal Reforms","An kashe mutane, an tsare su a kurkuku saboda an yi sauyi a shari'ar Saudiyya.","They kill people, they put them in prison for rebelling against Saudi law.",0.5630815029144287,facebook/nllb-200-distilled-600M
+5855,ha,Hausa,"""Everyone knows what happened to Khashoggi.""","""Kowa ya san abin da ya faru da Khashoggi"".","""Everyone knows what happened to Khashoggi"".",0.996213436126709,facebook/nllb-200-distilled-600M
+5871,ha,Hausa,He says he has now disavowed extremism.,Ya ce yanzu ya yi watsi da tsattsauran ra'ayi.,He said he had now abandoned the idea of a social dialogue.,0.45721209049224854,facebook/nllb-200-distilled-600M
+5971,ha,Hausa,What US Mayors Are Most Worried About After the Pandemic,Abin da magabatan Amurka ke damuwa da shi bayan annobar,What the U.S. government is concerned about after the annobar,0.48167869448661804,facebook/nllb-200-distilled-600M
+6020,ha,Hausa,Extremist Rebels Launch Deadly Attack in Northeast Nigeria,'Yan tawaye masu tawaye sun kaddamar da mummunan hari a arewa maso gabashin Najeriya.,The Yan'an rebels have set off a terrible day in northeastern Nigeria.,0.5290672779083252,facebook/nllb-200-distilled-600M
+6165,ha,Hausa,"Still, radio presenter Assegid said he sees improvement.","Duk da haka, mai gabatar da rediyo Assegid ya ce yana ganin ci gaba.","However, radio host Assegid said he sees progress.",0.8308171033859253,facebook/nllb-200-distilled-600M
+6186,ha,Hausa,He lost his mother when he was young.,Ya rasa mahaifiyarsa a lokacin da yake matashi.,He lost his mother when he was a teenager.,0.9009982943534851,facebook/nllb-200-distilled-600M
+6235,ha,Hausa,"Russia, China among worst","Rasha, China a cikin mafi munin","Russia, China among the most prosperous",0.7585099935531616,facebook/nllb-200-distilled-600M
+6307,ha,Hausa,He said the militants then fought their way onto the base.,Ya ce daga bisani 'yan bindiga suka yi yaƙi suka shiga sansanin.,It is said that after the battle the gunmen went to war and entered the camp.,0.5244591236114502,facebook/nllb-200-distilled-600M
+6352,ha,Hausa,"At US Urging, Fiji Seizes Russian Oligarch's Yacht","A Amurka da gaggawa, Fiji ta kama jirgin ruwan Oligarch na Rasha.",The United States and Fiji quickly seized the Oligarch and Russia.,0.5362525582313538,facebook/nllb-200-distilled-600M
+6358,ha,Hausa,The European Union also sanctioned him.,"Har ila yau, Tarayyar Turai ta yi masa hukunci.",The European Union is also condemning the attack.,0.6659282445907593,facebook/nllb-200-distilled-600M
+6365,ha,Hausa,The measures next step is the Senate.,Mataki na gaba shine Majalisar Dattawa.,The next step is the Senate.,0.9215603470802307,facebook/nllb-200-distilled-600M
+6366,ha,Hausa,(Some information in this report comes from Reuters.),(Wasu bayanai a cikin wannan rahoton sun fito ne daga Reuters.),(More information in this report is from Reuters.),0.9467206001281738,facebook/nllb-200-distilled-600M
+6457,ha,Hausa,Notorious' system,Notorious' system,Notorious' system,0.9999999403953552,facebook/nllb-200-distilled-600M
+6489,ha,Hausa,"""A terrifying experience,"" he says.","Ya ce, ""Ganewar da ta yi ban tsoro.","He said, ""That was a scary January.",0.5323727130889893,facebook/nllb-200-distilled-600M
+6558,ha,Hausa,No Nigerian is more Nigerian than any Nigerian,Babu wani dan Najeriya da ya fi kowa dan Najeriya.,There is no Nigerian more common than Nigeria.,0.8801733255386353,facebook/nllb-200-distilled-600M
+6574,ha,Hausa,What the actual hell!,Abin da ainihin jahannama!,What a hell!,0.9155515432357788,facebook/nllb-200-distilled-600M
+6593,ha,Hausa,I strongly disagree with Yvonne Okwara.,Na yi matukar rashin yarda da Yvonne Okwara.,I strongly disagree with Yvonne Okwara.,1.0,facebook/nllb-200-distilled-600M
+6594,ha,Hausa,Your statement is not objective.,Maganarka ba ta da ma'ana.,The words have no meaning.,0.3642566204071045,facebook/nllb-200-distilled-600M
+6604,ha,Hausa,Kind of shallow and idiotic take from Okwara.,Wani irin zurfin tunani ne kuma mai wauta daga Okwara.,A kind of deep thought and stupidity from Okwara.,0.7509888410568237,facebook/nllb-200-distilled-600M
+6743,ha,Hausa,R Umaima Ahmed (Pakistan): a freelance journalist.,Uma Rima Ahmed (Pakistan): 'yar jarida ce mai zaman kanta.,Uma Rima Ahmed (Pakistan): 'The newspaper is a permanent one.,0.6835850477218628,facebook/nllb-200-distilled-600M
+6808,ha,Hausa,"Photo by Pernille Baerendtsen, used with permission.",Wannan hoto na Pernille Baerendtsen ne ya yi amfani da shi tare da izini.,This photo was used by Pernille Baerendtsen with permission.,0.9582234621047974,facebook/nllb-200-distilled-600M
+6823,ha,Hausa,She was a public servant.,Ta kasance ma'aikaciyar gwamnati.,She was a civil servant.,0.8410450220108032,facebook/nllb-200-distilled-600M
+6887,ha,Hausa,They are not The Story.,Ba su ne Labarin ba.,They are not Labarin.,0.5430068373680115,facebook/nllb-200-distilled-600M
+6890,ha,Hausa,Can you?,Za ka iya?,Can you?,1.0,facebook/nllb-200-distilled-600M
+6894,ha,Hausa,Tomorrow.,Gobe.,Tomorrow.,1.0,facebook/nllb-200-distilled-600M
+6918,ha,Hausa,Even as the virus continues to spread in the region.,Ko da yake cutar ta ci gaba da yaduwa a yankin.,Although the disease continues to spread to the region.,0.8353123664855957,facebook/nllb-200-distilled-600M
+6942,ha,Hausa,"The expert did not want to be named, fearing reprisal.","Masanin bai so a bayyana sunansa ba, saboda tsoron ramuwa.","Masanin did not want to reveal his name, fearing the ramuwa.",0.5055060386657715,facebook/nllb-200-distilled-600M
+6978,ha,Hausa,The Matalane case,A Matalane batun,A Dutch subject,0.07148824632167816,facebook/nllb-200-distilled-600M
+6981,ha,Hausa,Matalane?,Ƙasar Italiya?,The Italian mainland?,0.4628586769104004,facebook/nllb-200-distilled-600M
+6990,ha,Hausa,"So far, over 3,800 people have signed it.","Ya zuwa yanzu, fiye da mutane 3,800 ne suka sanya hannu kan wannan yarjejeniyar.","To date, more than 3,800 people have signed the agreement.",0.8365321159362793,facebook/nllb-200-distilled-600M
+7032,ha,Hausa,Deaf people around here don’t have businesses.,Kurame a nan ba su da kasuwanci.,The courage here is not a business.,0.3152434229850769,facebook/nllb-200-distilled-600M
+7034,ha,Hausa,It does not matter.,Ba kome ba ne.,They're all right.,0.28652024269104004,facebook/nllb-200-distilled-600M
+7096,ha,Hausa,"I’m here at the Oscars, Warren said.","Warren ya ce, ""Ina nan ne a bikin Oscars.","Warren said, ""This is not an Oscar ceremony.",0.7331511378288269,facebook/nllb-200-distilled-600M
+7339,ha,Hausa,The motion to impeach Mkhwebane was brought by the DA.,Daukaka kara na tsige Mkhwebane ya zo ne daga DA.,The complaint against Mkhwebane was filed by the DA.,0.7294071912765503,facebook/nllb-200-distilled-600M
+7343,ha,Hausa,We are opposed to the recommendations by the panel.,Muna adawa da shawarwarin da kwamitin ya bayar.,We oppose the recommendations of the committee.,0.8853092193603516,facebook/nllb-200-distilled-600M
+7425,ha,Hausa,She is going to start to work on the 7th of June.,Za ta fara aiki a ranar 7 ga Yuni.,It will come into force on 7 June.,0.5567911863327026,facebook/nllb-200-distilled-600M
+7435,ha,Hausa,You are a community that is getting smaller and smaller.,Ku jama'a ne da ke ƙaruwa da ƙaruwa.,The population is growing and growing.,0.5036525130271912,facebook/nllb-200-distilled-600M
+7492,ha,Hausa,DA lays criminal charge against Dr Zweli Mkhize.,DA ta gabatar da tuhumar kisa a kan Dr. Zweli Mkhize.,The DA has filed a complaint against Dr. Zweli Mkhize.,0.7594050765037537,facebook/nllb-200-distilled-600M
+7519,ha,Hausa,"Reported by Andile Lungisa (@mrlungisa) on May 28, 2021","An ruwaito shi ne Andile Lungisa (@mrlungisa) a ranar 28 ga Mayu, 2021","He was reported by Andile Lungisa (@mrlungisa) on May 28, 2021",0.8766272068023682,facebook/nllb-200-distilled-600M
+7601,ha,Hausa,Background to the arbitration,Bayanin da aka yi a shari'ar zartarwar,The statement made in the case of zartarwar,0.34769946336746216,facebook/nllb-200-distilled-600M
+7687,ha,Hausa,"Meanwhile, the Eastern Regional CID has taken over the case.","A halin yanzu, CID na Gabas ta Gabas ta dauki nauyin shari'ar.","Meanwhile, the CID and Gabas ta Gabas are taking over the case.",0.6431748867034912,facebook/nllb-200-distilled-600M
+7688,ha,Hausa,Accused persons granted Bail,An ba da belin wadanda ake zargi.,An indictment was filed against the suspects.,0.26583775877952576,facebook/nllb-200-distilled-600M
+7871,ha,Hausa,Government met the agitators to try and calm them down.,Gwamnati ta sadu da masu tayar da hankali don kokarin kwantar da hankalinsu.,The government has met with mental health trainers to try to calm them down.,0.6751022934913635,facebook/nllb-200-distilled-600M
+7935,ha,Hausa,"""I'm not saying that the Chief Justice is right or wrong.","""Ba na cewa Babban Alkalin ne daidai ko ba daidai ba.","""I don't say that High Alkalin is right or wrong.",0.49786850810050964,facebook/nllb-200-distilled-600M
+8001,ha,Hausa,Arteta must deliver next season,Arteta dole ne ya isar da shi a kakar wasa mai zuwa,Arteta must sign him next season.,0.7059884071350098,facebook/nllb-200-distilled-600M
+8011,ha,Hausa,De Gea won’t accept being No2,De Gea ba zai yarda ya zama No2 ba.,De Gea would not be willing to be No. 2.,0.8543551564216614,facebook/nllb-200-distilled-600M
+8092,ha,Hausa,Othman for hours before releasing them.,Othman ya yi aiki na sa'o'i kafin ya saki su.,Othman worked for an hour before releasing them.,0.9180129766464233,facebook/nllb-200-distilled-600M
+8132,ha,Hausa,But there have been no orders for Aspenovax.,Amma babu umarni ga Aspenovax.,But there is no prescription for Aspenovax.,0.7003811597824097,facebook/nllb-200-distilled-600M
+8197,ha,Hausa,A few bright spots.,Wasu wurare masu haske.,Some bright places.,0.8203468322753906,facebook/nllb-200-distilled-600M
+8298,ha,Hausa,He says he has now disavowed extremism.,Ya ce yanzu ya yi watsi da tsattsauran ra'ayi.,He said he had now abandoned the idea of a social dialogue.,0.45721209049224854,facebook/nllb-200-distilled-600M
+8330,ha,Hausa,Knowing the local language is an important part of that.,Sanin yaren yankin wani muhimmin bangare ne na hakan.,The Sanin Yaren region is an important part of that.,0.4834769368171692,facebook/nllb-200-distilled-600M
+8364,ha,Hausa,Stop your vicious deeds.,Ka daina aikata mugayen ayyukanka.,Stop doing your bad deeds.,0.8464317917823792,facebook/nllb-200-distilled-600M
+8415,ha,Hausa,"And I think that is what is so powerful about coffee shops.""","Kuma ina ganin wannan shi ne abin da ke da iko sosai game da shagunan kofi"".","And I think that's what I have so much control over coffee shops"".",0.748165488243103,facebook/nllb-200-distilled-600M
+8443,ha,Hausa,"World Bank, Nike Team Up for 'The Girl Effect' Initiative","Bankin Duniya, Nike Team Up don 'The Girl Effect' Initiative","In Bankin Duniya, Nike Team Up for the Girl Effect Initiative is a nonprofit organization.",0.8854791522026062,facebook/nllb-200-distilled-600M
+8501,ha,Hausa,Deteriorating situation amid global concern.,Yanayin da ke ci gaba da tabarbarewa a cikin damuwa ta duniya.,A trend that continues to worsen in the world's anxiety.,0.5249324440956116,facebook/nllb-200-distilled-600M
+8550,ha,Hausa,Any form of government criticism is a crime,Duk wani nau'i na sukar gwamnati laifi ne,Any form of governmental corruption is a crime.,0.6821778416633606,facebook/nllb-200-distilled-600M
+8709,ha,Hausa,"People of Guinea, have courage!","Jama'ar Guinea, ku yi ƙarfin hali!","Jama'ar Guinea, be brave!",0.7424512505531311,facebook/nllb-200-distilled-600M
+8745,ha,Hausa,Nigerian Evangelical preacher embroiled in rape accusations,Wani mai wa'azin bishara a Najeriya ya shiga cikin zargin fyade,A Nigerian preacher has been implicated in a bribery case.,0.5687628388404846,facebook/nllb-200-distilled-600M
+8800,ha,Hausa,Witch-hunting still claims lives in rural India,Har yanzu ana ikirarin farautar mayya a karkara a Indiya,He is still claiming to be the farautar mayya a karkara in India.,0.3259459435939789,facebook/nllb-200-distilled-600M
+8813,ha,Hausa,An irate mob attacked her and killed her husband and son.,Wani taron jama'a da suka yi fushi suka kai mata hari suka kashe mijinta da ɗansa.,A mob of angry people attacked and killed the woman and her son.,0.8649593591690063,facebook/nllb-200-distilled-600M
+8851,ha,Hausa,She was accused of practicing witchcraft in 1995.,An zarge ta da yin sihiri a shekara ta 1995.,He was accused of practicing witchcraft in 1995.,0.9508225321769714,facebook/nllb-200-distilled-600M
+8855,ha,Hausa,"However, I have suffered because of this practice.","Duk da haka, na sha wahala saboda wannan aikin.","However, I suffered for this work.",0.677199125289917,facebook/nllb-200-distilled-600M
+8865,ha,Hausa,Caring for Myanmar’s orphaned elephants,Kula da 'yan giwa marayu na Myanmar.,Kula da 'yan giwa marayu and Myanmar.,0.3514302968978882,facebook/nllb-200-distilled-600M
+8923,ha,Hausa,Ganase agrees about the urgency of the matter.,Ganase ya yarda da gaggawa na batun.,Ganase agrees with the urgency of the matter.,0.9935892820358276,facebook/nllb-200-distilled-600M
+8929,ha,Hausa,Visa page images by Jon Evans (CC BY 2.0).,Hotunan shafin Visa na Jon Evans (CC BY 2.0).,Visa page photo by Jon Evans (CC BY 2.0).,0.9750701189041138,facebook/nllb-200-distilled-600M
+8930,ha,Hausa,Image remix by Georgia Popplewell.,Image remix by Georgia Popplewell.,Image remix by Georgia Popplewell.,1.0,facebook/nllb-200-distilled-600M
+8953,ha,Hausa,"The elders say, you cannot be at your best when sad.","Dattawan sun ce, ba za ka iya yin farin ciki ba idan kana baƙin ciki.",The elders said that you cannot be happy if you are sad.,0.8629801273345947,facebook/nllb-200-distilled-600M
+9026,ha,Hausa,Sen Sen CEO Subhash Challa,Shugaba Subhash Challa ya yi wa Sen Sen alkawarin cewa zai yi nasara.,Shugaba Subhash Challa promised Sen Sen that he would win.,0.7320588827133179,facebook/nllb-200-distilled-600M
+9052,ha,Hausa,Mrs. Kathy Warden and Mr. Eric Warden,Mrs. Kathy Warden da Mr. Eric Warden sun yi hakan.,Mrs. Kathy Warden and Mr. Eric Warden did the same.,0.8357974290847778,facebook/nllb-200-distilled-600M
+9158,ha,Hausa,"Kylian Mbappe, Monaco to PSG, €135m","Kylian Mbappe, Monaco zuwa PSG, €135m","Kylian Mbappe, Monaco to PSG, €135m",1.0,facebook/nllb-200-distilled-600M
+9164,ha,Hausa,How long has he been unconscious?,Tun yaushe ya yi rashin sani?,How long has he been ignorant?,0.7852914333343506,facebook/nllb-200-distilled-600M
+9215,ha,Hausa,This experimentation has also occurred on TV.,Wannan gwaji ya faru a talabijin ma.,This experiment took place on television.,0.7817274332046509,facebook/nllb-200-distilled-600M
+9289,ha,Hausa,Jill Meagher was ... people identified with her.,Jill Meagher ... mutane sun gano ta.,Jill Meagher... people have found her.,0.8155736923217773,facebook/nllb-200-distilled-600M
+9299,ha,Hausa,Yamaha Motor Co.,Yamaha Motor Co.,Yamaha Motor Co. is a company.,0.9238512516021729,facebook/nllb-200-distilled-600M
+9501,ha,Hausa,I was very excited about the reaction.,Na yi matukar farin ciki da yadda aka amsa wannan tambayar.,I am very pleased with the way you answered this question.,0.504073977470398,facebook/nllb-200-distilled-600M
+559,mas,Maasai,Export to Spyral,Export to Spyral,Export to Spyral,1.0,facebook/nllb-200-distilled-600M
+565,mas,Maasai,Publisher,Publisher,Publisher,1.0,facebook/nllb-200-distilled-600M
+568,mas,Maasai,Collection,Collection,The collection is a collection of stories.,0.6257398128509521,facebook/nllb-200-distilled-600M
+570,mas,Maasai,automatic,automatic,It's a very simple process that is automatic.,0.5769129395484924,facebook/nllb-200-distilled-600M
+571,mas,Maasai,title,title,title title title title,0.8141597509384155,facebook/nllb-200-distilled-600M
+572,mas,Maasai,author,author,author author,0.9470568895339966,facebook/nllb-200-distilled-600M
+579,mas,Maasai,User-Defined Metadata,User-Defined Metadata,User-Defined Metadata is used.,0.9024186134338379,facebook/nllb-200-distilled-600M
+602,mas,Maasai,Run all code blocks below.,Run all code blocks below.,Run all code blocks below.,1.0,facebook/nllb-200-distilled-600M
+603,mas,Maasai,Run all code blocks up to and including this one.,Run all code blocks up to and including this one.,Run all code blocks up to and including this one.,1.0,facebook/nllb-200-distilled-600M
+610,mas,Maasai,Javascript (default),Javascript (default),Javascript (default),1.0,facebook/nllb-200-distilled-600M
+612,mas,Maasai,Text,Text,The text is text.,0.7611933946609497,facebook/nllb-200-distilled-600M
+613,mas,Maasai,TSV (tab-separated values),TSV (tab-separated values),TSV (tab-separated values),1.0,facebook/nllb-200-distilled-600M
+618,mas,Maasai,Enable Editing?,Enable Editing?,Enable Editing?,1.0,facebook/nllb-200-distilled-600M
+621,mas,Maasai,This block is already at the top and cannot be moved higher.,This block is already at the top and cannot be moved higher.,This block is already at the top and cannot be moved higher.,1.0,facebook/nllb-200-distilled-600M
+637,mas,Maasai,Run all code blocks in this notebook,Run all code blocks in this notebook,Run all code blocks in this notebook,0.9999999403953552,facebook/nllb-200-distilled-600M
+655,mas,Maasai,Animations,Animations,Animations are included.,0.6702688336372375,facebook/nllb-200-distilled-600M
+656,mas,Maasai,Speed,Speed,Speed of the game  Speed of the game,0.5963417887687683,facebook/nllb-200-distilled-600M
+662,mas,Maasai,National Geographic World Map – ArcGIS,ArcGIS National Geographic World Map,ArcGIS National Geographic is a world map that is based on the ArcGIS National Geographic World Map.,0.8838989734649658,facebook/nllb-200-distilled-600M
+663,mas,Maasai,authors',authors',authors',1.0,facebook/nllb-200-distilled-600M
+672,mas,Maasai,maximum count,maximum count,The maximum count is the maximum count.,0.8687388896942139,facebook/nllb-200-distilled-600M
+676,mas,Maasai,Edit Annotation,Edit Annotation,Edit the annotation,0.7344262003898621,facebook/nllb-200-distilled-600M
+681,mas,Maasai,An error occurred while trying to load alternate locations.,A mistake occurred while trying to load alternate locations.,An error occurred while trying to load alternate locations.,1.0,facebook/nllb-200-distilled-600M
+686,mas,Maasai,Gall Peters (Equal Area),Gall Peters (Equal Area),Gall Peters (Equal Area),1.0,facebook/nllb-200-distilled-600M
+696,mas,Maasai,Open Street Map,Open Street Map,Open Street Map is open.,0.9053151607513428,facebook/nllb-200-distilled-600M
+710,mas,Maasai,Web Mercator (Default),Web Mercator (Default),Web Mercator (Default) is the default.,0.8623198866844177,facebook/nllb-200-distilled-600M
+712,mas,Maasai,Analyzing,Analyzing,Analyzing,0.9999999403953552,facebook/nllb-200-distilled-600M
+716,mas,Maasai,Output,Output,Output,1.0,facebook/nllb-200-distilled-600M
+717,mas,Maasai,Perplexity,Perplexity,Perplexity is a problem.,0.7843279242515564,facebook/nllb-200-distilled-600M
+723,mas,Maasai,In Docs,In Docs,In Docs,1.0,facebook/nllb-200-distilled-600M
+758,mas,Maasai,Veliza,Veliza,Veliza,1.0,facebook/nllb-200-distilled-600M
+759,mas,Maasai,Type text and hit enter.,Type text and hit enter.,Type text and hit enter.,1.0,facebook/nllb-200-distilled-600M
+786,mas,Maasai,Correlations:,Correlations:,Correlations:,1.0,facebook/nllb-200-distilled-600M
+787,mas,Maasai,Distribution:,Distribution:,Distribution:,1.0,facebook/nllb-200-distilled-600M
+795,mas,Maasai,Launching…,Launching...,Launching...,1.0,facebook/nllb-200-distilled-600M
+804,mas,Maasai,Ancient Greek,Ancient Greek,Ancient Greek Ancient Greek,0.9521084427833557,facebook/nllb-200-distilled-600M
+809,mas,Maasai,Distinct Terms,Distinct Terms,Distinct Terms and Conditions,0.8859069347381592,facebook/nllb-200-distilled-600M
+815,mas,Maasai,omit from,omit from,omit from,1.0,facebook/nllb-200-distilled-600M
+826,mas,Maasai,The number of iterations to run each time.,The number of iterations to run each time.,The number of iterations to run each time.,1.0,facebook/nllb-200-distilled-600M
+839,mas,Maasai,Scores,Scores,Scores are,0.9126968383789062,facebook/nllb-200-distilled-600M
+844,mas,Maasai,Topic,Topic,Topic Topic,0.9627035856246948,facebook/nllb-200-distilled-600M
+862,mas,Maasai,Palette,Palette,Palette is a palette.,0.7106794118881226,facebook/nllb-200-distilled-600M
+866,mas,Maasai,Failed to get document terms for Trends.,Failed to get document terms for Trends.,Failed to get document terms for Trends.,1.0,facebook/nllb-200-distilled-600M
+867,mas,Maasai,Arabic,Arabic,Arabic Arabic Arabic Arabic,0.7503498792648315,facebook/nllb-200-distilled-600M
+874,mas,Maasai,Persian,Persian,Persian Persian,0.8962225914001465,facebook/nllb-200-distilled-600M
+875,mas,Maasai,French,French,French French French French,0.8026903867721558,facebook/nllb-200-distilled-600M
+890,mas,Maasai,Cancel,Cancel,Cancel Cancel,0.8651471734046936,facebook/nllb-200-distilled-600M
+900,mas,Maasai,No Text Provided,No Text Provided,No text provided,0.944675862789154,facebook/nllb-200-distilled-600M
+905,mas,Maasai,Select an existing corpus,Select an existing corpus,Select an existing corpus,1.0,facebook/nllb-200-distilled-600M
+913,mas,Maasai,Select Facet,Select Facet,Select Facet,1.0,facebook/nllb-200-distilled-600M
+916,mas,Maasai,Add a magnet (search term).,Add a magnet (search term).,Add a magnet (search term).,1.0,facebook/nllb-200-distilled-600M
+922,mas,Maasai,labels,labels,labels labels,0.900364875793457,facebook/nllb-200-distilled-600M
+955,mas,Maasai,has 1 document,has 1 document,has 1 document,1.0,facebook/nllb-200-distilled-600M
+957,mas,Maasai,about an hour ago,about an hour ago,About an hour ago,0.9956434965133667,facebook/nllb-200-distilled-600M
+974,mas,Maasai,Granularity,Granularity,Granularity is defined as the amount of granularity.,0.7275353074073792,facebook/nllb-200-distilled-600M
+976,mas,Maasai,Hide Term,Hide Term,Hide Term,1.0,facebook/nllb-200-distilled-600M
+981,mas,Maasai,Bubblelines,Bubblelines,Bubblelines are the ones that are the most important.,0.6901135444641113,facebook/nllb-200-distilled-600M
+985,mas,Maasai,Bubblelines Skin,Bubblelines Skin,Bubblelines Skin,1.0,facebook/nllb-200-distilled-600M
+991,mas,Maasai,Keywords,Keywords,Keywords are keywords.,0.8036061525344849,facebook/nllb-200-distilled-600M
+992,mas,Maasai,Languages,Languages,Languages,1.0,facebook/nllb-200-distilled-600M
+993,mas,Maasai,Publication Dates,Publication Dates,Dates of publication are listed below.,0.5524654388427734,facebook/nllb-200-distilled-600M
+1009,mas,Maasai,Cirrus,Cirrus,Cirrus is the name of the ancient Greek god Cirrus.,0.7761638164520264,facebook/nllb-200-distilled-600M
+1011,mas,Maasai,Terms,Terms,Terms and Conditions,0.7738012075424194,facebook/nllb-200-distilled-600M
+1019,mas,Maasai,Scatter,Scatter,Scatter is scattered.,0.7876074314117432,facebook/nllb-200-distilled-600M
+1023,mas,Maasai,Document,Document,The document is documented.,0.6640744209289551,facebook/nllb-200-distilled-600M
+1031,mas,Maasai,Position,Position,Position is position.,0.8276088237762451,facebook/nllb-200-distilled-600M
+1038,mas,Maasai,Collocate,Collocate,Collocate,1.0,facebook/nllb-200-distilled-600M
+1050,mas,Maasai,limited (non-consumptive),limited (non-consumption),(non-consumption) limited,0.9210879802703857,facebook/nllb-200-distilled-600M
+1084,mas,Maasai,from cells in each row,from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells from cells in each row from cells in each row from cells from cells in each row from cells from each row from cells in each row from cells from each row from cells from each row from cells from cells in each row from cells from,cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from cells in each row from,0.8924105167388916,facebook/nllb-200-distilled-600M
+1092,mas,Maasai,Add Texts,Add Texts,Add Texts,1.0,facebook/nllb-200-distilled-600M
+1113,mas,Maasai,Peakedness,Peakedness,Peakedness,1.0,facebook/nllb-200-distilled-600M
+1115,mas,Maasai,Skew,Skew,Skew is a skew.,0.5487644076347351,facebook/nllb-200-distilled-600M
+1118,mas,Maasai,Terms,Terms,Terms and Conditions,0.7738012075424194,facebook/nllb-200-distilled-600M
+1138,mas,Maasai,Modify,Modify,Modify,1.0,facebook/nllb-200-distilled-600M
+1140,mas,Maasai,New Corpus,New Corpus,The New Corpus is a new body.,0.8118351101875305,facebook/nllb-200-distilled-600M
+1153,mas,Maasai,Words,Words,Words,1.0,facebook/nllb-200-distilled-600M
+1154,mas,Maasai,Types,Types,Types,1.0,facebook/nllb-200-distilled-600M
+1155,mas,Maasai,Ratio,Ratio,The ratio is,0.4723852574825287,facebook/nllb-200-distilled-600M
+1166,mas,Maasai,loading corpus,loading corpus,loading corpus,1.0,facebook/nllb-200-distilled-600M
+1168,mas,Maasai,Operator,Operator,Operator,1.0,facebook/nllb-200-distilled-600M
+1198,mas,Maasai,Show Term,Show Term,Show Term,0.9999999403953552,facebook/nllb-200-distilled-600M
+1209,mas,Maasai,Use Old Version,Use Old Version,Use the old version,0.918728768825531,facebook/nllb-200-distilled-600M
+1210,mas,Maasai,No Such Tool,No Such Tool,No Such Tool,1.0,facebook/nllb-200-distilled-600M
+1227,mas,Maasai,Choose an overlap filter:,Choose an overlap filter:,Choose a overlap filter:,0.9976514577865601,facebook/nllb-200-distilled-600M
+1230,mas,Maasai,Term,Term,Term Term Term,0.8373459577560425,facebook/nllb-200-distilled-600M
+1231,mas,Maasai,Count,Count,Count,1.0,facebook/nllb-200-distilled-600M
+1234,mas,Maasai,Phrases,Phrases,Phrases,1.0,facebook/nllb-200-distilled-600M
+1256,mas,Maasai,Clusters,Clusters,Clusters are clusters.,0.8337115049362183,facebook/nllb-200-distilled-600M
+1262,mas,Maasai,Fill,Fill,Fill the Fill,0.7847438454627991,facebook/nllb-200-distilled-600M
+1267,mas,Maasai,Loading,Loading,Loading,1.0,facebook/nllb-200-distilled-600M
+1278,mas,Maasai,Relative,Relative,Relative,1.0,facebook/nllb-200-distilled-600M
+1289,mas,Maasai,Y Axis,Y Axis,Y Axis,1.0,facebook/nllb-200-distilled-600M
+1293,mas,Maasai,Documents,Documents,Documents,1.0,facebook/nllb-200-distilled-600M
+1301,mas,Maasai,StreamGraph,StreamGraph,StreamGraph is a streamgraph.,0.8490002155303955,facebook/nllb-200-distilled-600M
+1302,mas,Maasai,Authors,Authors,Authors,1.0,facebook/nllb-200-distilled-600M
+1307,mas,Maasai,New Voyant Corpus,New Voyant Corpus,The New Voyant Corpus is a new body.,0.8690087795257568,facebook/nllb-200-distilled-600M
+1313,mas,Maasai,Vocabulary Density: ,Vocabulary Density:,The Vocabulary Density is:,0.9394410848617554,facebook/nllb-200-distilled-600M
+1320,mas,Maasai,Lowest: ,Lowest:,The lowest:,0.9203748106956482,facebook/nllb-200-distilled-600M
+1323,mas,Maasai,Most <b>frequent words</b> in the corpus: ,Most <b>frequent words</b> in the corpus:,Most <b>frequent words </b> in the corpus:,0.9968466758728027,facebook/nllb-200-distilled-600M
+1331,mas,Maasai,Speed,Speed,Speed of the game  Speed of the game,0.5963417887687683,facebook/nllb-200-distilled-600M
+1344,mas,Maasai,Terms,Terms,Terms and Conditions,0.7738012075424194,facebook/nllb-200-distilled-600M
+1373,mas,Maasai,Click to start over from the corpus creation screen.,Click to start over from the corpus creation screen.,Click to start over from the corpus creation screen.,1.0,facebook/nllb-200-distilled-600M
+1378,mas,Maasai,Download,Download,Download the song.,0.7382136583328247,facebook/nllb-200-distilled-600M
+1386,mas,Maasai,Export Data,Export Data,Export data is used to export data.,0.8036278486251831,facebook/nllb-200-distilled-600M
+1389,mas,Maasai,Export Current Data,Export Current Data,Current data on exports is available.,0.7449445724487305,facebook/nllb-200-distilled-600M
+1390,mas,Maasai,export current data as HTML,export current data as HTML,Current data as HTML export,0.8901323080062866,facebook/nllb-200-distilled-600M
+1392,mas,Maasai,export current data as tab separated values (text),export current data as tab separated values (text),Current data as tab separated values (text) export,0.9285310506820679,facebook/nllb-200-distilled-600M
+1397,mas,Maasai,export the SVG of this visualization,the SVG of this visualization export,the SVG of this visualization export,0.8831746578216553,facebook/nllb-200-distilled-600M
+1400,mas,Maasai,Export,Export,Exporting is the process.,0.5642295479774475,facebook/nllb-200-distilled-600M
+1404,mas,Maasai,Export View (Tools and Data),Export View (Tools and Data),Export View (Tools and Data),1.0,facebook/nllb-200-distilled-600M
+1405,mas,Maasai,an HTML snippet for embedding this view in another web page,a HTML snippet for embedding this view in another web page,An HTML snippet for embedding this view into another web page,0.9943679571151733,facebook/nllb-200-distilled-600M
+1408,mas,Maasai,Define options for this tool.,Define options for this tool.,Define options for this tool.,1.0,facebook/nllb-200-distilled-600M
+1411,mas,Maasai,More help…,More help...,More help...,1.0,facebook/nllb-200-distilled-600M
+1429,mas,Maasai,Please provide an access code.,Please provide an access code.,Please provide an access code.,1.0,facebook/nllb-200-distilled-600M
+1444,mas,Maasai,Cancel,Cancel,Cancel Cancel,0.8651471734046936,facebook/nllb-200-distilled-600M
+1456,mas,Maasai,author,author,author author,0.9470568895339966,facebook/nllb-200-distilled-600M
+1462,mas,Maasai,Download Options,Download Options,Download options for the download.,0.8378560543060303,facebook/nllb-200-distilled-600M
+1477,mas,Maasai,Edit List,Edit List,Edit List,1.0,facebook/nllb-200-distilled-600M
+1505,mas,Maasai,Save,Save,Save the Save,0.8721344470977783,facebook/nllb-200-distilled-600M
+1506,mas,Maasai,Portuguese,Portuguese,Portuguese,1.0,facebook/nllb-200-distilled-600M
+1645,mas,Maasai,They all ran back from where the accident had happened.,They all ran back from where the accident had taken place.,They all ran back from where the accident had taken place.,0.9908080697059631,facebook/nllb-200-distilled-600M
+1697,mas,Maasai,"For the Springboks, it ended a five-match losing streak.","For the Springboks, it ended a five-match losing streak.","For the Springboks, it ended a five-game losing streak.",0.9878941774368286,facebook/nllb-200-distilled-600M
+1782,mas,Maasai,All I say to people is you treat us the way we treat you.,All I say to people is treat us the way we treat you.,All I tell people is treat us the way we treat you.,0.9461969137191772,facebook/nllb-200-distilled-600M
+2112,mas,Maasai,Police Officers swiftly returned the fire.,Police Officers quickly returned the fire.,Police officers quickly returned the fire.,0.9890874028205872,facebook/nllb-200-distilled-600M
+2132,mas,Maasai,This killing is very distasteful to me.,Killing is very disgusting to me.,Killing is very disgusting to me.,0.6220080852508545,facebook/nllb-200-distilled-600M
+2161,mas,Maasai,Gulak's killing unacceptable Akeredolu,Gulak's killing unacceptable Akeredolu,Gulak's killing is unacceptable Akeredolu,0.9109527468681335,facebook/nllb-200-distilled-600M
+2217,mas,Maasai,I am very happy for both Ndidi and Iheanacho.,I am very happy for both Ndidi and Iheanacho.,I am very happy for both Ndidi and Iheanacho.,1.0,facebook/nllb-200-distilled-600M
+2291,mas,Maasai,"How far what's up, should i be on my way?","How far is it, should I be on my way?","How far is it, should I be on my way?",0.8582528829574585,facebook/nllb-200-distilled-600M
+2371,mas,Maasai,s going to go worldwide.,going to go worldwide.,going to go worldwide.,0.966878354549408,facebook/nllb-200-distilled-600M
+2405,mas,Maasai,Serena sails past teenager Pigato in Parma WTA,Serena sails past teenager Pigato in Parma WTA,Serena sails past teenager Pigato in Parma WTA,1.0,facebook/nllb-200-distilled-600M
+2423,mas,Maasai,I am not one of the propagators of open grazing.,I am not one of the propagators of open grazing.,I am not one of the proponents of open grazing.,0.964655339717865,facebook/nllb-200-distilled-600M
+2434,mas,Maasai,They have a nomadic culture.,They have a nomadic culture.,They have a nomadic culture.,1.0,facebook/nllb-200-distilled-600M
+2451,mas,Maasai,"Kidnappers kill driver, abduct 13 in Nasarawa","Kidnappers kill driver, abduct 13 in Nasarawa","Kidnappers kill the driver, abduct 13 in Nasarawa",0.9922645092010498,facebook/nllb-200-distilled-600M
+2483,mas,Maasai,May 2021 at the House of Representatives and Tuesday 2nd,May 2021 in the House of Representatives and Tuesday 2nd,May 2021 in the House of Representatives and Tuesday 2nd,0.9824961423873901,facebook/nllb-200-distilled-600M
+2491,mas,Maasai,"Femi Gbajabiamila, the Hon.","Femi Gbajabiamila, the Hon.","Femi Gbajabiamila, the Hon.",1.0,facebook/nllb-200-distilled-600M
+2529,mas,Maasai,"On Twitter, netizens expressed their dismay at such a bill.","On Twitter, netizens expressed their dismay at such a bill.","On Twitter, netizens expressed their dismay at such a bill.",1.0,facebook/nllb-200-distilled-600M
+2572,mas,Maasai,Should not the house-maid be treated on par with the wife?,Aren't the housewife to be treated equally with the wife?,Should not the housewife be treated equally with the wife?,0.9027901887893677,facebook/nllb-200-distilled-600M
+2583,mas,Maasai,"At iDiva, Archana Jayakumar asks:","At iDiva, Archana Jayakumar asks:","At iDiva, Archana Jayakumar asks the following questions:",0.8901371955871582,facebook/nllb-200-distilled-600M
+2608,mas,Maasai,Waleed Mowafi (@WallyMow) added:,Waleed Mowafi (@WallyMow) added:,Waleed Mowafi (@WallyMow) added:,1.0,facebook/nllb-200-distilled-600M
+2642,mas,Maasai,He is terrified of them.,He is terrified of them.,He is terrified of them.,1.0,facebook/nllb-200-distilled-600M
+2647,mas,Maasai,Nebiyu Hailu one of the members of the group writes:,"Nebiyu Hailu, a member of the group, writes:","Nebiyu Hailu, a member of the group, writes:",0.9882194399833679,facebook/nllb-200-distilled-600M
+2685,mas,Maasai,40-50 cities are protesting at the same time; 2.,40-50 cities are protesting at the same time; 2.,40-50 cities are protesting at the same time; 2.,1.0,facebook/nllb-200-distilled-600M
+2698,mas,Maasai,Then they can re-enter the scene.,Then they can re-enter the scene.,Then they can re-enter the scene.,1.0,facebook/nllb-200-distilled-600M
+2706,mas,Maasai,Cry out loud: Can't you see?,Cry out loud: Can't you see?,Can't you see?,0.665244460105896,facebook/nllb-200-distilled-600M
+2708,mas,Maasai,The Maoist Left is probably behind this.,The Maoist Left is probably behind this.,The Maoist Left is probably behind this.,1.0,facebook/nllb-200-distilled-600M
+2714,mas,Maasai,"We are now in 2012, but history still keeps recurring.","Today we are in 2012, but history still keeps recurring.","Today we are in 2012, but history still keeps recurring.",0.9771953821182251,facebook/nllb-200-distilled-600M
+2731,mas,Maasai,Cartoon by Mana Neyestani.,Cartoon by Mana Neyestani.,Cartoon by Mana Neyestani.,1.0,facebook/nllb-200-distilled-600M
+2759,mas,Maasai,View Larger Map,View Larger Map,View Larger Map,1.0,facebook/nllb-200-distilled-600M
+2760,mas,Maasai,Some citizen media comments are sampled below:,A few citizen media comments are sampled below:,A few citizen media comments are sampled below:,0.9700957536697388,facebook/nllb-200-distilled-600M
+2775,mas,Maasai,Congrats!!,Congratulations!!,Congratulations to you!!,0.879031777381897,facebook/nllb-200-distilled-600M
+2778,mas,Maasai,Proscovia does not need too much advice.,Proscovia necesitá no mucho consejo.,Proscovia needed a lot of advice.,0.859596312046051,facebook/nllb-200-distilled-600M
+2785,mas,Maasai,"Tall, athletic, beautiful and confident.","Tall, athletic, beautiful and confident.","Tall, athletic, beautiful and confident.",1.0,facebook/nllb-200-distilled-600M
+2857,mas,Maasai,"(2) ABSA Biofuels 30,200 ha in Ethiopia.","(2) ABSA Biofuels 30,200 ha in Ethiopia.","(2) ABSA Biofuels 30,200 ha in Ethiopia.",1.0,facebook/nllb-200-distilled-600M
+2860,mas,Maasai,It has never been implemented.,It has never been implemented.,It has never been implemented.,1.0,facebook/nllb-200-distilled-600M
+2869,mas,Maasai,Keita's piece makes a lot of good points.,Keita's piece makes a lot of good points.,Keita's piece makes a lot of good points.,1.0,facebook/nllb-200-distilled-600M
+2896,mas,Maasai,May suspend a TV channel for a maximum period of 3 days,May suspend a TV channel for a maximum period of 3 days,May suspend a TV channel for a maximum period of 3 days,1.0,facebook/nllb-200-distilled-600M
+2901,mas,Maasai,Censorship motives,Censorship motives,Censorship motives,1.0,facebook/nllb-200-distilled-600M
+2923,mas,Maasai,A civil society is our people's savior,A civil society is the savior of our people,A civil society is the savior of our people.,0.9759702682495117,facebook/nllb-200-distilled-600M
+2969,mas,Maasai,I want to make a few points.,I want to make a few points.,I want to make a few points.,1.0,facebook/nllb-200-distilled-600M
+2983,mas,Maasai,I was too naive to believe him.,I was too naive to believe him.,I was too naive to believe him.,1.0,facebook/nllb-200-distilled-600M
+3043,mas,Maasai,Sayyid Ali Khamenei,Sayyid Ali Khamenei,Sayyid Ali Khamenei,1.0,facebook/nllb-200-distilled-600M
+3101,mas,Maasai,What is the nature of these messages?,What is the nature of these messages?,What is the nature of these messages?,1.0,facebook/nllb-200-distilled-600M
+3152,mas,Maasai,I would like to make a few points in this meeting.,I would like to make a few points in this meeting.,I would like to make a few points in this meeting.,1.0,facebook/nllb-200-distilled-600M
+3160,mas,Maasai,"Dear God, we are eagerly waiting for this opportunity.","Dear God, we are looking forward to this opportunity.","Dear God, we look forward to this opportunity.",0.9011365175247192,facebook/nllb-200-distilled-600M
+3217,mas,Maasai,Today you are in such a situation.,Today you are in such a situation.,Today you are in such a situation.,1.0,facebook/nllb-200-distilled-600M
+3288,mas,Maasai,Purify your audience and educate them.,Purify your audience and educate them.,Purify your audience and educate them.,1.0,facebook/nllb-200-distilled-600M
+3334,mas,Maasai,"In the Name of Allah, the Beneficent, the Merciful","In the name of Allah, the Beneficent, the Merciful","In the name of Allah, the Beneficent, the Merciful.",0.9856382012367249,facebook/nllb-200-distilled-600M
+3351,mas,Maasai,The 15th of Khordad was an important historical juncture.,The 15th of Khordad was an important historical junction.,The 15th of Khordad was an important historical junction.,0.9600093960762024,facebook/nllb-200-distilled-600M
+3442,mas,Maasai,Many parts of this country had been ignored.,Many parts of this country had been ignored.,Many parts of this country had been ignored.,1.0,facebook/nllb-200-distilled-600M
+3456,mas,Maasai,It is necessary to see these things.,It is necessary to see these things.,It is necessary to see these things.,1.0,facebook/nllb-200-distilled-600M
+3472,mas,Maasai,Imam's testament is available to us.,Imam's will is available to us.,The will of the Imam is available to us.,0.6901158094406128,facebook/nllb-200-distilled-600M
+3486,mas,Maasai,This is a very important point.,This is a very important point.,This is a very important point.,1.0,facebook/nllb-200-distilled-600M
+3546,mas,Maasai,The news that will interest you:,The news that will interest you:,The news that will interest you:,1.0,facebook/nllb-200-distilled-600M
+3555,mas,Maasai,Timothy Weah,Timothy Weah,Timothy Weah is a great writer.,0.755020797252655,facebook/nllb-200-distilled-600M
+3556,mas,Maasai,Can Timothy Weah perform excellently as people expected?,Can Timothy Weah perform excellently as people expect?,Can Timothy Weah perform excellently as people expect?,0.9954195618629456,facebook/nllb-200-distilled-600M
+3561,mas,Maasai,George Weah scored 55 coals when he played for PSG.,George Weah scored 55 coals when he played for PSG.,George Weah scored 55 coals when he played for PSG.,1.0,facebook/nllb-200-distilled-600M
+3568,mas,Maasai,One man has killed his children in Awada.,A man has killed his children in Awada.,A man has killed his children in Awada.,0.961880624294281,facebook/nllb-200-distilled-600M
+3597,mas,Maasai,Lupita Nyong'o,Lupita Nyong'o,Lupita Nyong'o is the first.,0.8260377049446106,facebook/nllb-200-distilled-600M
+3601,mas,Maasai,Andra Day,Andra Dag,Other days.,0.6656521558761597,facebook/nllb-200-distilled-600M
+3616,mas,Maasai,Salman Hayek came out in a yellow dress.,Salman Hayek came out in a yellow dress.,Salman Hayek came out in a yellow dress.,1.0,facebook/nllb-200-distilled-600M
+3617,mas,Maasai,Darrell Britt-Gibson,Darrell Britt-Gibson,Darrell Britt-Gibson is the first,0.8052816987037659,facebook/nllb-200-distilled-600M
+3623,mas,Maasai,Sally Hawkins,Sally Hawkins,Sally Hawkins is a young woman.,0.8110658526420593,facebook/nllb-200-distilled-600M
+3625,mas,Maasai,Saoirse Roman,Saoirse Roman,Saoirse Roman,1.0,facebook/nllb-200-distilled-600M
+3648,mas,Maasai,How the senators embezzle Nigeria money.,How the senators embezzle Nigeria money.,How the senators misuse Nigeria's money.,0.9157193899154663,facebook/nllb-200-distilled-600M
+3658,mas,Maasai,Buhari's speech annoyed the youths.,Buhari's speech annoyed the youth.,Buhari's speech annoyed the youth.,0.9710167646408081,facebook/nllb-200-distilled-600M
+3659,mas,Maasai,The president can not abuse Nigerians.,The president cannot abuse Nigerians.,The president cannot abuse Nigerians.,0.9935458302497864,facebook/nllb-200-distilled-600M
+3667,mas,Maasai,One person made a joke of a handicapped being used to work.,One person made a joke of a disabled being used to work.,One person made a joke about a disabled person being used to work.,0.9148747324943542,facebook/nllb-200-distilled-600M
+3722,mas,Maasai,Obasanjo's merging has started.,The merging of Obasanjo has started.,The merger of Obasanjo has begun.,0.9521698355674744,facebook/nllb-200-distilled-600M
+3723,mas,Maasai,2019 election: Keyamo is Buhari's spokesperson.,Election 2019: Keyamo is Buhari's spokesperson.,Election 2019: Keyamo is Buhari's spokesperson.,0.9723590612411499,facebook/nllb-200-distilled-600M
+3737,mas,Maasai,Those under treatment have arrested health workers.,About those under treatment have arrested health workers.,About those under treatment have arrested health workers.,0.9745541214942932,facebook/nllb-200-distilled-600M
+3749,mas,Maasai,They injured so many people.,They injured so many people.,They injured so many people.,1.0,facebook/nllb-200-distilled-600M
+3769,mas,Maasai,Chukwuemeka Ezeife and some Igbo elders,Chukwuemeka Ezeife and some Igbo elders,Chukwuemeka Ezeife and some Igbo elders,1.0,facebook/nllb-200-distilled-600M
+3799,mas,Maasai,The news that will interest you:,The news that will interest you:,The news that will interest you:,1.0,facebook/nllb-200-distilled-600M
+3802,mas,Maasai,Benue: Cattle herders have killed twenty people.,Benue: Ranchoers have killed twenty people.,Ranchoers have killed twenty people.,0.6897027492523193,facebook/nllb-200-distilled-600M
+3811,mas,Maasai,Wole Soyinka: Comport yourselves and allow an elder to rest.,Behave and allow an elder to rest.,Behave and allow an elder to rest.,0.6278293132781982,facebook/nllb-200-distilled-600M
+3834,mas,Maasai,Switzerland has agreed to return Abacha's loot.,Switzerland has agreed to return Abacha's loot.,Switzerland has agreed to return Abacha's loot.,1.0,facebook/nllb-200-distilled-600M
+3883,mas,Maasai,These are some of the disadvantages of many exchange rates,Here are some of the disadvantages of many exchange rates,Here are some of the disadvantages of many exchange rates,0.9679507613182068,facebook/nllb-200-distilled-600M
+3897,mas,Maasai,Ekweremadu was again charged for peace in Nigeria.,Ekweremadu was again charged for peace in Nigeria.,Ekweremadu was again charged for peace in Nigeria.,1.0,facebook/nllb-200-distilled-600M
+3951,mas,Maasai,The must have grown and be talking.,They must have grown and are talking.,They must have grown up and are talking.,0.82706618309021,facebook/nllb-200-distilled-600M
+3956,mas,Maasai,This has caused change in many Igbo culture,This has caused change in many Igbo culture,This has caused a change in many Igbo cultures,0.9745588302612305,facebook/nllb-200-distilled-600M
+3966,mas,Maasai,Nnamdi Daniels is a performer,Nnamdi Daniels is a performer,Nnamdi Daniels is a performer,1.0,facebook/nllb-200-distilled-600M
+3992,mas,Maasai,Do you know that there is still evil forest till now?,Did you know that there is still evil forest till now?,Did you know that there is still an evil forest to this day?,0.9446134567260742,facebook/nllb-200-distilled-600M
+4018,mas,Maasai,Christianity is the highest belief in the Igbo land,Christianity is the highest belief in the Igbo land,Christianity is the highest belief in the Igbo land,1.0,facebook/nllb-200-distilled-600M
+4057,mas,Maasai,M23 Rebels Withdrawing from Positions in E. Congo,M23 Rebels Retiring from Positions in E. Congo,M23 Rebels Retiring from Positions in E. Congo,0.9043079018592834,facebook/nllb-200-distilled-600M
+4140,mas,Maasai,Malawi's Jacaranda School for Orphans Celebrates Christmas,Malawi's Jacaranda School for Orphans celebrates Christmas,Malawi's Jacaranda School for Orphans celebrates Christmas,0.9848679304122925,facebook/nllb-200-distilled-600M
+4187,mas,Maasai,Clayton said the rising authoritarianism feeds on itself.,Clayton said the rising authoritarianism feeds on itself.,Clayton said the rising authoritarianism feeds on itself.,1.0,facebook/nllb-200-distilled-600M
+4190,mas,Maasai,US not perfect,US not perfect,The US is not perfect,0.8947494029998779,facebook/nllb-200-distilled-600M
+4265,mas,Maasai,Kasim Abdurehim contributed to this report.,Kasim Abdurehim was a contributor to this report.,Kasim Abdurehim was a contributor to this report.,0.960964024066925,facebook/nllb-200-distilled-600M
+4602,mas,Maasai,Is Mulwanyamuli still in Mengo?,Is Mulwanyamuli still in Mengo?,Is Mulwanyamuli still in Mengo?,1.0,facebook/nllb-200-distilled-600M
+4604,mas,Maasai,When the Buganda demands summarize Uganda demands.,When the Buganda demands summarize Uganda demands.,When the Buganda demands summarize Uganda's demands.,0.9855262041091919,facebook/nllb-200-distilled-600M
+4619,mas,Maasai,Google recruited 1200 employees in the past three months.,"Google recruited 1,200 employees in the past three months.","Google recruited 1,200 employees in the past three months.",0.8100922107696533,facebook/nllb-200-distilled-600M
+4624,mas,Maasai,"Everyday 2,000 African children die from diarrhoea.","Everyday 2,000 African children die from diarrhea.","Every day 2,000 African children die from diarrhea.",0.9507943391799927,facebook/nllb-200-distilled-600M
+4814,mas,Maasai,The Common Market is a very big deal for Uganda Clays.,The Common Market is a very big deal for Uganda Clays.,The Common Market is a very big deal for Uganda Clays.,1.0,facebook/nllb-200-distilled-600M
+4933,mas,Maasai,I condemn the attack on the innocent civilians in Kampala.,I condemn the attack on the innocent civilians in Kampala.,I condemn the attack on the innocent civilians in Kampala.,1.0,facebook/nllb-200-distilled-600M
+5015,mas,Maasai,I fell out with Kabila and returned to Rwanda.,I fell out with Kabila and returned to Rwanda.,I fell out with Kabila and returned to Rwanda.,1.0,facebook/nllb-200-distilled-600M
+5020,mas,Maasai,DP Ruto finally shares event with President Uhuru,DP Ruto finally shares event with President Uhuru,DP Ruto finally shares the event with President Uhuru,0.9868557453155518,facebook/nllb-200-distilled-600M
+5042,mas,Maasai,"Age is just but a number, the saying goes.",The saying goes that age is just a number.,The saying goes that age is just a number.,0.9506813287734985,facebook/nllb-200-distilled-600M
+5127,mas,Maasai,It has 3000 students pursuing various courses.,It has 3000 students pursuing various courses.,It has 3000 students pursuing various courses.,1.0,facebook/nllb-200-distilled-600M
+5189,mas,Maasai,Homa Bay health workers: MCAs interfere with health services,Homa Bay health workers: MCAs interfere with health services,Homa Bay health workers: MCAs interfere with health services,1.0,facebook/nllb-200-distilled-600M
+5520,mas,Maasai,Extremist Rebels Launch Deadly Attack in Northeast Nigeria,Extremist Rebels Launch Deadly Attack in Northeast Nigeria,Extremist Rebels launched a deadly attack in Northeast Nigeria.,0.9522505402565002,facebook/nllb-200-distilled-600M
+5667,mas,Maasai,Rising authoritarianism,Rising authoritarianism,Rising authoritarianism is a growing problem.,0.8428657650947571,facebook/nllb-200-distilled-600M
+5682,mas,Maasai,A few bright spots,A few bright spots,A few bright spots,1.0,facebook/nllb-200-distilled-600M
+5725,mas,Maasai,Beijing Residents Brace for COVID-19 Lockdown,Beijing Residents Brace for COVID-19 Lockdown,Beijing Residents Brace for the COVID-19 Lockdown,0.9881152510643005,facebook/nllb-200-distilled-600M
+5772,mas,Maasai,Her lawyer called the charge absurd.,Avocates her called the charge absurd.,Advocates her called the charge absurd.,0.7889301776885986,facebook/nllb-200-distilled-600M
+5816,mas,Maasai,But analyst Ozel warns Ankara is in a vulnerable position.,Analyst Ozel warns Ankara is in a vulnerable position.,Analyst Ozel warns Ankara is in a vulnerable position.,0.9902315735816956,facebook/nllb-200-distilled-600M
+5819,mas,Maasai,"Executions, Detentions Hang Over Saudi Legal Reforms","Executions, Detentions Hang Over Saudi Legal Reforms","Executions, detentions hang over Saudi legal reforms",0.9184166193008423,facebook/nllb-200-distilled-600M
+5855,mas,Maasai,"""Everyone knows what happened to Khashoggi.""","""Everyone knows what happened to Khashoggi"".","""Everyone knows what happened to Khashoggi"".",0.996213436126709,facebook/nllb-200-distilled-600M
+5871,mas,Maasai,He says he has now disavowed extremism.,He says he has now disavowed extremism.,He says he has now disavowed extremism.,1.0,facebook/nllb-200-distilled-600M
+5971,mas,Maasai,What US Mayors Are Most Worried About After the Pandemic,What US Mayors Are Most Worried About After the Pandemic,What are US mayors most worried about after the pandemic?,0.7994805574417114,facebook/nllb-200-distilled-600M
+6020,mas,Maasai,Extremist Rebels Launch Deadly Attack in Northeast Nigeria,Extremist Rebels Launch Deadly Attack in Northeast Nigeria,Extremist Rebels launched a deadly attack in Northeast Nigeria.,0.9522505402565002,facebook/nllb-200-distilled-600M
+6165,mas,Maasai,"Still, radio presenter Assegid said he sees improvement.",Radio presenter Assegid said he sees improvement.,Radio presenter Assegid said he sees improvement.,0.9676486253738403,facebook/nllb-200-distilled-600M
+6186,mas,Maasai,He lost his mother when he was young.,He lost his mother when he was young.,He lost his mother when he was young.,1.0,facebook/nllb-200-distilled-600M
+6235,mas,Maasai,"Russia, China among worst","Russia, China among the worst","Russia, China among the worst",0.9887987375259399,facebook/nllb-200-distilled-600M
+6307,mas,Maasai,He said the militants then fought their way onto the base.,He said the militants then fought their way to the base.,He said the militants then fought their way to the base.,0.9930932521820068,facebook/nllb-200-distilled-600M
+6352,mas,Maasai,"At US Urging, Fiji Seizes Russian Oligarch's Yacht","At US Urging, Fiji Seizes Russian Oligarch's Yacht","At US Urging, Fiji seizes the Russian Oligarch's yacht",0.8837490081787109,facebook/nllb-200-distilled-600M
+6358,mas,Maasai,The European Union also sanctioned him.,European Union also sanctioned him.,The European Union also sanctioned him.,1.0,facebook/nllb-200-distilled-600M
+6365,mas,Maasai,The measures next step is the Senate.,The measures next step is the Senate.,The next step is the Senate.,0.9215603470802307,facebook/nllb-200-distilled-600M
+6366,mas,Maasai,(Some information in this report comes from Reuters.),(Save information in this report comes from Reuters.),(Save information in this report comes from Reuters.),0.8986995220184326,facebook/nllb-200-distilled-600M
+6457,mas,Maasai,Notorious' system,Notorious' system,Notorious' system,1.0,facebook/nllb-200-distilled-600M
+6489,mas,Maasai,"""A terrifying experience,"" he says.","""A terrifying experience"", he says.","""A terrifying experience"", he says.",0.9946602582931519,facebook/nllb-200-distilled-600M
+6558,mas,Maasai,No Nigerian is more Nigerian than any Nigerian,No Nigerian is more Nigerian than any Nigerian,No Nigerian is more Nigerian than any Nigerian,1.0,facebook/nllb-200-distilled-600M
+6574,mas,Maasai,What the actual hell!,What the hell is real!,What the hell is real!,0.7736020088195801,facebook/nllb-200-distilled-600M
+6593,mas,Maasai,I strongly disagree with Yvonne Okwara.,I strongly disagree with Yvonne Okwara.,I strongly disagree with Yvonne Okwara.,1.0,facebook/nllb-200-distilled-600M
+6594,mas,Maasai,Your statement is not objective.,Your statement is not objective.,Your statement is not objective.,1.0,facebook/nllb-200-distilled-600M
+6604,mas,Maasai,Kind of shallow and idiotic take from Okwara.,A kind of shallow and idiotic take from Okwara.,A kind of shallow and idiotic take from Okwara.,0.9840232729911804,facebook/nllb-200-distilled-600M
+6743,mas,Maasai,R Umaima Ahmed (Pakistan): a freelance journalist.,Uma Rima Ahmed (Pakistan): A freelance journalist.,Uma Rima Ahmed (Pakistan): A freelance journalist.,0.9559159874916077,facebook/nllb-200-distilled-600M
+6808,mas,Maasai,"Photo by Pernille Baerendtsen, used with permission.","Photo by Pernille Baerendtsen, used with permission.","Photo by Pernille Baerendtsen, used with permission.",1.0,facebook/nllb-200-distilled-600M
+6823,mas,Maasai,She was a public servant.,She was a civil servant.,She was a civil servant.,0.8410451412200928,facebook/nllb-200-distilled-600M
+6887,mas,Maasai,They are not The Story.,They are not The Story.,They're not The Story.,0.9917351603507996,facebook/nllb-200-distilled-600M
+6890,mas,Maasai,Can you?,Can you?,Can you?,1.0,facebook/nllb-200-distilled-600M
+6894,mas,Maasai,Tomorrow.,Mañana.,Tomorrow.,1.0,facebook/nllb-200-distilled-600M
+6918,mas,Maasai,Even as the virus continues to spread in the region.,Even as the virus continues to spread in the region.,Even as the virus continues to spread in the region.,1.0,facebook/nllb-200-distilled-600M
+6942,mas,Maasai,"The expert did not want to be named, fearing reprisal.","The expert did not want to be named, fearing reprisal.","The expert did not want to be named, fearing reprisal.",1.0,facebook/nllb-200-distilled-600M
+6978,mas,Maasai,The Matalane case,The Matalane case,The Matalane case,1.0,facebook/nllb-200-distilled-600M
+6981,mas,Maasai,Matalane?,Catalan?,Catalan?,0.6992124319076538,facebook/nllb-200-distilled-600M
+6990,mas,Maasai,"So far, over 3,800 people have signed it.","To date, over 3,800 people have signed it.","To date, more than 3,800 people have signed it.",0.9525643587112427,facebook/nllb-200-distilled-600M
+7032,mas,Maasai,Deaf people around here don’t have businesses.,Deaf people around here don't have businesses.,Deaf people around here don't have businesses.,0.987917959690094,facebook/nllb-200-distilled-600M
+7034,mas,Maasai,It does not matter.,It doesn't matter.,It doesn't matter.,0.9834015369415283,facebook/nllb-200-distilled-600M
+7096,mas,Maasai,"I’m here at the Oscars, Warren said.","I'm here at the Oscars, Warren said.","I'm here at the Oscars, Warren said.",0.9889758825302124,facebook/nllb-200-distilled-600M
+7339,mas,Maasai,The motion to impeach Mkhwebane was brought by the DA.,The motion to impeach Mkhwebane was brought by the DA.,The motion to impeach Mkhwebane was brought by the DA.,1.0,facebook/nllb-200-distilled-600M
+7343,mas,Maasai,We are opposed to the recommendations by the panel.,We are opposed to the recommendations of the panel.,We are opposed to the recommendations of the panel.,0.9923966526985168,facebook/nllb-200-distilled-600M
+7425,mas,Maasai,She is going to start to work on the 7th of June.,She will start working on the 7th of June.,She will start working on the 7th of June.,0.9313764572143555,facebook/nllb-200-distilled-600M
+7435,mas,Maasai,You are a community that is getting smaller and smaller.,You are a community that is getting smaller and smaller.,You are a community that is getting smaller and smaller.,1.0,facebook/nllb-200-distilled-600M
+7492,mas,Maasai,DA lays criminal charge against Dr Zweli Mkhize.,DA is laying criminal charge against Dr. Zweli Mkhize.,The DA is laying criminal charges against Dr. Zweli Mkhize.,0.9622219800949097,facebook/nllb-200-distilled-600M
+7519,mas,Maasai,"Reported by Andile Lungisa (@mrlungisa) on May 28, 2021","Reported by Andile Lungisa (@mrlungisa) on May 28, 2021","Reported by Andile Lungisa (@mrlungisa) on May 28, 2021",1.0,facebook/nllb-200-distilled-600M
+7601,mas,Maasai,Background to the arbitration,History of the arbitration,History of the arbitration process,0.831554651260376,facebook/nllb-200-distilled-600M
+7687,mas,Maasai,"Meanwhile, the Eastern Regional CID has taken over the case.","Meanwhile, the Eastern Regional CID has taken over the case.","Meanwhile, the Eastern Regional CID has taken over the case.",0.9999999403953552,facebook/nllb-200-distilled-600M
+7688,mas,Maasai,Accused persons granted Bail,Accused persons granted Bail,Accused persons granted bail,0.7360745072364807,facebook/nllb-200-distilled-600M
+7871,mas,Maasai,Government met the agitators to try and calm them down.,The government met the agitators to try and calm them down.,The government met the agitators to try to calm them down.,0.978863000869751,facebook/nllb-200-distilled-600M
+7935,mas,Maasai,"""I'm not saying that the Chief Justice is right or wrong.","""I am not saying that the Chief Justice is right or wrong.","""I'm not saying that the Chief Justice is right or wrong.",1.0,facebook/nllb-200-distilled-600M
+8001,mas,Maasai,Arteta must deliver next season,Arteta must deliver next season,Arteta must deliver next season,1.0,facebook/nllb-200-distilled-600M
+8011,mas,Maasai,De Gea won’t accept being No2,De Gea wont accept being No2,De Gea won't accept being No2,0.9864715933799744,facebook/nllb-200-distilled-600M
+8092,mas,Maasai,Othman for hours before releasing them.,Othman for hours before releasing them.,Othman for hours before releasing them.,1.0,facebook/nllb-200-distilled-600M
+8132,mas,Maasai,But there have been no orders for Aspenovax.,No orders for Aspenovax yet.,There are no orders for Aspenovax yet.,0.9116458892822266,facebook/nllb-200-distilled-600M
+8197,mas,Maasai,A few bright spots.,A few bright spots.,A few bright spots.,1.0,facebook/nllb-200-distilled-600M
+8298,mas,Maasai,He says he has now disavowed extremism.,He says he has now disavowed extremism.,He says he has now disavowed extremism.,1.0,facebook/nllb-200-distilled-600M
+8330,mas,Maasai,Knowing the local language is an important part of that.,Known the local language is an important part of that.,Known local language is an important part of that.,0.9308709502220154,facebook/nllb-200-distilled-600M
+8364,mas,Maasai,Stop your vicious deeds.,Stop your vicious deeds.,Stop your vicious deeds.,1.0,facebook/nllb-200-distilled-600M
+8415,mas,Maasai,"And I think that is what is so powerful about coffee shops.""","""And I think that's what's so powerful about coffee shops"".","""And I think that's what's so powerful about coffee shops"".",0.9791480302810669,facebook/nllb-200-distilled-600M
+8443,mas,Maasai,"World Bank, Nike Team Up for 'The Girl Effect' Initiative","World Bank, Nike Team Up for 'The Girl Effect' Initiative","The World Bank, Nike Team Up for the Girl Effect Initiative",0.9634802341461182,facebook/nllb-200-distilled-600M
+8501,mas,Maasai,Deteriorating situation amid global concern.,The deteriorating situation amid global concern.,The deteriorating situation amid global concern.,0.7874935865402222,facebook/nllb-200-distilled-600M
+8550,mas,Maasai,Any form of government criticism is a crime,Any form of government criticism is a crime,Any form of government criticism is a crime.,0.984607994556427,facebook/nllb-200-distilled-600M
+8709,mas,Maasai,"People of Guinea, have courage!","People of Guinea, have courage!","People of Guinea, have courage!",1.0,facebook/nllb-200-distilled-600M
+8745,mas,Maasai,Nigerian Evangelical preacher embroiled in rape accusations,Nigerian Evangelical preacher involved in rape accusations,A Nigerian Evangelical preacher involved in rape allegations,0.8986316919326782,facebook/nllb-200-distilled-600M
+8800,mas,Maasai,Witch-hunting still claims lives in rural India,Witch-hunting still claims lives in rural India,Witch-hunting still claims lives in rural India,1.0,facebook/nllb-200-distilled-600M
+8813,mas,Maasai,An irate mob attacked her and killed her husband and son.,A mob angry attacked her and killed her husband and son.,An angry mob attacked her and killed her husband and son.,0.9790212512016296,facebook/nllb-200-distilled-600M
+8851,mas,Maasai,She was accused of practicing witchcraft in 1995.,She was accused of practicing witchcraft in 1995.,She was accused of practicing witchcraft in 1995.,1.0,facebook/nllb-200-distilled-600M
+8855,mas,Maasai,"However, I have suffered because of this practice.","None, I have suffered because of this practice.","None, I have suffered because of this practice.",0.8795229196548462,facebook/nllb-200-distilled-600M
+8865,mas,Maasai,Caring for Myanmar’s orphaned elephants,s care for Myanmars orphaned elephants,Myanmar's care for orphaned elephants,0.8740317821502686,facebook/nllb-200-distilled-600M
+8923,mas,Maasai,Ganase agrees about the urgency of the matter.,Ganase agrees on the urgency of the matter.,Ganase agrees on the urgency of the matter.,0.997230052947998,facebook/nllb-200-distilled-600M
+8929,mas,Maasai,Visa page images by Jon Evans (CC BY 2.0).,Visa page images by Jon Evans (CC BY 2.0).,Visa page images by Jon Evans (CC BY 2.0).,1.0,facebook/nllb-200-distilled-600M
+8930,mas,Maasai,Image remix by Georgia Popplewell.,Image remix by Georgia Popplewell.,Image remix by Georgia Popplewell.,1.0,facebook/nllb-200-distilled-600M
+8953,mas,Maasai,"The elders say, you cannot be at your best when sad.","The elders say, you can't be at your best when sad.","The elders say, you can't be at your best when you're sad.",0.9674957990646362,facebook/nllb-200-distilled-600M
+9026,mas,Maasai,Sen Sen CEO Subhash Challa,Sen CEO Subhash Challa,The CEO of Subhash Challa Sen,0.8702436685562134,facebook/nllb-200-distilled-600M
+9052,mas,Maasai,Mrs. Kathy Warden and Mr. Eric Warden,Mrs. Kathy Warden and Mr. Eric Warden,Mrs. Kathy Warden and Mr. Eric Warden are here.,0.8694775104522705,facebook/nllb-200-distilled-600M
+9158,mas,Maasai,"Kylian Mbappe, Monaco to PSG, €135m","€135m Kylian Mbappe, Monaco to PSG","€135m Kylian Mbappe, Monaco to PSG",0.9736716151237488,facebook/nllb-200-distilled-600M
+9164,mas,Maasai,How long has he been unconscious?,How long has he been unconscious?,How long has he been unconscious?,1.0,facebook/nllb-200-distilled-600M
+9215,mas,Maasai,This experimentation has also occurred on TV.,This experimentation has also occurred on TV.,This experimentation has also occurred on TV.,1.0,facebook/nllb-200-distilled-600M
+9289,mas,Maasai,Jill Meagher was ... people identified with her.,Jill Meagher was... people identified with her.,Jill Meagher was... people identified with her.,0.9962851405143738,facebook/nllb-200-distilled-600M
+9299,mas,Maasai,Yamaha Motor Co.,Yamaha Motor Co.,Yamaha Motor Co. is a company.,0.9238512516021729,facebook/nllb-200-distilled-600M
+9501,mas,Maasai,I was very excited about the reaction.,I was very excited about the reaction.,I was very excited about the reaction.,1.0,facebook/nllb-200-distilled-600M
+559,sw,Swahili,Export to Spyral,Export kwa Spyral,,,facebook/nllb-200-distilled-600M
+565,sw,Swahili,Publisher,Mchapishaji,,,facebook/nllb-200-distilled-600M
+568,sw,Swahili,Collection,Collection,,,facebook/nllb-200-distilled-600M
+570,sw,Swahili,automatic,automatic,,,facebook/nllb-200-distilled-600M
+571,sw,Swahili,title,title,,,facebook/nllb-200-distilled-600M
+572,sw,Swahili,author,author,,,facebook/nllb-200-distilled-600M
+579,sw,Swahili,User-Defined Metadata,User-Defined Metadata,,,facebook/nllb-200-distilled-600M
+602,sw,Swahili,Run all code blocks below.,Fanya kazi ya kuzuia nambari zote hapa chini.,,,facebook/nllb-200-distilled-600M
+603,sw,Swahili,Run all code blocks up to and including this one.,Tumia vifungo vyote vya nambari hadi na ikiwa ni pamoja na hii.,,,facebook/nllb-200-distilled-600M
+610,sw,Swahili,Javascript (default),JavaScript (kwa default),,,facebook/nllb-200-distilled-600M
+612,sw,Swahili,Text,Ujumbe wa maandishi,,,facebook/nllb-200-distilled-600M
+613,sw,Swahili,TSV (tab-separated values),TSV (tab-separated values),,,facebook/nllb-200-distilled-600M
+618,sw,Swahili,Enable Editing?,"Je, ni kuwezesha kuhariri?",,,facebook/nllb-200-distilled-600M
+621,sw,Swahili,This block is already at the top and cannot be moved higher.,Blogi hii tayari iko juu na haiwezi kuhamishwa juu zaidi.,,,facebook/nllb-200-distilled-600M
+637,sw,Swahili,Run all code blocks in this notebook,Tumia vifungo vyote vya nambari katika kitabu hiki,,,facebook/nllb-200-distilled-600M
+655,sw,Swahili,Animations,Animations,,,facebook/nllb-200-distilled-600M
+656,sw,Swahili,Speed,Speed,,,facebook/nllb-200-distilled-600M
+662,sw,Swahili,National Geographic World Map – ArcGIS,Ramani ya Dunia ya Ulimwengu ya National Geographic  ArcGIS,,,facebook/nllb-200-distilled-600M
+663,sw,Swahili,authors',waandishi',,,facebook/nllb-200-distilled-600M
+672,sw,Swahili,maximum count,count maximum maximum count,,,facebook/nllb-200-distilled-600M
+676,sw,Swahili,Edit Annotation,Hariri Annotation,,,facebook/nllb-200-distilled-600M
+681,sw,Swahili,An error occurred while trying to load alternate locations.,Hitilafu ilitokea wakati wa kujaribu kupakia maeneo tofauti.,,,facebook/nllb-200-distilled-600M
+686,sw,Swahili,Gall Peters (Equal Area),Gall Peters (Equal Area),,,facebook/nllb-200-distilled-600M
+696,sw,Swahili,Open Street Map,Open Street Map,,,facebook/nllb-200-distilled-600M
+710,sw,Swahili,Web Mercator (Default),Web Mercator (Kuanzia),,,facebook/nllb-200-distilled-600M
+712,sw,Swahili,Analyzing,Kuchambua,,,facebook/nllb-200-distilled-600M
+716,sw,Swahili,Output,Matokeo,,,facebook/nllb-200-distilled-600M
+717,sw,Swahili,Perplexity,Kuvurugika kwa utata,,,facebook/nllb-200-distilled-600M
+723,sw,Swahili,In Docs,Katika Docs,,,facebook/nllb-200-distilled-600M
+758,sw,Swahili,Veliza,Veliza,,,facebook/nllb-200-distilled-600M
+759,sw,Swahili,Type text and hit enter.,Andika maandishi na bonyeza kuingia.,,,facebook/nllb-200-distilled-600M
+786,sw,Swahili,Correlations:,Ulinganisho:,,,facebook/nllb-200-distilled-600M
+787,sw,Swahili,Distribution:,Usambazaji:,,,facebook/nllb-200-distilled-600M
+795,sw,Swahili,Launching…,Kuzindua...,,,facebook/nllb-200-distilled-600M
+804,sw,Swahili,Ancient Greek,Kigiriki cha Kale,,,facebook/nllb-200-distilled-600M
+809,sw,Swahili,Distinct Terms,Tathmini tofauti,,,facebook/nllb-200-distilled-600M
+815,sw,Swahili,omit from,omit from,,,facebook/nllb-200-distilled-600M
+826,sw,Swahili,The number of iterations to run each time.,Idadi ya iterations kutekelezwa kila wakati.,,,facebook/nllb-200-distilled-600M
+839,sw,Swahili,Scores,Pointi,,,facebook/nllb-200-distilled-600M
+844,sw,Swahili,Topic,Mada,,,facebook/nllb-200-distilled-600M
+862,sw,Swahili,Palette,Palette,,,facebook/nllb-200-distilled-600M
+866,sw,Swahili,Failed to get document terms for Trends.,Haikuweza kupata maneno ya hati kwa Mwelekeo.,,,facebook/nllb-200-distilled-600M
+867,sw,Swahili,Arabic,Kiarabu,,,facebook/nllb-200-distilled-600M
+874,sw,Swahili,Persian,Kiajemi,,,facebook/nllb-200-distilled-600M
+875,sw,Swahili,French,Kifaransa,,,facebook/nllb-200-distilled-600M
+890,sw,Swahili,Cancel,Kufuta,,,facebook/nllb-200-distilled-600M
+900,sw,Swahili,No Text Provided,Hakuna maandishi yaliyotolewa,,,facebook/nllb-200-distilled-600M
+905,sw,Swahili,Select an existing corpus,Chagua corpus iliyopo,,,facebook/nllb-200-distilled-600M
+913,sw,Swahili,Select Facet,Chagua Facet,,,facebook/nllb-200-distilled-600M
+916,sw,Swahili,Add a magnet (search term).,Ongeza sumaku (utafutaji wa neno).,,,facebook/nllb-200-distilled-600M
+922,sw,Swahili,labels,Labels,,,facebook/nllb-200-distilled-600M
+955,sw,Swahili,has 1 document,ina hati 1,,,facebook/nllb-200-distilled-600M
+957,sw,Swahili,about an hour ago,kuhusu saa moja iliyopita,,,facebook/nllb-200-distilled-600M
+974,sw,Swahili,Granularity,Granularity,,,facebook/nllb-200-distilled-600M
+976,sw,Swahili,Hide Term,Ficha Term,,,facebook/nllb-200-distilled-600M
+981,sw,Swahili,Bubblelines,Bubblelines,,,facebook/nllb-200-distilled-600M
+985,sw,Swahili,Bubblelines Skin,Bubblelines Skin,,,facebook/nllb-200-distilled-600M
+991,sw,Swahili,Keywords,Maneno muhimu,,,facebook/nllb-200-distilled-600M
+992,sw,Swahili,Languages,Lugha,,,facebook/nllb-200-distilled-600M
+993,sw,Swahili,Publication Dates,Tarehe za kuchapishwa,,,facebook/nllb-200-distilled-600M
+1009,sw,Swahili,Cirrus,Cirrus,,,facebook/nllb-200-distilled-600M
+1011,sw,Swahili,Terms,Masharti,,,facebook/nllb-200-distilled-600M
+1019,sw,Swahili,Scatter,Scatter,,,facebook/nllb-200-distilled-600M
+1023,sw,Swahili,Document,Hati Document,,,facebook/nllb-200-distilled-600M
+1031,sw,Swahili,Position,Mahali,,,facebook/nllb-200-distilled-600M
+1038,sw,Swahili,Collocate,Collocate,,,facebook/nllb-200-distilled-600M
+1050,sw,Swahili,limited (non-consumptive),limited (non-consumption),,,facebook/nllb-200-distilled-600M
+1084,sw,Swahili,from cells in each row,kutoka kwa seli katika kila mstari,,,facebook/nllb-200-distilled-600M
+1092,sw,Swahili,Add Texts,Ongeza Maandishi,,,facebook/nllb-200-distilled-600M
+1113,sw,Swahili,Peakedness,Peakedness,,,facebook/nllb-200-distilled-600M
+1115,sw,Swahili,Skew,Skew,,,facebook/nllb-200-distilled-600M
+1118,sw,Swahili,Terms,Masharti,,,facebook/nllb-200-distilled-600M
+1138,sw,Swahili,Modify,Fanya mabadiliko,,,facebook/nllb-200-distilled-600M
+1140,sw,Swahili,New Corpus,New Corpus,,,facebook/nllb-200-distilled-600M
+1153,sw,Swahili,Words,Maneno,,,facebook/nllb-200-distilled-600M
+1154,sw,Swahili,Types,Aina,,,facebook/nllb-200-distilled-600M
+1155,sw,Swahili,Ratio,Ratio,,,facebook/nllb-200-distilled-600M
+1166,sw,Swahili,loading corpus,loading corpus,,,facebook/nllb-200-distilled-600M
+1168,sw,Swahili,Operator,Opereta,,,facebook/nllb-200-distilled-600M
+1198,sw,Swahili,Show Term,Onyesha Muda wa Kuonyesha,,,facebook/nllb-200-distilled-600M
+1209,sw,Swahili,Use Old Version,Tumia Old Version,,,facebook/nllb-200-distilled-600M
+1210,sw,Swahili,No Such Tool,Hakuna Chombo Kama hicho,,,facebook/nllb-200-distilled-600M
+1227,sw,Swahili,Choose an overlap filter:,Chagua kichujio cha kuingiliana:,,,facebook/nllb-200-distilled-600M
+1230,sw,Swahili,Term,Muda wa muda mrefu,,,facebook/nllb-200-distilled-600M
+1231,sw,Swahili,Count,Count,,,facebook/nllb-200-distilled-600M
+1234,sw,Swahili,Phrases,Maneno ya maneno,,,facebook/nllb-200-distilled-600M
+1256,sw,Swahili,Clusters,Clusters,,,facebook/nllb-200-distilled-600M
+1262,sw,Swahili,Fill,Fanya Fill,,,facebook/nllb-200-distilled-600M
+1267,sw,Swahili,Loading,Loading,,,facebook/nllb-200-distilled-600M
+1278,sw,Swahili,Relative,Relative,,,facebook/nllb-200-distilled-600M
+1289,sw,Swahili,Y Axis,Y Axis,,,facebook/nllb-200-distilled-600M
+1293,sw,Swahili,Documents,Nyaraka,,,facebook/nllb-200-distilled-600M
+1301,sw,Swahili,StreamGraph,StreamGraph,,,facebook/nllb-200-distilled-600M
+1302,sw,Swahili,Authors,Waandishi,,,facebook/nllb-200-distilled-600M
+1307,sw,Swahili,New Voyant Corpus,New Voyant Corpus,,,facebook/nllb-200-distilled-600M
+1313,sw,Swahili,Vocabulary Density: ,Uvutano wa maneno:,,,facebook/nllb-200-distilled-600M
+1320,sw,Swahili,Lowest: ,Chini kabisa:,,,facebook/nllb-200-distilled-600M
+1323,sw,Swahili,Most <b>frequent words</b> in the corpus: ,Most <b>frequent words</b> in the corpus:,,,facebook/nllb-200-distilled-600M
+1331,sw,Swahili,Speed,Speed,,,facebook/nllb-200-distilled-600M
+1344,sw,Swahili,Terms,Masharti,,,facebook/nllb-200-distilled-600M
+1373,sw,Swahili,Click to start over from the corpus creation screen.,Bonyeza kuanza upya kutoka kwenye skrini ya uumbaji wa corpus.,,,facebook/nllb-200-distilled-600M
+1378,sw,Swahili,Download,Download,,,facebook/nllb-200-distilled-600M
+1386,sw,Swahili,Export Data,Takwimu za kuuza nje,,,facebook/nllb-200-distilled-600M
+1389,sw,Swahili,Export Current Data,Takwimu za sasa za usafirishaji wa nje,,,facebook/nllb-200-distilled-600M
+1390,sw,Swahili,export current data as HTML,data ya sasa kama HTML kuuza nje,,,facebook/nllb-200-distilled-600M
+1392,sw,Swahili,export current data as tab separated values (text),data ya sasa kama kichupo tofauti na thamani (text) kuuza nje,,,facebook/nllb-200-distilled-600M
+1397,sw,Swahili,export the SVG of this visualization,SVG ya uangalizi huu wa kuuza nje,,,facebook/nllb-200-distilled-600M
+1400,sw,Swahili,Export,Uuzaji nje,,,facebook/nllb-200-distilled-600M
+1404,sw,Swahili,Export View (Tools and Data),Maoni ya kuuza nje (Vyombo na Takwimu),,,facebook/nllb-200-distilled-600M
+1405,sw,Swahili,an HTML snippet for embedding this view in another web page,Ni kifupi cha HTML cha kuingiza maoni haya kwenye ukurasa mwingine wa wavuti,,,facebook/nllb-200-distilled-600M
+1408,sw,Swahili,Define options for this tool.,Eleza chaguzi za zana hii.,,,facebook/nllb-200-distilled-600M
+1411,sw,Swahili,More help…,Msaada zaidi...,,,facebook/nllb-200-distilled-600M
+1429,sw,Swahili,Please provide an access code.,Tafadhali toa nambari ya ufikiaji.,,,facebook/nllb-200-distilled-600M
+1444,sw,Swahili,Cancel,Kufuta,,,facebook/nllb-200-distilled-600M
+1456,sw,Swahili,author,author,,,facebook/nllb-200-distilled-600M
+1462,sw,Swahili,Download Options,Download Options,,,facebook/nllb-200-distilled-600M
+1477,sw,Swahili,Edit List,Orodha ya Edit,,,facebook/nllb-200-distilled-600M
+1505,sw,Swahili,Save,Save,,,facebook/nllb-200-distilled-600M
+1506,sw,Swahili,Portuguese,Kireno,,,facebook/nllb-200-distilled-600M
+1645,sw,Swahili,They all ran back from where the accident had happened.,Wote walikimbia kutoka mahali ambapo ajali hiyo ilitokea.,They all fled the scene.,0.5548962354660034,facebook/nllb-200-distilled-600M
+1697,sw,Swahili,"For the Springboks, it ended a five-match losing streak.","Kwa Springboks, ilimaliza mfululizo wa michezo mitano ya kupoteza.","For the Springboks, it ended a five-game losing streak.",0.9878942966461182,facebook/nllb-200-distilled-600M
+1782,sw,Swahili,All I say to people is you treat us the way we treat you.,Ninawaambia watu tu kwamba watutendee kama sisi tunavyowatendea.,I just tell people to treat us as we treat them.,0.822806715965271,facebook/nllb-200-distilled-600M
+2112,sw,Swahili,Police Officers swiftly returned the fire.,Maafisa wa polisi walirudi haraka kwa moto.,The police officers quickly returned on the motorcycle.,0.6825366020202637,facebook/nllb-200-distilled-600M
+2132,sw,Swahili,This killing is very distasteful to me.,Uuaji huu unanichukiza sana.,This murder has really scared me.,0.6771826148033142,facebook/nllb-200-distilled-600M
+2161,sw,Swahili,Gulak's killing unacceptable Akeredolu,Gulak's killing unacceptable Akeredolu,Gulak's killing is unacceptable Akeredolu,0.9109527468681335,facebook/nllb-200-distilled-600M
+2217,sw,Swahili,I am very happy for both Ndidi and Iheanacho.,Ninafurahi sana kwa Ndidi na Iheanacho.,I am very happy for Ndidi and Iheanacho.,0.9830613732337952,facebook/nllb-200-distilled-600M
+2291,sw,Swahili,"How far what's up, should i be on my way?","Ni nini kinachokuja, ninapaswa kuwa njiani?","What's next, should I be on the road?",0.6917639374732971,facebook/nllb-200-distilled-600M
+2371,sw,Swahili,s going to go worldwide.,Itakuwa ulimwenguni pote.,It will be worldwide.,0.768416702747345,facebook/nllb-200-distilled-600M
+2405,sw,Swahili,Serena sails past teenager Pigato in Parma WTA,Serena anaenda kwa meli past teenager Pigato in Parma WTA,Serena sailed past teenager Pigato in Parma WTA,0.9693698883056641,facebook/nllb-200-distilled-600M
+2423,sw,Swahili,I am not one of the propagators of open grazing.,Mimi si mmoja wa wale wanaoeneza malisho ya wazi.,I am not one of those who spread open pastures.,0.7625026702880859,facebook/nllb-200-distilled-600M
+2434,sw,Swahili,They have a nomadic culture.,Wana utamaduni wa watu wa kigeni.,They have a culture of foreigners.,0.5975108742713928,facebook/nllb-200-distilled-600M
+2451,sw,Swahili,"Kidnappers kill driver, abduct 13 in Nasarawa","Wanateka nyara huua dereva, abduct 13 in Nasarawa","Wanateka kidnapped the driver, abducted 13 in Nasarawa",0.7692701816558838,facebook/nllb-200-distilled-600M
+2483,sw,Swahili,May 2021 at the House of Representatives and Tuesday 2nd,Mei 2021 katika Bunge la Wawakilishi na Jumanne 2,"2021 in the House of Representatives and on Tuesday, May 2nd",0.9326788783073425,facebook/nllb-200-distilled-600M
+2491,sw,Swahili,"Femi Gbajabiamila, the Hon.","Femi Gbajabiamila, the Hon.","Femi Gbajabiamila, the Hon.",1.0,facebook/nllb-200-distilled-600M
+2529,sw,Swahili,"On Twitter, netizens expressed their dismay at such a bill.","Kwenye Twitter, watu wa mtandao walieleza wasiwasi wao juu ya muswada kama huo.","On Twitter, social media users expressed their concerns about such a bill.",0.8372285962104797,facebook/nllb-200-distilled-600M
+2572,sw,Swahili,Should not the house-maid be treated on par with the wife?,"Je, mtumishi wa nyumba hapaswi kutibiwa sawa na mkewe?",Should not a householder be treated as his wife?,0.816431999206543,facebook/nllb-200-distilled-600M
+2583,sw,Swahili,"At iDiva, Archana Jayakumar asks:","Katika iDiva, Archana Jayakumar anauliza:","In iDiva, Archana Jayakumar asks the following question:",0.8964474201202393,facebook/nllb-200-distilled-600M
+2608,sw,Swahili,Waleed Mowafi (@WallyMow) added:,Waleed Mowafi (@WallyMow) added:,Waleed Mowafi (@WallyMow) added:,1.0,facebook/nllb-200-distilled-600M
+2642,sw,Swahili,He is terrified of them.,Anaogopa sana.,She was so scared.,0.5284684896469116,facebook/nllb-200-distilled-600M
+2647,sw,Swahili,Nebiyu Hailu one of the members of the group writes:,"Nebiyu Hailu, mmoja wa washiriki wa kundi hilo anaandika hivi:","Nebiyu Hailu, one of the members of the group, wrote:",0.9800900816917419,facebook/nllb-200-distilled-600M
+2685,sw,Swahili,40-50 cities are protesting at the same time; 2.,Miji 40-50 ina maandamano kwa wakati mmoja; 2.,40-50 cities have demonstrations at the same time; 2.,0.8628873825073242,facebook/nllb-200-distilled-600M
+2698,sw,Swahili,Then they can re-enter the scene.,Kisha wanaweza kuingia tena katika eneo la tukio.,Then they can re-enter the scene.,1.0,facebook/nllb-200-distilled-600M
+2706,sw,Swahili,Cry out loud: Can't you see?,"Kilio kwa sauti: Je, huoni?","He shouted out: ""Do you see?",0.6177171468734741,facebook/nllb-200-distilled-600M
+2708,sw,Swahili,The Maoist Left is probably behind this.,Labda kushoto kwa Maoist kunafanya hivyo.,Perhaps the Maoist left is doing so.,0.8626407980918884,facebook/nllb-200-distilled-600M
+2714,sw,Swahili,"We are now in 2012, but history still keeps recurring.","Sasa tuko katika mwaka wa 2012, lakini historia bado inaendelea kurudia.","We are now in the year 2012, but history is still repeating itself.",0.9186487197875977,facebook/nllb-200-distilled-600M
+2731,sw,Swahili,Cartoon by Mana Neyestani.,Cartoon na Mana Neyestani.,Cartoon by Mana Neyestani.,1.0,facebook/nllb-200-distilled-600M
+2759,sw,Swahili,View Larger Map,View Larger Map,View Larger Map,1.0,facebook/nllb-200-distilled-600M
+2760,sw,Swahili,Some citizen media comments are sampled below:,Baadhi ya maoni ya vyombo vya habari vya raia yameorodheshwa hapa chini:,Some of the comments from the media are listed below:,0.7154765129089355,facebook/nllb-200-distilled-600M
+2775,sw,Swahili,Congrats!!,Hongera sana!!,Thank you very much!!,0.6445204019546509,facebook/nllb-200-distilled-600M
+2778,sw,Swahili,Proscovia does not need too much advice.,Proscovia haitaji ushauri mwingi sana.,Proscovia doesn't need too much advice.,0.9965674877166748,facebook/nllb-200-distilled-600M
+2785,sw,Swahili,"Tall, athletic, beautiful and confident.","Mrefu, mchezaji mzuri, mzuri na mwenye kujiamini.","A long, good player, good and confident.",0.5528744459152222,facebook/nllb-200-distilled-600M
+2857,sw,Swahili,"(2) ABSA Biofuels 30,200 ha in Ethiopia.","(2) ABSA Biofuels 30,200 ha nchini Ethiopia.","(2) ABSA Biofuels is 30,200 ha in Ethiopia.",0.981809675693512,facebook/nllb-200-distilled-600M
+2860,sw,Swahili,It has never been implemented.,Haikuwahi kutekelezwa.,It was never implemented.,0.8847897052764893,facebook/nllb-200-distilled-600M
+2869,sw,Swahili,Keita's piece makes a lot of good points.,Kipindi cha Keita kinafanya mambo mengi mazuri.,Keita's time has been a great success.,0.7224262356758118,facebook/nllb-200-distilled-600M
+2896,sw,Swahili,May suspend a TV channel for a maximum period of 3 days,Anaweza kusimamisha kituo cha televisheni kwa muda wa siku tatu,He can shut down a television station for three days,0.6950723528862,facebook/nllb-200-distilled-600M
+2901,sw,Swahili,Censorship motives,Sababu za ukaguzi,Reasons for the review,0.2904027998447418,facebook/nllb-200-distilled-600M
+2923,sw,Swahili,A civil society is our people's savior,Jamii ya kiraia ni mwokozi wa watu wetu,The elite class and savior of our people,0.5489770174026489,facebook/nllb-200-distilled-600M
+2969,sw,Swahili,I want to make a few points.,Napenda kutoa hoja chache.,I'd like to give a few brief notes.,0.6845076084136963,facebook/nllb-200-distilled-600M
+2983,sw,Swahili,I was too naive to believe him.,Nilikuwa nabii sana kumwamini.,I was a prophet to the believer.,0.4256790280342102,facebook/nllb-200-distilled-600M
+3043,sw,Swahili,Sayyid Ali Khamenei,Sayyid Ali Khamenei,Sayyid Ali Khamenei,1.0,facebook/nllb-200-distilled-600M
+3101,sw,Swahili,What is the nature of these messages?,Ujumbe huu ni wa aina gani?,What kind of message is this?,0.7705570459365845,facebook/nllb-200-distilled-600M
+3152,sw,Swahili,I would like to make a few points in this meeting.,Ningependa kutoa hoja chache katika mkutano huu.,I would like to make a few comments at this meeting.,0.880892813205719,facebook/nllb-200-distilled-600M
+3160,sw,Swahili,"Dear God, we are eagerly waiting for this opportunity.","Mungu wetu, tunangojea kwa hamu fursa hii.","Our God, we look forward to this opportunity.",0.8776378631591797,facebook/nllb-200-distilled-600M
+3217,sw,Swahili,Today you are in such a situation.,Leo wewe uko katika hali hiyo.,"Leo, you are in that situation.",0.575355589389801,facebook/nllb-200-distilled-600M
+3288,sw,Swahili,Purify your audience and educate them.,Safisha wasikilizaji wako na uwafundishe.,Clean up your audience and teach them.,0.88076251745224,facebook/nllb-200-distilled-600M
+3334,sw,Swahili,"In the Name of Allah, the Beneficent, the Merciful","Kwa jina la Mwenyezi Mungu, Mwenye rehema, Mwenye kurehemu.","In the name of Allah, the Merciful, the Merciful.",0.9273773431777954,facebook/nllb-200-distilled-600M
+3351,sw,Swahili,The 15th of Khordad was an important historical juncture.,Siku ya 15 ya Khordad ilikuwa ni hatua muhimu ya kihistoria.,The 15th day of Khordad was a historic milestone.,0.8302416801452637,facebook/nllb-200-distilled-600M
+3442,sw,Swahili,Many parts of this country had been ignored.,Sehemu nyingi za nchi hii zilikuwa zimekataliwa.,Much of this country was under siege.,0.5245498418807983,facebook/nllb-200-distilled-600M
+3456,sw,Swahili,It is necessary to see these things.,Ni muhimu kuona mambo haya.,It is important to see these things.,0.9264450669288635,facebook/nllb-200-distilled-600M
+3472,sw,Swahili,Imam's testament is available to us.,Ujumbe wa Imamu unapatikana kwetu.,The message of the Imam is available to us.,0.6000566482543945,facebook/nllb-200-distilled-600M
+3486,sw,Swahili,This is a very important point.,Hii ni hatua muhimu sana.,This is a very important step.,0.6836403608322144,facebook/nllb-200-distilled-600M
+3546,sw,Swahili,The news that will interest you:,Habari ambazo zitakuvutia:,Information that will interest you:,0.8085144758224487,facebook/nllb-200-distilled-600M
+3555,sw,Swahili,Timothy Weah,Timothy Weah,Timothy Weah is a great writer.,0.755020797252655,facebook/nllb-200-distilled-600M
+3556,sw,Swahili,Can Timothy Weah perform excellently as people expected?,"Je, Timothy Weah anaweza kufanya vizuri kama watu wanavyotarajia?",Can Timothy Weah do as well as people expect?,0.9016015529632568,facebook/nllb-200-distilled-600M
+3561,sw,Swahili,George Weah scored 55 coals when he played for PSG.,George Weah alifunga mabao 55 alipokuwa akicheza kwa PSG.,George Weah scored 55 goals while playing for PSG.,0.9002947807312012,facebook/nllb-200-distilled-600M
+3568,sw,Swahili,One man has killed his children in Awada.,Mtu mmoja amewaua watoto wake huko Awada.,A man killed his children in Awada.,0.9333903193473816,facebook/nllb-200-distilled-600M
+3597,sw,Swahili,Lupita Nyong'o,Lupita Nyong'o,Lupita Nyong'o is the first.,0.8260377049446106,facebook/nllb-200-distilled-600M
+3601,sw,Swahili,Andra Day,Siku ya pili ya siku,The second day of the day,0.8264225721359253,facebook/nllb-200-distilled-600M
+3616,sw,Swahili,Salman Hayek came out in a yellow dress.,Salman Hayek alikuja nje akiwa amevaa mavazi ya manjano.,Salman Hayek comes out wearing a purple suit.,0.7300670742988586,facebook/nllb-200-distilled-600M
+3617,sw,Swahili,Darrell Britt-Gibson,Darrell Britt-Gibson,Darrell Britt-Gibson is the first,0.8052816987037659,facebook/nllb-200-distilled-600M
+3623,sw,Swahili,Sally Hawkins,Sally Hawkins,Sally Hawkins is a young woman.,0.8110658526420593,facebook/nllb-200-distilled-600M
+3625,sw,Swahili,Saoirse Roman,Saoirse Roman,Saoirse Roman,1.0,facebook/nllb-200-distilled-600M
+3648,sw,Swahili,How the senators embezzle Nigeria money.,Jinsi seneta wanavyotumia vibaya pesa za Nigeria.,How the senators are abusing Nigeria's money.,0.9155740141868591,facebook/nllb-200-distilled-600M
+3658,sw,Swahili,Buhari's speech annoyed the youths.,Hotuba ya Buhari iliwakasirisha vijana.,Buhari's speech angered the youth.,0.936048686504364,facebook/nllb-200-distilled-600M
+3659,sw,Swahili,The president can not abuse Nigerians.,Rais hawezi kuwatendea vibaya Wanigeria.,The president cannot be mistaken for Nigeria.,0.7168456315994263,facebook/nllb-200-distilled-600M
+3667,sw,Swahili,One person made a joke of a handicapped being used to work.,Mtu mmoja alifanya mzaha kuhusu mtu mwenye ulemavu ambaye alikuwa amezoea kufanya kazi.,One man made a joke about a disabled man who was working as an amezoea.,0.6484712958335876,facebook/nllb-200-distilled-600M
+3722,sw,Swahili,Obasanjo's merging has started.,Ushirikiano wa Obasanjo umeanza.,Obasanjo's Ushirikiano has begun.,0.7670587301254272,facebook/nllb-200-distilled-600M
+3723,sw,Swahili,2019 election: Keyamo is Buhari's spokesperson.,Uchaguzi wa 2019: Keyamo ni msemaji wa Buhari.,Election 2019: Keyamo is the spokesman for Buhari.,0.9477827548980713,facebook/nllb-200-distilled-600M
+3737,sw,Swahili,Those under treatment have arrested health workers.,Wale walio chini ya matibabu wamemkamata wafanyakazi wa afya.,Those undergoing treatment have arrested health workers.,0.9842458963394165,facebook/nllb-200-distilled-600M
+3749,sw,Swahili,They injured so many people.,Walikuwa wamewaumiza watu wengi sana.,They had hurt so many people.,0.9227744340896606,facebook/nllb-200-distilled-600M
+3769,sw,Swahili,Chukwuemeka Ezeife and some Igbo elders,Chukwuemeka Ezeife na wazee wengine wa Igbo,Chukwuemeka Ezeife and other Igbo elders,0.9916381239891052,facebook/nllb-200-distilled-600M
+3799,sw,Swahili,The news that will interest you:,Habari ambazo zitakuvutia:,Information that will interest you:,0.8085144758224487,facebook/nllb-200-distilled-600M
+3802,sw,Swahili,Benue: Cattle herders have killed twenty people.,Benue: Wachungaji wa ng'ombe wameua watu ishirini.,Benue: Shepherds have killed twenty people.,0.8197593092918396,facebook/nllb-200-distilled-600M
+3811,sw,Swahili,Wole Soyinka: Comport yourselves and allow an elder to rest.,Wole Soyinka: Jiendesheni vizuri na mruhusu mzee apumzike.,Wole Soyinka: Get a good exercise and let the old man rest.,0.7107877731323242,facebook/nllb-200-distilled-600M
+3834,sw,Swahili,Switzerland has agreed to return Abacha's loot.,Uswisi imekubali kurejesha nyara za Abacha.,Switzerland agreed to return the loot of the Abacha.,0.9548137784004211,facebook/nllb-200-distilled-600M
+3883,sw,Swahili,These are some of the disadvantages of many exchange rates,Hizi ni baadhi ya hasara za viwango vingi vya ubadilishaji,These are just some of the disadvantages of many exchange rates,0.9465303421020508,facebook/nllb-200-distilled-600M
+3897,sw,Swahili,Ekweremadu was again charged for peace in Nigeria.,Ekweremadu alifunguliwa tena mashtaka ya amani nchini Nigeria.,Ekweremadu has been re-opened for peaceful prosecution in Nigeria.,0.6528177261352539,facebook/nllb-200-distilled-600M
+3951,sw,Swahili,The must have grown and be talking.,Lazima wamekua na wanazungumza.,They must have grown up and talked.,0.8327219486236572,facebook/nllb-200-distilled-600M
+3956,sw,Swahili,This has caused change in many Igbo culture,Hii imesababisha mabadiliko katika utamaduni mwingi wa Igbo,This has led to changes in many Igbo cultures,0.9400186538696289,facebook/nllb-200-distilled-600M
+3966,sw,Swahili,Nnamdi Daniels is a performer,Nnamdi Daniels ni mchezaji wa kwanza,Nnamdi Daniels is the first player to win the title.,0.6627523899078369,facebook/nllb-200-distilled-600M
+3992,sw,Swahili,Do you know that there is still evil forest till now?,"Je, unajua kwamba bado kuna msitu mbaya hadi sasa?",Did you know that there are still bad forests to this day?,0.8333432078361511,facebook/nllb-200-distilled-600M
+4018,sw,Swahili,Christianity is the highest belief in the Igbo land,Ukristo ndio imani ya juu zaidi katika nchi ya Igbo,Christianity is the highest religion in the Igbo nation.,0.8833926320075989,facebook/nllb-200-distilled-600M
+4057,sw,Swahili,M23 Rebels Withdrawing from Positions in E. Congo,Waasi wa M23 wakijiondoa kutoka kwenye maeneo yao ya mashariki mwa Kongo,Waasi of the M23 withdrawing from their territory in the eastern part of the Congo,0.6418406963348389,facebook/nllb-200-distilled-600M
+4140,sw,Swahili,Malawi's Jacaranda School for Orphans Celebrates Christmas,Shule ya Wavulana Yatima ya Jacaranda nchini Malawi inaadhimisha Krismasi,The Wavulana Orphan School of Jacaranda in Malawi is celebrating Christmas.,0.8595117926597595,facebook/nllb-200-distilled-600M
+4187,sw,Swahili,Clayton said the rising authoritarianism feeds on itself.,Clayton alisema kwamba kuongezeka kwa utawala wa kiongozi hujilisha.,Clayton said that the rise of the leader's rule was a disaster.,0.577996551990509,facebook/nllb-200-distilled-600M
+4190,sw,Swahili,US not perfect,Marekani si kamili,America is not perfect.,0.712078332901001,facebook/nllb-200-distilled-600M
+4265,sw,Swahili,Kasim Abdurehim contributed to this report.,Kasim Abdurehim alisaidia katika ripoti hii.,Kasim Abdurehim helped with this report.,0.9243310689926147,facebook/nllb-200-distilled-600M
+4602,sw,Swahili,Is Mulwanyamuli still in Mengo?,Is Mulwanyamuli still in Mengo?,Is Mulwanyamuli still in Mengo?,1.0,facebook/nllb-200-distilled-600M
+4604,sw,Swahili,When the Buganda demands summarize Uganda demands.,"Wakati mahitaji ya Buganda yanapofupishwa, Uganda inadai.","While the needs of Buganda are shortened, Uganda is.",0.7247985601425171,facebook/nllb-200-distilled-600M
+4619,sw,Swahili,Google recruited 1200 employees in the past three months.,"Google imeajiri wafanyakazi 1,200 katika miezi mitatu iliyopita.","Google has employed 1,200 employees in the past three months.",0.7158734798431396,facebook/nllb-200-distilled-600M
+4624,sw,Swahili,"Everyday 2,000 African children die from diarrhoea.","Kila siku watoto 2,000 wa Kiafrika hufa kutokana na mchochota.","Every day 2,000 African children die from smallpox.",0.8733686208724976,facebook/nllb-200-distilled-600M
+4814,sw,Swahili,The Common Market is a very big deal for Uganda Clays.,Soko la kawaida ni jambo kubwa sana kwa Uganda Clays.,The common market is a big deal for Uganda Clays.,0.9570915699005127,facebook/nllb-200-distilled-600M
+4933,sw,Swahili,I condemn the attack on the innocent civilians in Kampala.,Ninaihukumu shambulio dhidi ya raia wasio na hatia huko Kampala.,Ninaihukumu shambulion against innocent civilians in Kampala.,0.6704375743865967,facebook/nllb-200-distilled-600M
+5015,sw,Swahili,I fell out with Kabila and returned to Rwanda.,Nilikuwa na ugomvi na Kabila na kurudi Rwanda.,I had a fight with Kabila and then returned to Rwanda.,0.8904192447662354,facebook/nllb-200-distilled-600M
+5020,sw,Swahili,DP Ruto finally shares event with President Uhuru,DP Ruto hatimaye anashiriki tukio hilo na Rais Uhuru,Ruto finally shared the event with President Uhuru DP.,0.911736786365509,facebook/nllb-200-distilled-600M
+5042,sw,Swahili,"Age is just but a number, the saying goes.","Umri ni idadi tu, kama wasemavyo.","Age is just a number, as you say.",0.9315247535705566,facebook/nllb-200-distilled-600M
+5127,sw,Swahili,It has 3000 students pursuing various courses.,Ina wanafunzi 3000 wanaofanya kozi mbalimbali.,It has 3000 students taking various courses.,0.9750000834465027,facebook/nllb-200-distilled-600M
+5189,sw,Swahili,Homa Bay health workers: MCAs interfere with health services,Wafanyakazi wa afya wa Homa Bay: MCAs huingilia huduma za afya,Homa Bay healthcare worker: MCAs are involved in healthcare.,0.7875320911407471,facebook/nllb-200-distilled-600M
+5520,sw,Swahili,Extremist Rebels Launch Deadly Attack in Northeast Nigeria,Waasi wa Kimapinduzi wa Kimapinduzi walianza shambulio la kiuaji katika kaskazini mashariki mwa Nigeria,Waasi of Kimapinduzi of Kimapinduzi has launched a kiuaji campaign in northeastern Nigeria,0.4069930613040924,facebook/nllb-200-distilled-600M
+5667,sw,Swahili,Rising authoritarianism,Kuongezeka kwa mamlaka,Increased power,0.4466266632080078,facebook/nllb-200-distilled-600M
+5682,sw,Swahili,A few bright spots,Maeneo machache yenye mwangaza,A few bright spots,1.0,facebook/nllb-200-distilled-600M
+5725,sw,Swahili,Beijing Residents Brace for COVID-19 Lockdown,Wakazi wa Beijing wanajitahidi kwa ajili ya Lockdown ya COVID-19,Beijing residents are struggling to keep the COVID-19 lockdown in place.,0.7144242525100708,facebook/nllb-200-distilled-600M
+5772,sw,Swahili,Her lawyer called the charge absurd.,Mwanasheria wake aliliita shtaka hilo jambo lisilo la akili.,"His lawyer called the charge ""stupid"".",0.8060991168022156,facebook/nllb-200-distilled-600M
+5816,sw,Swahili,But analyst Ozel warns Ankara is in a vulnerable position.,Lakini mchambuzi Ozel anaonya kwamba Ankara iko katika hali ya hatari.,But the critic Ozel warns that Ankara is in a dangerous situation.,0.8704771995544434,facebook/nllb-200-distilled-600M
+5819,sw,Swahili,"Executions, Detentions Hang Over Saudi Legal Reforms","Mauaji, Kufungwa na Kufungwa kwa Wafungwa kwa sababu ya mageuzi ya kisheria ya Saudi Arabia","Murder, detention and detention of prisoners as a result of Saudi Arabia's legal reforms",0.6707765460014343,facebook/nllb-200-distilled-600M
+5855,sw,Swahili,"""Everyone knows what happened to Khashoggi.""","""Kila mtu anajua kilichompata Khashoggi"".","""Everyone knows what happened to Khashoggi"".",0.996213436126709,facebook/nllb-200-distilled-600M
+5871,sw,Swahili,He says he has now disavowed extremism.,Anasema sasa amepinga ukatili.,He says he now opposes the brutal violence.,0.5670061111450195,facebook/nllb-200-distilled-600M
+5971,sw,Swahili,What US Mayors Are Most Worried About After the Pandemic,Ni nini ambacho meya wa Marekani wana wasiwasi zaidi baada ya janga hilo,What is the most worrying thing about the American mayor after the pandemic?,0.6724190711975098,facebook/nllb-200-distilled-600M
+6020,sw,Swahili,Extremist Rebels Launch Deadly Attack in Northeast Nigeria,Waasi wa Kimapinduzi wa Kimapinduzi walianza shambulio la kiuaji katika kaskazini mashariki mwa Nigeria,Waasi of Kimapinduzi of Kimapinduzi has launched a kiuaji campaign in northeastern Nigeria,0.4069930613040924,facebook/nllb-200-distilled-600M
+6165,sw,Swahili,"Still, radio presenter Assegid said he sees improvement.","Hata hivyo, mtangazaji wa redio Assegid alisema kwamba anaona uboreshaji.","However, radio broadcaster Assegid said he saw improvement.",0.9594702124595642,facebook/nllb-200-distilled-600M
+6186,sw,Swahili,He lost his mother when he was young.,Alipoteza mama yake alipokuwa mchanga.,He lost his mother when he was young.,1.0,facebook/nllb-200-distilled-600M
+6235,sw,Swahili,"Russia, China among worst","Urusi, China kati ya mbaya zaidi","Russia, China among the worst",0.9887987375259399,facebook/nllb-200-distilled-600M
+6307,sw,Swahili,He said the militants then fought their way onto the base.,Alisema kwamba waasi hao walipigana na kuingia kwenye makao makuu.,He said the bandits fought and broke into the headquarters.,0.5836676359176636,facebook/nllb-200-distilled-600M
+6352,sw,Swahili,"At US Urging, Fiji Seizes Russian Oligarch's Yacht","Kwa kushawishi kwa Marekani, Fiji inachukua mashua ya Oligarch wa Urusi.","At the urging of the United States, Fiji takes over the Russian oligarch's boat.",0.6973714828491211,facebook/nllb-200-distilled-600M
+6358,sw,Swahili,The European Union also sanctioned him.,Umoja wa Ulaya pia ulimpiga marufuku.,The European Union also has banned it.,0.846133291721344,facebook/nllb-200-distilled-600M
+6365,sw,Swahili,The measures next step is the Senate.,Hatua inayofuata ya hatua ni Seneti.,The next step in the process is the Senate.,0.8979330658912659,facebook/nllb-200-distilled-600M
+6366,sw,Swahili,(Some information in this report comes from Reuters.),(Ujumbe fulani katika ripoti hii unatoka kwa Reuters.),(Some of the information in this report is from Reuters.),0.9850835800170898,facebook/nllb-200-distilled-600M
+6457,sw,Swahili,Notorious' system,Mfumo wa Notorious,The Notorious Empire,0.5559632778167725,facebook/nllb-200-distilled-600M
+6489,sw,Swahili,"""A terrifying experience,"" he says.","""Ni uzoefu wa kutisha"", anasema.","""It was a terrible experience"", he says.",0.810869574546814,facebook/nllb-200-distilled-600M
+6558,sw,Swahili,No Nigerian is more Nigerian than any Nigerian,Hakuna mtu wa Nigeria aliye na ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa ubora wa,"No one in Nigeria has the highest quality of their country's economy, and they are not the only ones who are willing to pay the price.",0.5405845642089844,facebook/nllb-200-distilled-600M
+6574,sw,Swahili,What the actual hell!,Ni nini kweli kweli!,What a real thing!,0.6297680735588074,facebook/nllb-200-distilled-600M
+6593,sw,Swahili,I strongly disagree with Yvonne Okwara.,Mimi siungi mkono kabisa maoni ya Yvonne Okwara.,I totally support the view of Yvonne Okwara.,0.9088253378868103,facebook/nllb-200-distilled-600M
+6594,sw,Swahili,Your statement is not objective.,Taarifa yako si ya kimaadili.,Your approach is unethical.,0.4366542398929596,facebook/nllb-200-distilled-600M
+6604,sw,Swahili,Kind of shallow and idiotic take from Okwara.,Aina ya kuchukua ya chini na ya kijinga kutoka Okwara.,The type of low and low take-off from Okwara.,0.6698668003082275,facebook/nllb-200-distilled-600M
+6743,sw,Swahili,R Umaima Ahmed (Pakistan): a freelance journalist.,Uma Rima Ahmed (Pakistan): Mwandishi wa habari wa kujitegemea.,Uma Rima Ahmed (Pakistan): A freelance journalist.,0.9559159874916077,facebook/nllb-200-distilled-600M
+6808,sw,Swahili,"Photo by Pernille Baerendtsen, used with permission.","Picha ya Pernille Baerendtsen, ilitumiwa kwa ruhusa.","Picture by Pernille Baerendtsen, used with permission.",0.9730426073074341,facebook/nllb-200-distilled-600M
+6823,sw,Swahili,She was a public servant.,Alikuwa mfanyakazi wa umma.,She was a public servant.,1.0,facebook/nllb-200-distilled-600M
+6887,sw,Swahili,They are not The Story.,Wao si Story.,They are a story.,0.8551787734031677,facebook/nllb-200-distilled-600M
+6890,sw,Swahili,Can you?,"Je, unaweza?",Can you?,1.0,facebook/nllb-200-distilled-600M
+6894,sw,Swahili,Tomorrow.,Kesho.,Tomorrow.,1.0,facebook/nllb-200-distilled-600M
+6918,sw,Swahili,Even as the virus continues to spread in the region.,Hata kama virusi vinaendelea kuenea katika mkoa huo.,Even if the virus continues to spread in the region.,0.9669666290283203,facebook/nllb-200-distilled-600M
+6942,sw,Swahili,"The expert did not want to be named, fearing reprisal.",Mtaalam huyo hakutaka kutajwa jina lake kwa sababu ya kuogopa kisasi.,The scholar refused to be named for fear of retaliation.,0.7420414686203003,facebook/nllb-200-distilled-600M
+6978,sw,Swahili,The Matalane case,Kesi ya Matalane,The Matalane case is a case of the same name.,0.8454229235649109,facebook/nllb-200-distilled-600M
+6981,sw,Swahili,Matalane?,Kiitaliano?,Italian? Italian?,0.5365171432495117,facebook/nllb-200-distilled-600M
+6990,sw,Swahili,"So far, over 3,800 people have signed it.","Hadi sasa, zaidi ya watu 3,800 wameisaini.","To date, more than 3,800 people have signed up.",0.845363199710846,facebook/nllb-200-distilled-600M
+7032,sw,Swahili,Deaf people around here don’t have businesses.,Watu viziwi hapa hawana biashara.,The deaf people here have no business.,0.646001935005188,facebook/nllb-200-distilled-600M
+7034,sw,Swahili,It does not matter.,Haijalishi.,Haijalishi.,0.3636537194252014,facebook/nllb-200-distilled-600M
+7096,sw,Swahili,"I’m here at the Oscars, Warren said.","Warren alisema, ""Niko hapa kwenye Oscars.","Warren said, ""Niko is here at the Oscars.",0.7770134210586548,facebook/nllb-200-distilled-600M
+7339,sw,Swahili,The motion to impeach Mkhwebane was brought by the DA.,Mkataba wa kumhukumu Mkhwebane uliletwa na DA.,The agreement for the sentence of Mkhwebane was brought by the DA.,0.7244739532470703,facebook/nllb-200-distilled-600M
+7343,sw,Swahili,We are opposed to the recommendations by the panel.,Tunapinga mapendekezo ya jopo.,We reject the job recommendations.,0.6840536594390869,facebook/nllb-200-distilled-600M
+7425,sw,Swahili,She is going to start to work on the 7th of June.,Ataanza kufanya kazi tarehe 7 Juni.,He began work on June 7.,0.7074024677276611,facebook/nllb-200-distilled-600M
+7435,sw,Swahili,You are a community that is getting smaller and smaller.,Ninyi ni jamii ambayo inazidi kuwa ndogo.,You are a society that is becoming smaller and smaller.,0.7965426445007324,facebook/nllb-200-distilled-600M
+7492,sw,Swahili,DA lays criminal charge against Dr Zweli Mkhize.,DA inawashtaki kwa jinai Dk Zweli Mkhize.,DA is accused of taking the name Dr Zweli Mkhize.,0.7063883543014526,facebook/nllb-200-distilled-600M
+7519,sw,Swahili,"Reported by Andile Lungisa (@mrlungisa) on May 28, 2021","Imeripotiwa na Andile Lungisa (@mrlungisa) mnamo Mei 28, 2021","As reported by Andile Lungisa (@mrlungisa) on May 28, 2021",0.9683613181114197,facebook/nllb-200-distilled-600M
+7601,sw,Swahili,Background to the arbitration,Historia ya usuluhishi,The history of the solution,0.3169022798538208,facebook/nllb-200-distilled-600M
+7687,sw,Swahili,"Meanwhile, the Eastern Regional CID has taken over the case.","Wakati huo huo, CID ya Mkoa wa Mashariki imechukua kesi hiyo.","Meanwhile, the CID for the Eastern District has taken up the case.",0.862067461013794,facebook/nllb-200-distilled-600M
+7688,sw,Swahili,Accused persons granted Bail,Washtakiwa walipewa dhamana,The accused were given bail.,0.5712448358535767,facebook/nllb-200-distilled-600M
+7871,sw,Swahili,Government met the agitators to try and calm them down.,Serikali iliwafikia waasi ili kujaribu kuwafanya waache.,The government reached out to the Wazis to try to get them to stop.,0.5322352647781372,facebook/nllb-200-distilled-600M
+7935,sw,Swahili,"""I'm not saying that the Chief Justice is right or wrong.","""Sisemi kwamba Jaji Mkuu ana haki au amekosea.","""I'm not saying that the Chief Justice is right or wrong.",1.0,facebook/nllb-200-distilled-600M
+8001,sw,Swahili,Arteta must deliver next season,Arteta lazima atoe msimu ujao,Arteta must be out next season.,0.7574481964111328,facebook/nllb-200-distilled-600M
+8011,sw,Swahili,De Gea won’t accept being No2,De Gea hatakubali kuwa No2,De Gea will not accept being No2,0.9713660478591919,facebook/nllb-200-distilled-600M
+8092,sw,Swahili,Othman for hours before releasing them.,Othman kwa saa kadhaa kabla ya kuwaachilia.,Othman for several hours before releasing them.,0.9891246557235718,facebook/nllb-200-distilled-600M
+8132,sw,Swahili,But there have been no orders for Aspenovax.,Lakini hakuna maagizo ya Aspenovax.,But there is no prescription for Aspenovax.,0.7003811597824097,facebook/nllb-200-distilled-600M
+8197,sw,Swahili,A few bright spots.,Maeneo machache yenye mwangaza.,A few bright spots.,1.0,facebook/nllb-200-distilled-600M
+8298,sw,Swahili,He says he has now disavowed extremism.,Anasema sasa amepinga ukatili.,He says he now opposes the brutal violence.,0.5670061111450195,facebook/nllb-200-distilled-600M
+8330,sw,Swahili,Knowing the local language is an important part of that.,Kujua lugha ya wenyeji ni sehemu muhimu ya hilo.,Knowing the local language is an important part of that.,1.0,facebook/nllb-200-distilled-600M
+8364,sw,Swahili,Stop your vicious deeds.,Acha matendo yako mabaya.,Turn away from your evil deeds.,0.8167849183082581,facebook/nllb-200-distilled-600M
+8415,sw,Swahili,"And I think that is what is so powerful about coffee shops.""","Na nadhani hiyo ndiyo sababu kahawa zina nguvu sana"".","And I think that's why coffee is so powerful"".",0.7771151661872864,facebook/nllb-200-distilled-600M
+8443,sw,Swahili,"World Bank, Nike Team Up for 'The Girl Effect' Initiative","Benki ya Dunia, Nike Team Up kwa ajili ya 'The Girl Effect' Initiative","World Bank, Nike Team Up for the Girl Effect Initiative",0.9777463674545288,facebook/nllb-200-distilled-600M
+8501,sw,Swahili,Deteriorating situation amid global concern.,Hali inazidi kuwa mbaya huku kuna wasiwasi ulimwenguni.,Things are getting worse as there is anxiety in the world.,0.5648346543312073,facebook/nllb-200-distilled-600M
+8550,sw,Swahili,Any form of government criticism is a crime,Aina yoyote ya ukosoaji wa serikali ni uhalifu,Any form of governmental criticism and crime,0.8756105303764343,facebook/nllb-200-distilled-600M
+8709,sw,Swahili,"People of Guinea, have courage!","Watu wa Guinea, iweni na ujasiri!","Guineans, be brave and courageous!",0.7408600449562073,facebook/nllb-200-distilled-600M
+8745,sw,Swahili,Nigerian Evangelical preacher embroiled in rape accusations,Mhubiri wa Injili wa Nigeria amehusika katika mashtaka ya ubakaji,A Nigerian evangelist is charged with rape.,0.6951940059661865,facebook/nllb-200-distilled-600M
+8800,sw,Swahili,Witch-hunting still claims lives in rural India,Kuwinda wachawi bado kunadai maisha katika maeneo ya vijijini ya India,Witch hunts still claim life in the rural areas of India.,0.8491095304489136,facebook/nllb-200-distilled-600M
+8813,sw,Swahili,An irate mob attacked her and killed her husband and son.,Umati wenye hasira ulimshambulia na kumuua mume na mwanawe.,Angry crowds attacked her and killed her husband and son.,0.8916395902633667,facebook/nllb-200-distilled-600M
+8851,sw,Swahili,She was accused of practicing witchcraft in 1995.,Alilaumiwa kufanya uchawi mwaka 1995.,He was accused of committing witchcraft in 1995.,0.941880464553833,facebook/nllb-200-distilled-600M
+8855,sw,Swahili,"However, I have suffered because of this practice.","Hata hivyo, nimepatwa na mateso kwa sababu ya zoea hili.","However, I have suffered because of this practice.",1.0,facebook/nllb-200-distilled-600M
+8865,sw,Swahili,Caring for Myanmar’s orphaned elephants,Kuwatunza tembo wa Myanmar ambao ni yatima.,To care for orphaned Myanmar elephants.,0.8636178970336914,facebook/nllb-200-distilled-600M
+8923,sw,Swahili,Ganase agrees about the urgency of the matter.,Ganase anakubaliana na umuhimu wa jambo hilo.,Ganase agrees with the importance of this.,0.8742467164993286,facebook/nllb-200-distilled-600M
+8929,sw,Swahili,Visa page images by Jon Evans (CC BY 2.0).,Visa page images by Jon Evans (CC BY 2.0).,Visa page images by Jon Evans (CC BY 2.0).,1.0,facebook/nllb-200-distilled-600M
+8930,sw,Swahili,Image remix by Georgia Popplewell.,Remix ya picha ya Georgia Popplewell.,Remix of the photo by Georgia Popplewell.,0.8194872140884399,facebook/nllb-200-distilled-600M
+8953,sw,Swahili,"The elders say, you cannot be at your best when sad.","Wazee wanasema, huwezi kuwa bora zaidi unapokuwa na huzuni.","As Wazee said, you can't be better when you're sad.",0.6585870385169983,facebook/nllb-200-distilled-600M
+9026,sw,Swahili,Sen Sen CEO Subhash Challa,Mkurugenzi Mtendaji wa Sen Subhash Challa Sen,The CEO of Sen Subhash Challa Sen,0.865585207939148,facebook/nllb-200-distilled-600M
+9052,sw,Swahili,Mrs. Kathy Warden and Mr. Eric Warden,Bi Kathy Warden na Eric Warden.,Kathy Warden and Eric Warden.,0.9095280170440674,facebook/nllb-200-distilled-600M
+9158,sw,Swahili,"Kylian Mbappe, Monaco to PSG, €135m","Mbappe, Monaco na PSG, €135m","Mbappe, Monaco and PSG, €135m",0.8807684183120728,facebook/nllb-200-distilled-600M
+9164,sw,Swahili,How long has he been unconscious?,Amekuwa katika hali ya kukosa fahamu kwa muda gani?,How long has he been in a state of unconsciousness?,0.9205228090286255,facebook/nllb-200-distilled-600M
+9215,sw,Swahili,This experimentation has also occurred on TV.,Jaribio hili pia limetokea kwenye televisheni.,This joke is also happening on television.,0.6189541220664978,facebook/nllb-200-distilled-600M
+9289,sw,Swahili,Jill Meagher was ... people identified with her.,Jill Meagher alikuwa ... watu waliotambuliwa naye.,Jill Meagher was... the people she met.,0.8592883348464966,facebook/nllb-200-distilled-600M
+9299,sw,Swahili,Yamaha Motor Co.,Yamaha Motor Co.,Yamaha Motor Co. is a company.,0.9238512516021729,facebook/nllb-200-distilled-600M
+9501,sw,Swahili,I was very excited about the reaction.,Nilifurahi sana kuona jinsi watu walivyoitikia.,I was so happy to see how people responded.,0.7546149492263794,facebook/nllb-200-distilled-600M

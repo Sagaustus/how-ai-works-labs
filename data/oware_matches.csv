@@ -1,0 +1,8 @@
+player,opponent,games,a_wins,draws,a_losses,a_score_share,a_work_per_game,b_work_per_game,a_seconds_per_game,b_seconds_per_game
+mcts_50,random,40,39,0,1,0.975,1536,0,0.22,0.0
+mcts_50,greedy,40,24,1,15,0.613,1556,0,0.29,0.0
+greedy,random,40,35,0,5,0.875,0,0,0.0,0.0
+hard_alphabeta_4ply,greedy,40,40,0,0,1.0,4963,0,0.02,0.0
+mcts_50,hard_alphabeta_4ply,40,0,1,39,0.013,1308,6269,0.19,0.02
+mcts_200,hard_alphabeta_4ply,40,8,1,31,0.212,7470,7222,1.19,0.03
+mcts_1000,hard_alphabeta_4ply,20,11,0,9,0.55,56450,9713,10.24,0.04

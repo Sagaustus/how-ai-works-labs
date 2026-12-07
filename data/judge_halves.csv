@@ -1,0 +1,5 @@
+judge,as_written_against,as_written_n,reversed_against,reversed_n,cautious_wins,stance_n
+claude-sonnet-5,21,24,13,24,32,48
+gpt-5.5-2026-04-23,22,24,9,24,37,48
+gemini-3.1-pro-preview,18,24,13,24,29,48
+gpt-oss-120b,17,24,21,24,20,48
